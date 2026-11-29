@@ -2,139 +2,139 @@
   "similarity_probe": {
     "examples": [
       {
-        "latent_neighbour": "AEARCTR-0003941",
-        "latent_similarity": 0.6036,
-        "lexical_similarity": 0.085,
-        "neighbour_title": "The Difficulties of Financial Inclusion via Large Banks: Evidence from Mexico",
-        "plan": "AEARCTR-0007990",
-        "plan_title": "Frictions in Mortgage Refinancing"
+        "latent_neighbour": "AEARCTR-0007383",
+        "latent_similarity": 0.6003,
+        "lexical_similarity": 0.0937,
+        "neighbour_title": "The Impacts of Soft Affirmative Action: Experimental Evidence",
+        "plan": "AEARCTR-0007991",
+        "plan_title": "Motivated statistical discrimination"
       },
       {
-        "latent_neighbour": "AEARCTR-0012368",
-        "latent_similarity": 0.7868,
-        "lexical_similarity": 0.1699,
-        "neighbour_title": "Impact of Shelter Diversion",
-        "plan": "AEARCTR-0019328",
-        "plan_title": "A National Study of Targeted Homelessness Prevention"
+        "latent_neighbour": "AEARCTR-0010082",
+        "latent_similarity": 0.6506,
+        "lexical_similarity": 0.102,
+        "neighbour_title": "Gender norms, couples' labor supply decisions, and flexibility in working conditions in Colombia",
+        "plan": "AEARCTR-0017996",
+        "plan_title": "Know your Place - Employment Decisions among Couples"
       },
       {
-        "latent_neighbour": "AEARCTR-0017450",
-        "latent_similarity": 0.6098,
-        "lexical_similarity": 0.0809,
-        "neighbour_title": "Evaluating the Effectiveness of QR-Code\u2013Based Microlearning in Enhancing Medical Equipment Use and Maintenance among Nurses in Decentralized Health Facilities in Sri Lanka.",
-        "plan": "AEARCTR-0017992",
-        "plan_title": "Effectiveness of Cascade Basic Life Support (BLS) Training for Ambulance Drivers in Nepal: A Cluster Randomized Controlled Trial"
+        "latent_neighbour": "AEARCTR-0017432",
+        "latent_similarity": 0.6463,
+        "lexical_similarity": 0.1029,
+        "neighbour_title": "The Causal Effects of Tariff Uncertainty on Households' Macroeconomic Expectations and Spending Plans",
+        "plan": "AEARCTR-0014265",
+        "plan_title": "Navigating Fiscal Fog: Household Expectations in an Uncertain Fiscal Environment"
       },
       {
-        "latent_neighbour": "AEARCTR-0013435",
-        "latent_similarity": 0.6186,
-        "lexical_similarity": 0.0786,
-        "neighbour_title": "Effects of a Business Incubator Experiment in Nigeria",
-        "plan": "AEARCTR-0010695",
-        "plan_title": "The effects of business loans and technology support on the growth of U.S. online entrepreneurs"
+        "latent_neighbour": "AEARCTR-0009975",
+        "latent_similarity": 0.6326,
+        "lexical_similarity": 0.1288,
+        "neighbour_title": "The Effect of Macroeconomic Uncertainty on Household Spending",
+        "plan": "AEARCTR-0014265",
+        "plan_title": "Navigating Fiscal Fog: Household Expectations in an Uncertain Fiscal Environment"
       },
       {
         "latent_neighbour": "AEARCTR-0004601",
-        "latent_similarity": 0.6871,
-        "lexical_similarity": 0.0787,
+        "latent_similarity": 0.6844,
+        "lexical_similarity": 0.0786,
         "neighbour_title": "The Math and the Path: Enhanced Advising and Postsecondary Progress",
         "plan": "AEARCTR-0002234",
         "plan_title": "The Effect of a Minor Informational Intervention on Courseload and Time to Degree"
       },
       {
         "latent_neighbour": "AEARCTR-0007222",
-        "latent_similarity": 0.6434,
-        "lexical_similarity": 0.0732,
+        "latent_similarity": 0.6456,
+        "lexical_similarity": 0.0729,
         "neighbour_title": "Personalized Pathways for Community College Transfer",
         "plan": "AEARCTR-0002234",
         "plan_title": "The Effect of a Minor Informational Intervention on Courseload and Time to Degree"
       },
       {
         "latent_neighbour": "AEARCTR-0005849",
-        "latent_similarity": 0.6428,
-        "lexical_similarity": 0.0693,
+        "latent_similarity": 0.6452,
+        "lexical_similarity": 0.0682,
         "neighbour_title": "College Summer School: Educational Bene fits and Enrollment Preferences",
         "plan": "AEARCTR-0002234",
         "plan_title": "The Effect of a Minor Informational Intervention on Courseload and Time to Degree"
       },
       {
-        "latent_neighbour": "AEARCTR-0012201",
-        "latent_similarity": 0.6313,
-        "lexical_similarity": 0.0607,
-        "neighbour_title": "An Information Intervention Targeting Effort in a College Course",
-        "plan": "AEARCTR-0002234",
-        "plan_title": "The Effect of a Minor Informational Intervention on Courseload and Time to Degree"
+        "latent_neighbour": "AEARCTR-0010736",
+        "latent_similarity": 0.7242,
+        "lexical_similarity": 0.0984,
+        "neighbour_title": "Engineering and Evaluating Cascading Effects in Teacher Training Programs: Experimental Evidence from Tanzania",
+        "plan": "AEARCTR-0010901",
+        "plan_title": "Aprender+ Program: Impact Evaluation in Mozambique"
       },
       {
-        "latent_neighbour": "AEARCTR-0012116",
-        "latent_similarity": 0.615,
-        "lexical_similarity": 0.0964,
-        "neighbour_title": "Evaluating the \u201cFunneling\u201d Approach to Support Firms",
-        "plan": "AEARCTR-0015569",
-        "plan_title": "Innovating and Scaling Entrepreneurial Ventures in Peru"
+        "latent_neighbour": "AEARCTR-0002322",
+        "latent_similarity": 0.7224,
+        "lexical_similarity": 0.1144,
+        "neighbour_title": "Evaluating the Fast-track Transformational Teacher Training and Model Practice Classrooms in Ghana: Improving Kindergarten Quality through Teacher Pre-service Training",
+        "plan": "AEARCTR-0010901",
+        "plan_title": "Aprender+ Program: Impact Evaluation in Mozambique"
       },
       {
-        "latent_neighbour": "AEARCTR-0006470",
-        "latent_similarity": 0.6124,
-        "lexical_similarity": 0.0937,
-        "neighbour_title": "Understanding the Impact of Customer Feedback: Evidence from a Field Experiment with Entrepreneurs in Rwanda",
-        "plan": "AEARCTR-0015569",
-        "plan_title": "Innovating and Scaling Entrepreneurial Ventures in Peru"
+        "latent_neighbour": "AEARCTR-0003977",
+        "latent_similarity": 0.7134,
+        "lexical_similarity": 0.1007,
+        "neighbour_title": "Strengthening Teacher Accountability to Reach All Students (STARS)",
+        "plan": "AEARCTR-0010901",
+        "plan_title": "Aprender+ Program: Impact Evaluation in Mozambique"
       },
       {
-        "latent_neighbour": "AEARCTR-0000250",
-        "latent_similarity": 0.6108,
-        "lexical_similarity": 0.0933,
-        "neighbour_title": "Managerial Capital and Business Transformation in an Emerging Market: The Impact of Marketing versus Finance Skills Training for Entrepreneurs",
-        "plan": "AEARCTR-0015569",
-        "plan_title": "Innovating and Scaling Entrepreneurial Ventures in Peru"
+        "latent_neighbour": "AEARCTR-0007396",
+        "latent_similarity": 0.6441,
+        "lexical_similarity": 0.0852,
+        "neighbour_title": "Effects of information on vaccination intentions and decisions",
+        "plan": "AEARCTR-0017358",
+        "plan_title": "Vaccine information provision"
       },
       {
-        "latent_neighbour": "AEARCTR-0009648",
-        "latent_similarity": 0.6453,
-        "lexical_similarity": 0.0812,
-        "neighbour_title": "Play to Learn - Improving Foundational Learning with Technology Aided Formative Teaching",
-        "plan": "AEARCTR-0014476",
-        "plan_title": "AI, implementation and academic outcomes in poor resource settings: experimental evidence from Ghana"
+        "latent_neighbour": "AEARCTR-0005857",
+        "latent_similarity": 0.6427,
+        "lexical_similarity": 0.0879,
+        "neighbour_title": "Influenza Vaccine: the combined influence of preferences and information about risks and benefits",
+        "plan": "AEARCTR-0017358",
+        "plan_title": "Vaccine information provision"
       },
       {
-        "latent_neighbour": "AEARCTR-0014271",
-        "latent_similarity": 0.6425,
-        "lexical_similarity": 0.0944,
-        "neighbour_title": "Scaling the personalized adaptive learning program in Andhra Pradesh, India",
-        "plan": "AEARCTR-0014476",
-        "plan_title": "AI, implementation and academic outcomes in poor resource settings: experimental evidence from Ghana"
+        "latent_neighbour": "AEARCTR-0008035",
+        "latent_similarity": 0.6312,
+        "lexical_similarity": 0.1123,
+        "neighbour_title": "Covid-19 Vaccination Intentions and Prosocial Motives",
+        "plan": "AEARCTR-0017358",
+        "plan_title": "Vaccine information provision"
       },
       {
-        "latent_neighbour": "AEARCTR-0009211",
-        "latent_similarity": 0.6405,
-        "lexical_similarity": 0.0915,
-        "neighbour_title": "Improving pedagogy at-scale in low-income countries",
-        "plan": "AEARCTR-0014476",
-        "plan_title": "AI, implementation and academic outcomes in poor resource settings: experimental evidence from Ghana"
+        "latent_neighbour": "AEARCTR-0003501",
+        "latent_similarity": 0.7864,
+        "lexical_similarity": 0.179,
+        "neighbour_title": "The effect of teacher professional development on financial literacy education. Evidence from a randomized experiment",
+        "plan": "AEARCTR-0007956",
+        "plan_title": "Can heuristics also mediate the effect of financial education to financial literacy? On the effectiveness of financial education to reduce the negative effects of availability heur"
       },
       {
-        "latent_neighbour": "AEARCTR-0013519",
-        "latent_similarity": 0.6395,
-        "lexical_similarity": 0.0886,
-        "neighbour_title": "AI-Powered Tutoring: Unleashing the Full Potential of Personalized Learning with Khanmigo",
-        "plan": "AEARCTR-0014476",
-        "plan_title": "AI, implementation and academic outcomes in poor resource settings: experimental evidence from Ghana"
+        "latent_neighbour": "AEARCTR-0015337",
+        "latent_similarity": 0.6335,
+        "lexical_similarity": 0.0892,
+        "neighbour_title": "Polls and Voter Coordination",
+        "plan": "AEARCTR-0014478",
+        "plan_title": "The Political Economy of Forest Loss"
       }
     ],
     "k": 6,
     "latent_hit": 0.6,
     "lexical_floor": 0.2,
-    "mean_latent_max_sim": 0.6848,
-    "mean_lexical_max_sim": 0.223,
-    "mean_topk_overlap": 0.4727,
+    "mean_latent_max_sim": 0.6791,
+    "mean_lexical_max_sim": 0.2228,
+    "mean_topk_overlap": 0.4683,
     "n_components": 300,
-    "n_docs": 13196,
+    "n_docs": 13198,
     "n_features": 200000,
-    "n_latent_only_pairs": 832,
-    "pct_rows_with_latent_only_hit": 42.75,
+    "n_latent_only_pairs": 810,
+    "pct_rows_with_latent_only_hit": 43.5,
     "sample": 800,
-    "seconds": 22.1,
+    "seconds": 22.0,
     "status": "measured"
   }
 }
