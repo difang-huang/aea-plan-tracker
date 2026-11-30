@@ -3,71 +3,71 @@
     "examples": [
       {
         "latent_neighbour": "AEARCTR-0007383",
-        "latent_similarity": 0.6003,
-        "lexical_similarity": 0.0937,
+        "latent_similarity": 0.6009,
+        "lexical_similarity": 0.0929,
         "neighbour_title": "The Impacts of Soft Affirmative Action: Experimental Evidence",
         "plan": "AEARCTR-0007991",
         "plan_title": "Motivated statistical discrimination"
       },
       {
         "latent_neighbour": "AEARCTR-0010082",
-        "latent_similarity": 0.6506,
-        "lexical_similarity": 0.102,
+        "latent_similarity": 0.651,
+        "lexical_similarity": 0.1014,
         "neighbour_title": "Gender norms, couples' labor supply decisions, and flexibility in working conditions in Colombia",
         "plan": "AEARCTR-0017996",
         "plan_title": "Know your Place - Employment Decisions among Couples"
       },
       {
         "latent_neighbour": "AEARCTR-0017432",
-        "latent_similarity": 0.6463,
-        "lexical_similarity": 0.1029,
+        "latent_similarity": 0.6467,
+        "lexical_similarity": 0.1037,
         "neighbour_title": "The Causal Effects of Tariff Uncertainty on Households' Macroeconomic Expectations and Spending Plans",
         "plan": "AEARCTR-0014265",
         "plan_title": "Navigating Fiscal Fog: Household Expectations in an Uncertain Fiscal Environment"
       },
       {
         "latent_neighbour": "AEARCTR-0009975",
-        "latent_similarity": 0.6326,
-        "lexical_similarity": 0.1288,
+        "latent_similarity": 0.6318,
+        "lexical_similarity": 0.1281,
         "neighbour_title": "The Effect of Macroeconomic Uncertainty on Household Spending",
         "plan": "AEARCTR-0014265",
         "plan_title": "Navigating Fiscal Fog: Household Expectations in an Uncertain Fiscal Environment"
       },
       {
         "latent_neighbour": "AEARCTR-0004601",
-        "latent_similarity": 0.6844,
+        "latent_similarity": 0.6848,
         "lexical_similarity": 0.0786,
         "neighbour_title": "The Math and the Path: Enhanced Advising and Postsecondary Progress",
         "plan": "AEARCTR-0002234",
         "plan_title": "The Effect of a Minor Informational Intervention on Courseload and Time to Degree"
       },
       {
-        "latent_neighbour": "AEARCTR-0007222",
-        "latent_similarity": 0.6456,
-        "lexical_similarity": 0.0729,
-        "neighbour_title": "Personalized Pathways for Community College Transfer",
-        "plan": "AEARCTR-0002234",
-        "plan_title": "The Effect of a Minor Informational Intervention on Courseload and Time to Degree"
-      },
-      {
         "latent_neighbour": "AEARCTR-0005849",
-        "latent_similarity": 0.6452,
-        "lexical_similarity": 0.0682,
+        "latent_similarity": 0.6471,
+        "lexical_similarity": 0.0686,
         "neighbour_title": "College Summer School: Educational Bene fits and Enrollment Preferences",
         "plan": "AEARCTR-0002234",
         "plan_title": "The Effect of a Minor Informational Intervention on Courseload and Time to Degree"
       },
       {
+        "latent_neighbour": "AEARCTR-0007222",
+        "latent_similarity": 0.6462,
+        "lexical_similarity": 0.073,
+        "neighbour_title": "Personalized Pathways for Community College Transfer",
+        "plan": "AEARCTR-0002234",
+        "plan_title": "The Effect of a Minor Informational Intervention on Courseload and Time to Degree"
+      },
+      {
         "latent_neighbour": "AEARCTR-0010736",
-        "latent_similarity": 0.7242,
-        "lexical_similarity": 0.0984,
+        "latent_similarity": 0.7238,
+        "lexical_similarity": 0.0983,
         "neighbour_title": "Engineering and Evaluating Cascading Effects in Teacher Training Programs: Experimental Evidence from Tanzania",
         "plan": "AEARCTR-0010901",
         "plan_title": "Aprender+ Program: Impact Evaluation in Mozambique"
       },
       {
         "latent_neighbour": "AEARCTR-0002322",
-        "latent_similarity": 0.7224,
+        "latent_similarity": 0.7225,
         "lexical_similarity": 0.1144,
         "neighbour_title": "Evaluating the Fast-track Transformational Teacher Training and Model Practice Classrooms in Ghana: Improving Kindergarten Quality through Teacher Pre-service Training",
         "plan": "AEARCTR-0010901",
@@ -75,15 +75,15 @@
       },
       {
         "latent_neighbour": "AEARCTR-0003977",
-        "latent_similarity": 0.7134,
-        "lexical_similarity": 0.1007,
+        "latent_similarity": 0.7125,
+        "lexical_similarity": 0.1009,
         "neighbour_title": "Strengthening Teacher Accountability to Reach All Students (STARS)",
         "plan": "AEARCTR-0010901",
         "plan_title": "Aprender+ Program: Impact Evaluation in Mozambique"
       },
       {
         "latent_neighbour": "AEARCTR-0007396",
-        "latent_similarity": 0.6441,
+        "latent_similarity": 0.644,
         "lexical_similarity": 0.0852,
         "neighbour_title": "Effects of information on vaccination intentions and decisions",
         "plan": "AEARCTR-0017358",
@@ -91,32 +91,32 @@
       },
       {
         "latent_neighbour": "AEARCTR-0005857",
-        "latent_similarity": 0.6427,
-        "lexical_similarity": 0.0879,
+        "latent_similarity": 0.6424,
+        "lexical_similarity": 0.088,
         "neighbour_title": "Influenza Vaccine: the combined influence of preferences and information about risks and benefits",
         "plan": "AEARCTR-0017358",
         "plan_title": "Vaccine information provision"
       },
       {
         "latent_neighbour": "AEARCTR-0008035",
-        "latent_similarity": 0.6312,
-        "lexical_similarity": 0.1123,
+        "latent_similarity": 0.6315,
+        "lexical_similarity": 0.1118,
         "neighbour_title": "Covid-19 Vaccination Intentions and Prosocial Motives",
         "plan": "AEARCTR-0017358",
         "plan_title": "Vaccine information provision"
       },
       {
         "latent_neighbour": "AEARCTR-0003501",
-        "latent_similarity": 0.7864,
-        "lexical_similarity": 0.179,
+        "latent_similarity": 0.7862,
+        "lexical_similarity": 0.1805,
         "neighbour_title": "The effect of teacher professional development on financial literacy education. Evidence from a randomized experiment",
         "plan": "AEARCTR-0007956",
         "plan_title": "Can heuristics also mediate the effect of financial education to financial literacy? On the effectiveness of financial education to reduce the negative effects of availability heur"
       },
       {
         "latent_neighbour": "AEARCTR-0015337",
-        "latent_similarity": 0.6335,
-        "lexical_similarity": 0.0892,
+        "latent_similarity": 0.6336,
+        "lexical_similarity": 0.09,
         "neighbour_title": "Polls and Voter Coordination",
         "plan": "AEARCTR-0014478",
         "plan_title": "The Political Economy of Forest Loss"
@@ -126,15 +126,15 @@
     "latent_hit": 0.6,
     "lexical_floor": 0.2,
     "mean_latent_max_sim": 0.6791,
-    "mean_lexical_max_sim": 0.2228,
-    "mean_topk_overlap": 0.4683,
+    "mean_lexical_max_sim": 0.2229,
+    "mean_topk_overlap": 0.4681,
     "n_components": 300,
     "n_docs": 13198,
     "n_features": 200000,
-    "n_latent_only_pairs": 810,
-    "pct_rows_with_latent_only_hit": 43.5,
+    "n_latent_only_pairs": 815,
+    "pct_rows_with_latent_only_hit": 43.62,
     "sample": 800,
-    "seconds": 22.0,
+    "seconds": 23.5,
     "status": "measured"
   }
 }
