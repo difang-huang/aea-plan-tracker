@@ -2,139 +2,139 @@
   "similarity_probe": {
     "examples": [
       {
-        "latent_neighbour": "AEARCTR-0010082",
-        "latent_similarity": 0.6488,
-        "lexical_similarity": 0.1027,
-        "neighbour_title": "Gender norms, couples' labor supply decisions, and flexibility in working conditions in Colombia",
-        "plan": "AEARCTR-0017996",
-        "plan_title": "Know your Place - Employment Decisions among Couples"
+        "latent_neighbour": "AEARCTR-0010705",
+        "latent_similarity": 0.6617,
+        "lexical_similarity": 0.0912,
+        "neighbour_title": "The effect of non-monetary incentives on teachers\u00b4 performance and educational outcomes: evidence from a Clustered RCT in Peruvian schools",
+        "plan": "AEARCTR-0008000",
+        "plan_title": "The Efficacy of Classroom Incentives: Experimental evidence from Kenya"
       },
       {
-        "latent_neighbour": "AEARCTR-0017049",
-        "latent_similarity": 0.7413,
-        "lexical_similarity": 0.1175,
-        "neighbour_title": "Split Standing Charge Tariff Trials: Encouraging demand flexibility to meet clean power goals",
-        "plan": "AEARCTR-0016313",
-        "plan_title": "Behavioral and Economic Impacts of Time-of-Use Tariff in Brazil: Evidence from a Randomized Controlled Trial in the Equatorial Group"
+        "latent_neighbour": "AEARCTR-0001152",
+        "latent_similarity": 0.6484,
+        "lexical_similarity": 0.0748,
+        "neighbour_title": "Improving Teaching and Learning for Disadvantaged Students in Diverse Classrooms: Experiments on Teacher Incentives in Uganda",
+        "plan": "AEARCTR-0008000",
+        "plan_title": "The Efficacy of Classroom Incentives: Experimental evidence from Kenya"
       },
       {
-        "latent_neighbour": "AEARCTR-0018492",
-        "latent_similarity": 0.7275,
-        "lexical_similarity": 0.1135,
-        "neighbour_title": "Electricity consumers\u2019 response to recommendations: a field experiment with solar + storage customers in Lithuania",
-        "plan": "AEARCTR-0016313",
-        "plan_title": "Behavioral and Economic Impacts of Time-of-Use Tariff in Brazil: Evidence from a Randomized Controlled Trial in the Equatorial Group"
+        "latent_neighbour": "AEARCTR-0006127",
+        "latent_similarity": 0.6051,
+        "lexical_similarity": 0.0749,
+        "neighbour_title": "Student Performance, Peer Effects, and Friend Networks: Evidence from a Randomized Peer Intervention",
+        "plan": "AEARCTR-0008000",
+        "plan_title": "The Efficacy of Classroom Incentives: Experimental evidence from Kenya"
       },
       {
-        "latent_neighbour": "AEARCTR-0016644",
-        "latent_similarity": 0.7248,
-        "lexical_similarity": 0.1365,
-        "neighbour_title": "Energy Conservation for Non-Solar Hours: Experimental Evidence from India",
-        "plan": "AEARCTR-0016313",
-        "plan_title": "Behavioral and Economic Impacts of Time-of-Use Tariff in Brazil: Evidence from a Randomized Controlled Trial in the Equatorial Group"
+        "latent_neighbour": "AEARCTR-0007706",
+        "latent_similarity": 0.7781,
+        "lexical_similarity": 0.1037,
+        "neighbour_title": "Replication Dertwinkel-Kalt and K\u00f6ster (2020, JEEA)",
+        "plan": "AEARCTR-0008567",
+        "plan_title": "Relative skewness preferences and experienced feedback"
       },
       {
-        "latent_neighbour": "AEARCTR-0009200",
-        "latent_similarity": 0.6361,
-        "lexical_similarity": 0.0811,
-        "neighbour_title": "Scaling up coupons for safe water treatment in Kenya",
-        "plan": "AEARCTR-0013278",
-        "plan_title": "The impact of pre-emptive home delivery of ORS + zinc on treatment for child diarrhea: a randomized controlled in Bauchi, Nigeria"
+        "latent_neighbour": "AEARCTR-0017597",
+        "latent_similarity": 0.6025,
+        "lexical_similarity": 0.0712,
+        "neighbour_title": "The Effect of Macroeconomic Expectations on Consumer Spending and Mortgage Decissions",
+        "plan": "AEARCTR-0016320",
+        "plan_title": "Consumption Responses to Income Expectations"
       },
       {
-        "latent_neighbour": "AEARCTR-0011943",
-        "latent_similarity": 0.6288,
-        "lexical_similarity": 0.095,
-        "neighbour_title": "Vouchers for safe water treatment in Nigeria",
-        "plan": "AEARCTR-0013278",
-        "plan_title": "The impact of pre-emptive home delivery of ORS + zinc on treatment for child diarrhea: a randomized controlled in Bauchi, Nigeria"
+        "latent_neighbour": "AEARCTR-0014295",
+        "latent_similarity": 0.6021,
+        "lexical_similarity": 0.0784,
+        "neighbour_title": "Consumer Responseto Mortgage Payment Shocks: evidence from Canada",
+        "plan": "AEARCTR-0016320",
+        "plan_title": "Consumption Responses to Income Expectations"
       },
       {
-        "latent_neighbour": "AEARCTR-0017000",
-        "latent_similarity": 0.6283,
-        "lexical_similarity": 0.0877,
-        "neighbour_title": "Expanding Access to Safe Water in Nigeria",
-        "plan": "AEARCTR-0013278",
-        "plan_title": "The impact of pre-emptive home delivery of ORS + zinc on treatment for child diarrhea: a randomized controlled in Bauchi, Nigeria"
+        "latent_neighbour": "AEARCTR-0002566",
+        "latent_similarity": 0.6982,
+        "lexical_similarity": 0.0998,
+        "neighbour_title": "The Charitable-Giving Value of Man's Best Friend: A Field Experiment",
+        "plan": "AEARCTR-0018028",
+        "plan_title": "Choice set structure and donation decisions: a field experiment"
       },
       {
-        "latent_neighbour": "AEARCTR-0010785",
-        "latent_similarity": 0.6629,
-        "lexical_similarity": 0.0811,
-        "neighbour_title": "The impact of professional and volunteer mentoring on university access and retention",
-        "plan": "AEARCTR-0013613",
-        "plan_title": "Impact of an intervention for senior high-schoolers aiming to facilitate access to information on higher education and student life, to enable them to make informed career choices "
+        "latent_neighbour": "AEARCTR-0004874",
+        "latent_similarity": 0.6667,
+        "lexical_similarity": 0.0756,
+        "neighbour_title": "Inter-Charity Competition",
+        "plan": "AEARCTR-0018028",
+        "plan_title": "Choice set structure and donation decisions: a field experiment"
       },
       {
-        "latent_neighbour": "AEARCTR-0014537",
-        "latent_similarity": 0.6453,
-        "lexical_similarity": 0.0707,
-        "neighbour_title": "The Impact of a Peer-to-Peer Mentoring Program on University Choices and Performance",
-        "plan": "AEARCTR-0013613",
-        "plan_title": "Impact of an intervention for senior high-schoolers aiming to facilitate access to information on higher education and student life, to enable them to make informed career choices "
+        "latent_neighbour": "AEARCTR-0007751",
+        "latent_similarity": 0.6509,
+        "lexical_similarity": 0.0717,
+        "neighbour_title": "The Impact of Cashless Payment Options on Face-to-Face Fundraising",
+        "plan": "AEARCTR-0018028",
+        "plan_title": "Choice set structure and donation decisions: a field experiment"
       },
       {
-        "latent_neighbour": "AEARCTR-0007303",
-        "latent_similarity": 0.6376,
-        "lexical_similarity": 0.094,
-        "neighbour_title": "Closing Gaps in Higher Education Trajectories: The Effect of Targeted Information and Mentorship",
-        "plan": "AEARCTR-0013613",
-        "plan_title": "Impact of an intervention for senior high-schoolers aiming to facilitate access to information on higher education and student life, to enable them to make informed career choices "
+        "latent_neighbour": "AEARCTR-0011760",
+        "latent_similarity": 0.6447,
+        "lexical_similarity": 0.0739,
+        "neighbour_title": "Information and Charitable Giving",
+        "plan": "AEARCTR-0018028",
+        "plan_title": "Choice set structure and donation decisions: a field experiment"
       },
       {
-        "latent_neighbour": "AEARCTR-0001917",
-        "latent_similarity": 0.6366,
-        "lexical_similarity": 0.0775,
-        "neighbour_title": "Career Mentoring for Secondary Students in France (Actenses)",
-        "plan": "AEARCTR-0013613",
-        "plan_title": "Impact of an intervention for senior high-schoolers aiming to facilitate access to information on higher education and student life, to enable them to make informed career choices "
+        "latent_neighbour": "AEARCTR-0004848",
+        "latent_similarity": 0.6426,
+        "lexical_similarity": 0.0817,
+        "neighbour_title": "Personalized fundraising: A field experiment on threshold matching of donations",
+        "plan": "AEARCTR-0018028",
+        "plan_title": "Choice set structure and donation decisions: a field experiment"
       },
       {
-        "latent_neighbour": "AEARCTR-0015954",
-        "latent_similarity": 0.6503,
-        "lexical_similarity": 0.0874,
-        "neighbour_title": "The effect of AI-enhanced instruction on students\u2019 learning, evidence from a randomized controlled trial",
-        "plan": "AEARCTR-0010887",
-        "plan_title": "Impact of introducing AI technology on students' writing skills: evidence for Brazil"
+        "latent_neighbour": "AEARCTR-0016427",
+        "latent_similarity": 0.7542,
+        "lexical_similarity": 0.1623,
+        "neighbour_title": "Interpersonal trust, trust in central banks and central bank communication",
+        "plan": "AEARCTR-0010727",
+        "plan_title": "Does the Messenger of Central Bank Communication Matter? Effects on Belief Updating."
       },
       {
-        "latent_neighbour": "AEARCTR-0017205",
-        "latent_similarity": 0.64,
-        "lexical_similarity": 0.0796,
-        "neighbour_title": "Reading with AI: Can Technology Foster Reading Acquisition and Promote Educational Equity?",
-        "plan": "AEARCTR-0010887",
-        "plan_title": "Impact of introducing AI technology on students' writing skills: evidence for Brazil"
+        "latent_neighbour": "AEARCTR-0012145",
+        "latent_similarity": 0.7496,
+        "lexical_similarity": 0.137,
+        "neighbour_title": "Inflation Literacy, Inflation Expectations, and Trust in the Central Bank: A Survey Experiment",
+        "plan": "AEARCTR-0010727",
+        "plan_title": "Does the Messenger of Central Bank Communication Matter? Effects on Belief Updating."
       },
       {
-        "latent_neighbour": "AEARCTR-0017147",
-        "latent_similarity": 0.6175,
-        "lexical_similarity": 0.0783,
-        "neighbour_title": "Complementing Teachers: Can Artificial Intelligence Improve Student Learning by Addressing Learning Variability?",
-        "plan": "AEARCTR-0010887",
-        "plan_title": "Impact of introducing AI technology on students' writing skills: evidence for Brazil"
+        "latent_neighbour": "AEARCTR-0016877",
+        "latent_similarity": 0.6475,
+        "lexical_similarity": 0.0906,
+        "neighbour_title": "International Finance Corporation (IFC) - World Bank Group: Mexico Supplier Development Program Evaluation (2025/2026)",
+        "plan": "AEARCTR-0015592",
+        "plan_title": "Digital Transformation of SMEs: Experimental Evidence from North-East Romania"
       },
       {
-        "latent_neighbour": "AEARCTR-0010889",
-        "latent_similarity": 0.8346,
-        "lexical_similarity": 0.1688,
-        "neighbour_title": "Linking Outdoor and Indoor Air Pollution",
-        "plan": "AEARCTR-0013110",
-        "plan_title": "Learning is in the Air: Clean Air as an Experience Good"
+        "latent_neighbour": "AEARCTR-0008236",
+        "latent_similarity": 0.6382,
+        "lexical_similarity": 0.0925,
+        "neighbour_title": "Good Exporting Practices program: A group-based export upgrading intervention for SMEs in Ghana",
+        "plan": "AEARCTR-0015592",
+        "plan_title": "Digital Transformation of SMEs: Experimental Evidence from North-East Romania"
       }
     ],
     "k": 6,
     "latent_hit": 0.6,
     "lexical_floor": 0.2,
-    "mean_latent_max_sim": 0.6859,
-    "mean_lexical_max_sim": 0.2279,
-    "mean_topk_overlap": 0.4719,
+    "mean_latent_max_sim": 0.6849,
+    "mean_lexical_max_sim": 0.2232,
+    "mean_topk_overlap": 0.4754,
     "n_components": 300,
-    "n_docs": 13211,
+    "n_docs": 13218,
     "n_features": 200000,
-    "n_latent_only_pairs": 752,
-    "pct_rows_with_latent_only_hit": 41.0,
+    "n_latent_only_pairs": 758,
+    "pct_rows_with_latent_only_hit": 44.0,
     "sample": 800,
-    "seconds": 20.5,
+    "seconds": 22.1,
     "status": "measured"
   }
 }
