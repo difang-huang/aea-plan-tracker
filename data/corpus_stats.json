@@ -2,139 +2,139 @@
   "similarity_probe": {
     "examples": [
       {
-        "latent_neighbour": "AEARCTR-0010705",
-        "latent_similarity": 0.6617,
-        "lexical_similarity": 0.0912,
-        "neighbour_title": "The effect of non-monetary incentives on teachers\u00b4 performance and educational outcomes: evidence from a Clustered RCT in Peruvian schools",
-        "plan": "AEARCTR-0008000",
-        "plan_title": "The Efficacy of Classroom Incentives: Experimental evidence from Kenya"
+        "latent_neighbour": "AEARCTR-0004833",
+        "latent_similarity": 0.7319,
+        "lexical_similarity": 0.1041,
+        "neighbour_title": "Delivering parenting interventions through health services in the Caribbean",
+        "plan": "AEARCTR-0008001",
+        "plan_title": "Early Childhood Human Capital Formation at Scale: Experimental Evidence from Bangladesh"
       },
       {
-        "latent_neighbour": "AEARCTR-0001152",
-        "latent_similarity": 0.6484,
-        "lexical_similarity": 0.0748,
-        "neighbour_title": "Improving Teaching and Learning for Disadvantaged Students in Diverse Classrooms: Experiments on Teacher Incentives in Uganda",
-        "plan": "AEARCTR-0008000",
-        "plan_title": "The Efficacy of Classroom Incentives: Experimental evidence from Kenya"
+        "latent_neighbour": "AEARCTR-0000988",
+        "latent_similarity": 0.7004,
+        "lexical_similarity": 0.1212,
+        "neighbour_title": "Home visiting at scale: impact evaluation of SAF-Cuna M\u00e1s in Per\u00fa",
+        "plan": "AEARCTR-0008001",
+        "plan_title": "Early Childhood Human Capital Formation at Scale: Experimental Evidence from Bangladesh"
       },
       {
-        "latent_neighbour": "AEARCTR-0006127",
-        "latent_similarity": 0.6051,
-        "lexical_similarity": 0.0749,
-        "neighbour_title": "Student Performance, Peer Effects, and Friend Networks: Evidence from a Randomized Peer Intervention",
-        "plan": "AEARCTR-0008000",
-        "plan_title": "The Efficacy of Classroom Incentives: Experimental evidence from Kenya"
+        "latent_neighbour": "AEARCTR-0001624",
+        "latent_similarity": 0.6016,
+        "lexical_similarity": 0.0648,
+        "neighbour_title": "The Impact of LinkedIn on Disconnected Young Work-Seekers: Evidence from South Africa",
+        "plan": "AEARCTR-0008568",
+        "plan_title": "Learning or just earning? How perceived returns to work-based learning programs affect their impact"
       },
       {
-        "latent_neighbour": "AEARCTR-0007706",
-        "latent_similarity": 0.7781,
-        "lexical_similarity": 0.1037,
-        "neighbour_title": "Replication Dertwinkel-Kalt and K\u00f6ster (2020, JEEA)",
-        "plan": "AEARCTR-0008567",
-        "plan_title": "Relative skewness preferences and experienced feedback"
+        "latent_neighbour": "AEARCTR-0013199",
+        "latent_similarity": 0.6905,
+        "lexical_similarity": 0.1119,
+        "neighbour_title": "Hiring Discrimination Against Transgender Job Applicants in the US Labor Market",
+        "plan": "AEARCTR-0019358",
+        "plan_title": "Ethnic Discrimination in U.S. Healthcare Hiring: Identification from H-1B Cap-Exempt Hospitals"
       },
       {
-        "latent_neighbour": "AEARCTR-0017597",
-        "latent_similarity": 0.6025,
-        "lexical_similarity": 0.0712,
-        "neighbour_title": "The Effect of Macroeconomic Expectations on Consumer Spending and Mortgage Decissions",
-        "plan": "AEARCTR-0016320",
-        "plan_title": "Consumption Responses to Income Expectations"
+        "latent_neighbour": "AEARCTR-0004739",
+        "latent_similarity": 0.6584,
+        "lexical_similarity": 0.108,
+        "neighbour_title": "Characterizing Firm-Level Discrimination",
+        "plan": "AEARCTR-0019358",
+        "plan_title": "Ethnic Discrimination in U.S. Healthcare Hiring: Identification from H-1B Cap-Exempt Hospitals"
       },
       {
-        "latent_neighbour": "AEARCTR-0014295",
-        "latent_similarity": 0.6021,
-        "lexical_similarity": 0.0784,
-        "neighbour_title": "Consumer Responseto Mortgage Payment Shocks: evidence from Canada",
-        "plan": "AEARCTR-0016320",
-        "plan_title": "Consumption Responses to Income Expectations"
+        "latent_neighbour": "AEARCTR-0012692",
+        "latent_similarity": 0.6353,
+        "lexical_similarity": 0.1103,
+        "neighbour_title": "The Labor Market Outcomes of Adult Learners with Online Bachelor's Degrees: An Audit Correspondence Study",
+        "plan": "AEARCTR-0019358",
+        "plan_title": "Ethnic Discrimination in U.S. Healthcare Hiring: Identification from H-1B Cap-Exempt Hospitals"
       },
       {
-        "latent_neighbour": "AEARCTR-0002566",
-        "latent_similarity": 0.6982,
-        "lexical_similarity": 0.0998,
-        "neighbour_title": "The Charitable-Giving Value of Man's Best Friend: A Field Experiment",
-        "plan": "AEARCTR-0018028",
-        "plan_title": "Choice set structure and donation decisions: a field experiment"
+        "latent_neighbour": "AEARCTR-0010640",
+        "latent_similarity": 0.7647,
+        "lexical_similarity": 0.1035,
+        "neighbour_title": "Impact of small-package fertilizer sale on the adoption of micro-dose fertilization technology and the productivity of rice farming: Evidence from Madagascar",
+        "plan": "AEARCTR-0014293",
+        "plan_title": "The Impact of Site Specific Soil Fertility Recommendations: experimental evidence from Malawi"
       },
       {
-        "latent_neighbour": "AEARCTR-0004874",
-        "latent_similarity": 0.6667,
-        "lexical_similarity": 0.0756,
-        "neighbour_title": "Inter-Charity Competition",
-        "plan": "AEARCTR-0018028",
-        "plan_title": "Choice set structure and donation decisions: a field experiment"
+        "latent_neighbour": "AEARCTR-0016637",
+        "latent_similarity": 0.7608,
+        "lexical_similarity": 0.1343,
+        "neighbour_title": "OCP Agribooster Project: Bundled Services, Fertilizer Customization, and Farmer Outcomes in Ghana",
+        "plan": "AEARCTR-0014293",
+        "plan_title": "The Impact of Site Specific Soil Fertility Recommendations: experimental evidence from Malawi"
       },
       {
-        "latent_neighbour": "AEARCTR-0007751",
-        "latent_similarity": 0.6509,
-        "lexical_similarity": 0.0717,
-        "neighbour_title": "The Impact of Cashless Payment Options on Face-to-Face Fundraising",
-        "plan": "AEARCTR-0018028",
-        "plan_title": "Choice set structure and donation decisions: a field experiment"
+        "latent_neighbour": "AEARCTR-0004406",
+        "latent_similarity": 0.7277,
+        "lexical_similarity": 0.1193,
+        "neighbour_title": "The Effects of Decentralized and Video-based Extension on the Adoption of Integrated Soil Fertility Management \u2013 Experimental Evidence from Ethiopia",
+        "plan": "AEARCTR-0014293",
+        "plan_title": "The Impact of Site Specific Soil Fertility Recommendations: experimental evidence from Malawi"
       },
       {
-        "latent_neighbour": "AEARCTR-0011760",
-        "latent_similarity": 0.6447,
-        "lexical_similarity": 0.0739,
-        "neighbour_title": "Information and Charitable Giving",
-        "plan": "AEARCTR-0018028",
-        "plan_title": "Choice set structure and donation decisions: a field experiment"
+        "latent_neighbour": "AEARCTR-0015106",
+        "latent_similarity": 0.6111,
+        "lexical_similarity": 0.0926,
+        "neighbour_title": "Can Farmer Managed Natural Regeneration, and the formalization of land rights boost agricultural productivity on degraded lands of the Sahel? Evidence from Niger",
+        "plan": "AEARCTR-0010728",
+        "plan_title": "Evaluation of the Women\u2019s Land Tenure Security and Green Subsidy Components of NBCA-CLUSA\u2019s PROMAC II Program in Mozambique"
       },
       {
-        "latent_neighbour": "AEARCTR-0004848",
-        "latent_similarity": 0.6426,
-        "lexical_similarity": 0.0817,
-        "neighbour_title": "Personalized fundraising: A field experiment on threshold matching of donations",
-        "plan": "AEARCTR-0018028",
-        "plan_title": "Choice set structure and donation decisions: a field experiment"
+        "latent_neighbour": "AEARCTR-0001164",
+        "latent_similarity": 0.6501,
+        "lexical_similarity": 0.1046,
+        "neighbour_title": "Leveraging Social Connections: Using decentralized targeting to deliver cash transfers in Monrovia, Liberia",
+        "plan": "AEARCTR-0017390",
+        "plan_title": "Can Participatory Community-Based Targeting Improve Trust and Social Cohesion?"
       },
       {
-        "latent_neighbour": "AEARCTR-0016427",
-        "latent_similarity": 0.7542,
-        "lexical_similarity": 0.1623,
-        "neighbour_title": "Interpersonal trust, trust in central banks and central bank communication",
-        "plan": "AEARCTR-0010727",
-        "plan_title": "Does the Messenger of Central Bank Communication Matter? Effects on Belief Updating."
+        "latent_neighbour": "AEARCTR-0001095",
+        "latent_similarity": 0.6297,
+        "lexical_similarity": 0.0626,
+        "neighbour_title": "Infant Health and Child Thriving: A Cohort Study in Tamil Nadu",
+        "plan": "AEARCTR-0014497",
+        "plan_title": "Family MUAC Pilot Study: Empowering caregivers for the early detection and treatment of acute malnutrition in the Oromia and Amhara regions of rural Ethiopia"
       },
       {
-        "latent_neighbour": "AEARCTR-0012145",
-        "latent_similarity": 0.7496,
-        "lexical_similarity": 0.137,
-        "neighbour_title": "Inflation Literacy, Inflation Expectations, and Trust in the Central Bank: A Survey Experiment",
-        "plan": "AEARCTR-0010727",
-        "plan_title": "Does the Messenger of Central Bank Communication Matter? Effects on Belief Updating."
+        "latent_neighbour": "AEARCTR-0019272",
+        "latent_similarity": 0.6662,
+        "lexical_similarity": 0.0666,
+        "neighbour_title": "Salary Information, Match Quality Signals, and Gender Gaps in Job Applications",
+        "plan": "AEARCTR-0015889",
+        "plan_title": "Coding Test"
       },
       {
-        "latent_neighbour": "AEARCTR-0016877",
-        "latent_similarity": 0.6475,
-        "lexical_similarity": 0.0906,
-        "neighbour_title": "International Finance Corporation (IFC) - World Bank Group: Mexico Supplier Development Program Evaluation (2025/2026)",
-        "plan": "AEARCTR-0015592",
-        "plan_title": "Digital Transformation of SMEs: Experimental Evidence from North-East Romania"
+        "latent_neighbour": "AEARCTR-0009661",
+        "latent_similarity": 0.6449,
+        "lexical_similarity": 0.0888,
+        "neighbour_title": "Gender Differences in Job Applications",
+        "plan": "AEARCTR-0015889",
+        "plan_title": "Coding Test"
       },
       {
-        "latent_neighbour": "AEARCTR-0008236",
-        "latent_similarity": 0.6382,
-        "lexical_similarity": 0.0925,
-        "neighbour_title": "Good Exporting Practices program: A group-based export upgrading intervention for SMEs in Ghana",
-        "plan": "AEARCTR-0015592",
-        "plan_title": "Digital Transformation of SMEs: Experimental Evidence from North-East Romania"
+        "latent_neighbour": "AEARCTR-0009518",
+        "latent_similarity": 0.6038,
+        "lexical_similarity": 0.0868,
+        "neighbour_title": "Beliefs about Beliefs About Gender in India: Implications for Female Labor Force Participation and Time Use",
+        "plan": "AEARCTR-0013493",
+        "plan_title": "Studying the latent demand of female labour"
       }
     ],
     "k": 6,
     "latent_hit": 0.6,
     "lexical_floor": 0.2,
-    "mean_latent_max_sim": 0.6849,
-    "mean_lexical_max_sim": 0.2232,
-    "mean_topk_overlap": 0.4754,
+    "mean_latent_max_sim": 0.6862,
+    "mean_lexical_max_sim": 0.2278,
+    "mean_topk_overlap": 0.4869,
     "n_components": 300,
-    "n_docs": 13218,
+    "n_docs": 13221,
     "n_features": 200000,
-    "n_latent_only_pairs": 758,
-    "pct_rows_with_latent_only_hit": 44.0,
+    "n_latent_only_pairs": 719,
+    "pct_rows_with_latent_only_hit": 42.62,
     "sample": 800,
-    "seconds": 22.1,
+    "seconds": 26.3,
     "status": "measured"
   }
 }
