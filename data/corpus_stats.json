@@ -2,139 +2,139 @@
   "similarity_probe": {
     "examples": [
       {
-        "latent_neighbour": "AEARCTR-0004833",
-        "latent_similarity": 0.7319,
-        "lexical_similarity": 0.1041,
-        "neighbour_title": "Delivering parenting interventions through health services in the Caribbean",
-        "plan": "AEARCTR-0008001",
-        "plan_title": "Early Childhood Human Capital Formation at Scale: Experimental Evidence from Bangladesh"
+        "latent_neighbour": "AEARCTR-0012795",
+        "latent_similarity": 0.6499,
+        "lexical_similarity": 0.101,
+        "neighbour_title": "Community-Based Cash Transfer in fragile and conflict-affected communities",
+        "plan": "AEARCTR-0018020",
+        "plan_title": "Reaching food insecure households: testing targeting tools in Sierra Leone"
       },
       {
-        "latent_neighbour": "AEARCTR-0000988",
-        "latent_similarity": 0.7004,
-        "lexical_similarity": 0.1212,
-        "neighbour_title": "Home visiting at scale: impact evaluation of SAF-Cuna M\u00e1s in Per\u00fa",
-        "plan": "AEARCTR-0008001",
-        "plan_title": "Early Childhood Human Capital Formation at Scale: Experimental Evidence from Bangladesh"
+        "latent_neighbour": "AEARCTR-0016070",
+        "latent_similarity": 0.7031,
+        "lexical_similarity": 0.0843,
+        "neighbour_title": "From Degrees to Skills: How Job Requirements Shape Applicant Composition and Fit",
+        "plan": "AEARCTR-0016332",
+        "plan_title": "The Effect of Interview Difficulty on Job Seeker Perceptions and Behavior"
       },
       {
-        "latent_neighbour": "AEARCTR-0001624",
-        "latent_similarity": 0.6016,
-        "lexical_similarity": 0.0648,
-        "neighbour_title": "The Impact of LinkedIn on Disconnected Young Work-Seekers: Evidence from South Africa",
-        "plan": "AEARCTR-0008568",
-        "plan_title": "Learning or just earning? How perceived returns to work-based learning programs affect their impact"
+        "latent_neighbour": "AEARCTR-0017993",
+        "latent_similarity": 0.6603,
+        "lexical_similarity": 0.0738,
+        "neighbour_title": "The Role of Information about Worker Skills in Hiring Decisions",
+        "plan": "AEARCTR-0016332",
+        "plan_title": "The Effect of Interview Difficulty on Job Seeker Perceptions and Behavior"
       },
       {
-        "latent_neighbour": "AEARCTR-0013199",
-        "latent_similarity": 0.6905,
-        "lexical_similarity": 0.1119,
-        "neighbour_title": "Hiring Discrimination Against Transgender Job Applicants in the US Labor Market",
-        "plan": "AEARCTR-0019358",
-        "plan_title": "Ethnic Discrimination in U.S. Healthcare Hiring: Identification from H-1B Cap-Exempt Hospitals"
+        "latent_neighbour": "AEARCTR-0011182",
+        "latent_similarity": 0.62,
+        "lexical_similarity": 0.0715,
+        "neighbour_title": "Worth the Effort: Measuring and Predicting Investment in a Costly Application Process",
+        "plan": "AEARCTR-0016332",
+        "plan_title": "The Effect of Interview Difficulty on Job Seeker Perceptions and Behavior"
       },
       {
-        "latent_neighbour": "AEARCTR-0004739",
-        "latent_similarity": 0.6584,
-        "lexical_similarity": 0.108,
-        "neighbour_title": "Characterizing Firm-Level Discrimination",
-        "plan": "AEARCTR-0019358",
-        "plan_title": "Ethnic Discrimination in U.S. Healthcare Hiring: Identification from H-1B Cap-Exempt Hospitals"
-      },
-      {
-        "latent_neighbour": "AEARCTR-0012692",
-        "latent_similarity": 0.6353,
-        "lexical_similarity": 0.1103,
-        "neighbour_title": "The Labor Market Outcomes of Adult Learners with Online Bachelor's Degrees: An Audit Correspondence Study",
-        "plan": "AEARCTR-0019358",
-        "plan_title": "Ethnic Discrimination in U.S. Healthcare Hiring: Identification from H-1B Cap-Exempt Hospitals"
-      },
-      {
-        "latent_neighbour": "AEARCTR-0010640",
-        "latent_similarity": 0.7647,
-        "lexical_similarity": 0.1035,
-        "neighbour_title": "Impact of small-package fertilizer sale on the adoption of micro-dose fertilization technology and the productivity of rice farming: Evidence from Madagascar",
-        "plan": "AEARCTR-0014293",
-        "plan_title": "The Impact of Site Specific Soil Fertility Recommendations: experimental evidence from Malawi"
-      },
-      {
-        "latent_neighbour": "AEARCTR-0016637",
-        "latent_similarity": 0.7608,
-        "lexical_similarity": 0.1343,
-        "neighbour_title": "OCP Agribooster Project: Bundled Services, Fertilizer Customization, and Farmer Outcomes in Ghana",
-        "plan": "AEARCTR-0014293",
-        "plan_title": "The Impact of Site Specific Soil Fertility Recommendations: experimental evidence from Malawi"
-      },
-      {
-        "latent_neighbour": "AEARCTR-0004406",
-        "latent_similarity": 0.7277,
-        "lexical_similarity": 0.1193,
-        "neighbour_title": "The Effects of Decentralized and Video-based Extension on the Adoption of Integrated Soil Fertility Management \u2013 Experimental Evidence from Ethiopia",
-        "plan": "AEARCTR-0014293",
-        "plan_title": "The Impact of Site Specific Soil Fertility Recommendations: experimental evidence from Malawi"
-      },
-      {
-        "latent_neighbour": "AEARCTR-0015106",
-        "latent_similarity": 0.6111,
-        "lexical_similarity": 0.0926,
-        "neighbour_title": "Can Farmer Managed Natural Regeneration, and the formalization of land rights boost agricultural productivity on degraded lands of the Sahel? Evidence from Niger",
-        "plan": "AEARCTR-0010728",
-        "plan_title": "Evaluation of the Women\u2019s Land Tenure Security and Green Subsidy Components of NBCA-CLUSA\u2019s PROMAC II Program in Mozambique"
-      },
-      {
-        "latent_neighbour": "AEARCTR-0001164",
-        "latent_similarity": 0.6501,
-        "lexical_similarity": 0.1046,
-        "neighbour_title": "Leveraging Social Connections: Using decentralized targeting to deliver cash transfers in Monrovia, Liberia",
-        "plan": "AEARCTR-0017390",
-        "plan_title": "Can Participatory Community-Based Targeting Improve Trust and Social Cohesion?"
-      },
-      {
-        "latent_neighbour": "AEARCTR-0001095",
-        "latent_similarity": 0.6297,
-        "lexical_similarity": 0.0626,
-        "neighbour_title": "Infant Health and Child Thriving: A Cohort Study in Tamil Nadu",
-        "plan": "AEARCTR-0014497",
-        "plan_title": "Family MUAC Pilot Study: Empowering caregivers for the early detection and treatment of acute malnutrition in the Oromia and Amhara regions of rural Ethiopia"
-      },
-      {
-        "latent_neighbour": "AEARCTR-0019272",
+        "latent_neighbour": "AEARCTR-0001330",
         "latent_similarity": 0.6662,
-        "lexical_similarity": 0.0666,
-        "neighbour_title": "Salary Information, Match Quality Signals, and Gender Gaps in Job Applications",
-        "plan": "AEARCTR-0015889",
-        "plan_title": "Coding Test"
+        "lexical_similarity": 0.0878,
+        "neighbour_title": "Credit Market Consequences of Improved Personal Identification: Field Experimental Evidence from Malawi",
+        "plan": "AEARCTR-0010732",
+        "plan_title": "Designing microcredit loans for agricultural farmers"
       },
       {
-        "latent_neighbour": "AEARCTR-0009661",
-        "latent_similarity": 0.6449,
-        "lexical_similarity": 0.0888,
-        "neighbour_title": "Gender Differences in Job Applications",
-        "plan": "AEARCTR-0015889",
-        "plan_title": "Coding Test"
+        "latent_neighbour": "AEARCTR-0003177",
+        "latent_similarity": 0.658,
+        "lexical_similarity": 0.0852,
+        "neighbour_title": "Impacts of Asset Collateralized Loans",
+        "plan": "AEARCTR-0010732",
+        "plan_title": "Designing microcredit loans for agricultural farmers"
       },
       {
-        "latent_neighbour": "AEARCTR-0009518",
-        "latent_similarity": 0.6038,
-        "lexical_similarity": 0.0868,
-        "neighbour_title": "Beliefs about Beliefs About Gender in India: Implications for Female Labor Force Participation and Time Use",
-        "plan": "AEARCTR-0013493",
-        "plan_title": "Studying the latent demand of female labour"
+        "latent_neighbour": "AEARCTR-0011408",
+        "latent_similarity": 0.6191,
+        "lexical_similarity": 0.1437,
+        "neighbour_title": "VC Fund Managers\u2019 Characteristics and Asset Allocates\u2019 Investment Decisions",
+        "plan": "AEARCTR-0007973",
+        "plan_title": "Investor Characteristics and Startups Decision"
+      },
+      {
+        "latent_neighbour": "AEARCTR-0012959",
+        "latent_similarity": 0.6028,
+        "lexical_similarity": 0.1343,
+        "neighbour_title": "Do attitudes towards policy changes depend on beliefs about policy levels?",
+        "plan": "AEARCTR-0007973",
+        "plan_title": "Investor Characteristics and Startups Decision"
+      },
+      {
+        "latent_neighbour": "AEARCTR-0003175",
+        "latent_similarity": 0.6208,
+        "lexical_similarity": 0.0585,
+        "neighbour_title": "Increasing Female Political Participation in Pakistan",
+        "plan": "AEARCTR-0013295",
+        "plan_title": "Voting Behavior and Female Representation: Experimental Evidence from Turkey"
+      },
+      {
+        "latent_neighbour": "AEARCTR-0001151",
+        "latent_similarity": 0.6959,
+        "lexical_similarity": 0.1077,
+        "neighbour_title": "Fairness preferences when facing limited information",
+        "plan": "AEARCTR-0016247",
+        "plan_title": "Fairness in Winner-Take-All Markets: A follow-up study"
+      },
+      {
+        "latent_neighbour": "AEARCTR-0010180",
+        "latent_similarity": 0.6926,
+        "lexical_similarity": 0.0979,
+        "neighbour_title": "History-dependent fairness preferences - study 2",
+        "plan": "AEARCTR-0016247",
+        "plan_title": "Fairness in Winner-Take-All Markets: A follow-up study"
+      },
+      {
+        "latent_neighbour": "AEARCTR-0010711",
+        "latent_similarity": 0.6861,
+        "lexical_similarity": 0.088,
+        "neighbour_title": "Social Preferences of Different Income Groups",
+        "plan": "AEARCTR-0016247",
+        "plan_title": "Fairness in Winner-Take-All Markets: A follow-up study"
+      },
+      {
+        "latent_neighbour": "AEARCTR-0017133",
+        "latent_similarity": 0.6785,
+        "lexical_similarity": 0.1025,
+        "neighbour_title": "Fair (P)redistribution",
+        "plan": "AEARCTR-0016247",
+        "plan_title": "Fairness in Winner-Take-All Markets: A follow-up study"
+      },
+      {
+        "latent_neighbour": "AEARCTR-0020265",
+        "latent_similarity": 0.6416,
+        "lexical_similarity": 0.0774,
+        "neighbour_title": "Political persuasion by social media accounts of different stripes",
+        "plan": "AEARCTR-0015895",
+        "plan_title": "Social Media and Local Politics"
+      },
+      {
+        "latent_neighbour": "AEARCTR-0006712",
+        "latent_similarity": 0.6189,
+        "lexical_similarity": 0.0747,
+        "neighbour_title": "Gender pay transparency",
+        "plan": "AEARCTR-0010897",
+        "plan_title": "New Pay: An experimental analysis of self-set pay and social comparisons"
       }
     ],
     "k": 6,
     "latent_hit": 0.6,
     "lexical_floor": 0.2,
-    "mean_latent_max_sim": 0.6862,
-    "mean_lexical_max_sim": 0.2278,
-    "mean_topk_overlap": 0.4869,
+    "mean_latent_max_sim": 0.6955,
+    "mean_lexical_max_sim": 0.2398,
+    "mean_topk_overlap": 0.4729,
     "n_components": 300,
-    "n_docs": 13221,
+    "n_docs": 13226,
     "n_features": 200000,
-    "n_latent_only_pairs": 719,
-    "pct_rows_with_latent_only_hit": 42.62,
+    "n_latent_only_pairs": 851,
+    "pct_rows_with_latent_only_hit": 44.75,
     "sample": 800,
-    "seconds": 26.3,
+    "seconds": 22.8,
     "status": "measured"
   }
 }
