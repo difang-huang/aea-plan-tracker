@@ -2,139 +2,139 @@
   "similarity_probe": {
     "examples": [
       {
-        "latent_neighbour": "AEARCTR-0012795",
-        "latent_similarity": 0.6499,
-        "lexical_similarity": 0.101,
-        "neighbour_title": "Community-Based Cash Transfer in fragile and conflict-affected communities",
-        "plan": "AEARCTR-0018020",
-        "plan_title": "Reaching food insecure households: testing targeting tools in Sierra Leone"
+        "latent_neighbour": "AEARCTR-0018810",
+        "latent_similarity": 0.6842,
+        "lexical_similarity": 0.0854,
+        "neighbour_title": "Optimization Incentives, Learning, and Strategy Selection in Indefinitely Repeated Prisoner's Dilemmas",
+        "plan": "AEARCTR-0018023",
+        "plan_title": "Cooperation and Spillovers under Group-Level Regulatory Allocation"
       },
       {
-        "latent_neighbour": "AEARCTR-0016070",
-        "latent_similarity": 0.7031,
-        "lexical_similarity": 0.0843,
-        "neighbour_title": "From Degrees to Skills: How Job Requirements Shape Applicant Composition and Fit",
-        "plan": "AEARCTR-0016332",
-        "plan_title": "The Effect of Interview Difficulty on Job Seeker Perceptions and Behavior"
+        "latent_neighbour": "AEARCTR-0005369",
+        "latent_similarity": 0.6573,
+        "lexical_similarity": 0.0946,
+        "neighbour_title": "Exchanging Private Information to Sustain Cooperation in Noisy, Indefinitely Repeated Interactions",
+        "plan": "AEARCTR-0018023",
+        "plan_title": "Cooperation and Spillovers under Group-Level Regulatory Allocation"
       },
       {
-        "latent_neighbour": "AEARCTR-0017993",
-        "latent_similarity": 0.6603,
-        "lexical_similarity": 0.0738,
-        "neighbour_title": "The Role of Information about Worker Skills in Hiring Decisions",
-        "plan": "AEARCTR-0016332",
-        "plan_title": "The Effect of Interview Difficulty on Job Seeker Perceptions and Behavior"
+        "latent_neighbour": "AEARCTR-0019229",
+        "latent_similarity": 0.7032,
+        "lexical_similarity": 0.1077,
+        "neighbour_title": "Activating AI Tutoring for Foundational Learning at Scale in Jordan",
+        "plan": "AEARCTR-0018041",
+        "plan_title": "Early Exposure to AI Training and Students\u2019 Educational Trajectories in Ethiopia"
       },
       {
-        "latent_neighbour": "AEARCTR-0011182",
-        "latent_similarity": 0.62,
-        "lexical_similarity": 0.0715,
-        "neighbour_title": "Worth the Effort: Measuring and Predicting Investment in a Costly Application Process",
-        "plan": "AEARCTR-0016332",
-        "plan_title": "The Effect of Interview Difficulty on Job Seeker Perceptions and Behavior"
+        "latent_neighbour": "AEARCTR-0013732",
+        "latent_similarity": 0.6747,
+        "lexical_similarity": 0.1025,
+        "neighbour_title": "Offline Libraries and Student Learning in Remote Areas",
+        "plan": "AEARCTR-0018041",
+        "plan_title": "Early Exposure to AI Training and Students\u2019 Educational Trajectories in Ethiopia"
       },
       {
-        "latent_neighbour": "AEARCTR-0001330",
-        "latent_similarity": 0.6662,
-        "lexical_similarity": 0.0878,
-        "neighbour_title": "Credit Market Consequences of Improved Personal Identification: Field Experimental Evidence from Malawi",
-        "plan": "AEARCTR-0010732",
-        "plan_title": "Designing microcredit loans for agricultural farmers"
+        "latent_neighbour": "AEARCTR-0013193",
+        "latent_similarity": 0.622,
+        "lexical_similarity": 0.094,
+        "neighbour_title": "Two-Sided Financial Technology Underadoption: A Field Experiment",
+        "plan": "AEARCTR-0010928",
+        "plan_title": "Leveraging digital finance in Ethiopia"
       },
       {
-        "latent_neighbour": "AEARCTR-0003177",
-        "latent_similarity": 0.658,
-        "lexical_similarity": 0.0852,
-        "neighbour_title": "Impacts of Asset Collateralized Loans",
-        "plan": "AEARCTR-0010732",
-        "plan_title": "Designing microcredit loans for agricultural farmers"
+        "latent_neighbour": "AEARCTR-0017033",
+        "latent_similarity": 0.6314,
+        "lexical_similarity": 0.0929,
+        "neighbour_title": "Is sharing caring? Disentangling prosociality from virtue signalling",
+        "plan": "AEARCTR-0017402",
+        "plan_title": "Warm Glow, Scope and Parochialism: A Natural Field Experiment After the Climate Law Referendum"
+      },
+      {
+        "latent_neighbour": "AEARCTR-0018028",
+        "latent_similarity": 0.6089,
+        "lexical_similarity": 0.0937,
+        "neighbour_title": "Choice set structure and donation decisions: a field experiment",
+        "plan": "AEARCTR-0017402",
+        "plan_title": "Warm Glow, Scope and Parochialism: A Natural Field Experiment After the Climate Law Referendum"
       },
       {
         "latent_neighbour": "AEARCTR-0011408",
-        "latent_similarity": 0.6191,
-        "lexical_similarity": 0.1437,
+        "latent_similarity": 0.6211,
+        "lexical_similarity": 0.1443,
         "neighbour_title": "VC Fund Managers\u2019 Characteristics and Asset Allocates\u2019 Investment Decisions",
         "plan": "AEARCTR-0007973",
         "plan_title": "Investor Characteristics and Startups Decision"
       },
       {
         "latent_neighbour": "AEARCTR-0012959",
-        "latent_similarity": 0.6028,
+        "latent_similarity": 0.6001,
         "lexical_similarity": 0.1343,
         "neighbour_title": "Do attitudes towards policy changes depend on beliefs about policy levels?",
         "plan": "AEARCTR-0007973",
         "plan_title": "Investor Characteristics and Startups Decision"
       },
       {
-        "latent_neighbour": "AEARCTR-0003175",
-        "latent_similarity": 0.6208,
-        "lexical_similarity": 0.0585,
-        "neighbour_title": "Increasing Female Political Participation in Pakistan",
-        "plan": "AEARCTR-0013295",
-        "plan_title": "Voting Behavior and Female Representation: Experimental Evidence from Turkey"
-      },
-      {
-        "latent_neighbour": "AEARCTR-0001151",
-        "latent_similarity": 0.6959,
-        "lexical_similarity": 0.1077,
-        "neighbour_title": "Fairness preferences when facing limited information",
-        "plan": "AEARCTR-0016247",
-        "plan_title": "Fairness in Winner-Take-All Markets: A follow-up study"
-      },
-      {
-        "latent_neighbour": "AEARCTR-0010180",
-        "latent_similarity": 0.6926,
-        "lexical_similarity": 0.0979,
-        "neighbour_title": "History-dependent fairness preferences - study 2",
-        "plan": "AEARCTR-0016247",
-        "plan_title": "Fairness in Winner-Take-All Markets: A follow-up study"
-      },
-      {
-        "latent_neighbour": "AEARCTR-0010711",
-        "latent_similarity": 0.6861,
-        "lexical_similarity": 0.088,
-        "neighbour_title": "Social Preferences of Different Income Groups",
-        "plan": "AEARCTR-0016247",
-        "plan_title": "Fairness in Winner-Take-All Markets: A follow-up study"
-      },
-      {
-        "latent_neighbour": "AEARCTR-0017133",
-        "latent_similarity": 0.6785,
-        "lexical_similarity": 0.1025,
-        "neighbour_title": "Fair (P)redistribution",
-        "plan": "AEARCTR-0016247",
-        "plan_title": "Fairness in Winner-Take-All Markets: A follow-up study"
+        "latent_neighbour": "AEARCTR-0014385",
+        "latent_similarity": 0.6179,
+        "lexical_similarity": 0.063,
+        "neighbour_title": "The Effect of NetzDG on Social Media in Germany",
+        "plan": "AEARCTR-0013296",
+        "plan_title": "When U.S. Liberals Demand More Censorship"
       },
       {
         "latent_neighbour": "AEARCTR-0020265",
-        "latent_similarity": 0.6416,
-        "lexical_similarity": 0.0774,
+        "latent_similarity": 0.6119,
+        "lexical_similarity": 0.0795,
         "neighbour_title": "Political persuasion by social media accounts of different stripes",
-        "plan": "AEARCTR-0015895",
-        "plan_title": "Social Media and Local Politics"
+        "plan": "AEARCTR-0013296",
+        "plan_title": "When U.S. Liberals Demand More Censorship"
       },
       {
-        "latent_neighbour": "AEARCTR-0006712",
-        "latent_similarity": 0.6189,
-        "lexical_similarity": 0.0747,
-        "neighbour_title": "Gender pay transparency",
-        "plan": "AEARCTR-0010897",
-        "plan_title": "New Pay: An experimental analysis of self-set pay and social comparisons"
+        "latent_neighbour": "AEARCTR-0011296",
+        "latent_similarity": 0.6046,
+        "lexical_similarity": 0.0778,
+        "neighbour_title": "Improving News Consumption on Social Media through Nudges",
+        "plan": "AEARCTR-0013296",
+        "plan_title": "When U.S. Liberals Demand More Censorship"
+      },
+      {
+        "latent_neighbour": "AEARCTR-0010218",
+        "latent_similarity": 0.6339,
+        "lexical_similarity": 0.0789,
+        "neighbour_title": "Willingness to pay to access information about aflatoxin",
+        "plan": "AEARCTR-0016249",
+        "plan_title": "Co-production of knowledge and strategies to enhance the cyanide-safe cassava value chain in Nigeria"
+      },
+      {
+        "latent_neighbour": "AEARCTR-0009759",
+        "latent_similarity": 0.6033,
+        "lexical_similarity": 0.0913,
+        "neighbour_title": "Food safety training and rating programs for informal processed food markets in Northern Ghana",
+        "plan": "AEARCTR-0016249",
+        "plan_title": "Co-production of knowledge and strategies to enhance the cyanide-safe cassava value chain in Nigeria"
+      },
+      {
+        "latent_neighbour": "AEARCTR-0013548",
+        "latent_similarity": 0.6037,
+        "lexical_similarity": 0.0626,
+        "neighbour_title": "AI and Online Interactions",
+        "plan": "AEARCTR-0014503",
+        "plan_title": "Understanding the Effect of AI Interaction on the Need to Socialize"
       }
     ],
     "k": 6,
     "latent_hit": 0.6,
     "lexical_floor": 0.2,
-    "mean_latent_max_sim": 0.6955,
-    "mean_lexical_max_sim": 0.2398,
-    "mean_topk_overlap": 0.4729,
+    "mean_latent_max_sim": 0.6878,
+    "mean_lexical_max_sim": 0.2243,
+    "mean_topk_overlap": 0.4806,
     "n_components": 300,
-    "n_docs": 13226,
+    "n_docs": 13228,
     "n_features": 200000,
-    "n_latent_only_pairs": 851,
-    "pct_rows_with_latent_only_hit": 44.75,
+    "n_latent_only_pairs": 758,
+    "pct_rows_with_latent_only_hit": 42.0,
     "sample": 800,
-    "seconds": 22.8,
+    "seconds": 27.7,
     "status": "measured"
   }
 }
