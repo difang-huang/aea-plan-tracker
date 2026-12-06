@@ -3,8 +3,8 @@
     "examples": [
       {
         "latent_neighbour": "AEARCTR-0018810",
-        "latent_similarity": 0.6842,
-        "lexical_similarity": 0.0854,
+        "latent_similarity": 0.6837,
+        "lexical_similarity": 0.0855,
         "neighbour_title": "Optimization Incentives, Learning, and Strategy Selection in Indefinitely Repeated Prisoner's Dilemmas",
         "plan": "AEARCTR-0018023",
         "plan_title": "Cooperation and Spillovers under Group-Level Regulatory Allocation"
@@ -12,114 +12,114 @@
       {
         "latent_neighbour": "AEARCTR-0005369",
         "latent_similarity": 0.6573,
-        "lexical_similarity": 0.0946,
+        "lexical_similarity": 0.0945,
         "neighbour_title": "Exchanging Private Information to Sustain Cooperation in Noisy, Indefinitely Repeated Interactions",
         "plan": "AEARCTR-0018023",
         "plan_title": "Cooperation and Spillovers under Group-Level Regulatory Allocation"
       },
       {
         "latent_neighbour": "AEARCTR-0019229",
-        "latent_similarity": 0.7032,
-        "lexical_similarity": 0.1077,
+        "latent_similarity": 0.7031,
+        "lexical_similarity": 0.1081,
         "neighbour_title": "Activating AI Tutoring for Foundational Learning at Scale in Jordan",
         "plan": "AEARCTR-0018041",
         "plan_title": "Early Exposure to AI Training and Students\u2019 Educational Trajectories in Ethiopia"
       },
       {
         "latent_neighbour": "AEARCTR-0013732",
-        "latent_similarity": 0.6747,
-        "lexical_similarity": 0.1025,
+        "latent_similarity": 0.6749,
+        "lexical_similarity": 0.103,
         "neighbour_title": "Offline Libraries and Student Learning in Remote Areas",
         "plan": "AEARCTR-0018041",
         "plan_title": "Early Exposure to AI Training and Students\u2019 Educational Trajectories in Ethiopia"
       },
       {
         "latent_neighbour": "AEARCTR-0013193",
-        "latent_similarity": 0.622,
-        "lexical_similarity": 0.094,
+        "latent_similarity": 0.6215,
+        "lexical_similarity": 0.0941,
         "neighbour_title": "Two-Sided Financial Technology Underadoption: A Field Experiment",
         "plan": "AEARCTR-0010928",
         "plan_title": "Leveraging digital finance in Ethiopia"
       },
       {
         "latent_neighbour": "AEARCTR-0017033",
-        "latent_similarity": 0.6314,
-        "lexical_similarity": 0.0929,
+        "latent_similarity": 0.6317,
+        "lexical_similarity": 0.0937,
         "neighbour_title": "Is sharing caring? Disentangling prosociality from virtue signalling",
         "plan": "AEARCTR-0017402",
         "plan_title": "Warm Glow, Scope and Parochialism: A Natural Field Experiment After the Climate Law Referendum"
       },
       {
         "latent_neighbour": "AEARCTR-0018028",
-        "latent_similarity": 0.6089,
-        "lexical_similarity": 0.0937,
+        "latent_similarity": 0.6092,
+        "lexical_similarity": 0.094,
         "neighbour_title": "Choice set structure and donation decisions: a field experiment",
         "plan": "AEARCTR-0017402",
         "plan_title": "Warm Glow, Scope and Parochialism: A Natural Field Experiment After the Climate Law Referendum"
       },
       {
         "latent_neighbour": "AEARCTR-0011408",
-        "latent_similarity": 0.6211,
-        "lexical_similarity": 0.1443,
+        "latent_similarity": 0.6214,
+        "lexical_similarity": 0.1434,
         "neighbour_title": "VC Fund Managers\u2019 Characteristics and Asset Allocates\u2019 Investment Decisions",
         "plan": "AEARCTR-0007973",
         "plan_title": "Investor Characteristics and Startups Decision"
       },
       {
         "latent_neighbour": "AEARCTR-0012959",
-        "latent_similarity": 0.6001,
-        "lexical_similarity": 0.1343,
+        "latent_similarity": 0.6,
+        "lexical_similarity": 0.1335,
         "neighbour_title": "Do attitudes towards policy changes depend on beliefs about policy levels?",
         "plan": "AEARCTR-0007973",
         "plan_title": "Investor Characteristics and Startups Decision"
       },
       {
         "latent_neighbour": "AEARCTR-0014385",
-        "latent_similarity": 0.6179,
-        "lexical_similarity": 0.063,
+        "latent_similarity": 0.6185,
+        "lexical_similarity": 0.0632,
         "neighbour_title": "The Effect of NetzDG on Social Media in Germany",
         "plan": "AEARCTR-0013296",
         "plan_title": "When U.S. Liberals Demand More Censorship"
       },
       {
         "latent_neighbour": "AEARCTR-0020265",
-        "latent_similarity": 0.6119,
-        "lexical_similarity": 0.0795,
+        "latent_similarity": 0.6129,
+        "lexical_similarity": 0.0799,
         "neighbour_title": "Political persuasion by social media accounts of different stripes",
         "plan": "AEARCTR-0013296",
         "plan_title": "When U.S. Liberals Demand More Censorship"
       },
       {
         "latent_neighbour": "AEARCTR-0011296",
-        "latent_similarity": 0.6046,
-        "lexical_similarity": 0.0778,
+        "latent_similarity": 0.6051,
+        "lexical_similarity": 0.078,
         "neighbour_title": "Improving News Consumption on Social Media through Nudges",
         "plan": "AEARCTR-0013296",
         "plan_title": "When U.S. Liberals Demand More Censorship"
       },
       {
+        "latent_neighbour": "AEARCTR-0019704",
+        "latent_similarity": 0.6025,
+        "lexical_similarity": 0.0843,
+        "neighbour_title": "The Engagement Effects of Partisan Negativity in Social Media Posts: A Randomised Field Experiment",
+        "plan": "AEARCTR-0013296",
+        "plan_title": "When U.S. Liberals Demand More Censorship"
+      },
+      {
         "latent_neighbour": "AEARCTR-0010218",
-        "latent_similarity": 0.6339,
-        "lexical_similarity": 0.0789,
+        "latent_similarity": 0.6342,
+        "lexical_similarity": 0.0803,
         "neighbour_title": "Willingness to pay to access information about aflatoxin",
         "plan": "AEARCTR-0016249",
         "plan_title": "Co-production of knowledge and strategies to enhance the cyanide-safe cassava value chain in Nigeria"
       },
       {
         "latent_neighbour": "AEARCTR-0009759",
-        "latent_similarity": 0.6033,
-        "lexical_similarity": 0.0913,
+        "latent_similarity": 0.6039,
+        "lexical_similarity": 0.0926,
         "neighbour_title": "Food safety training and rating programs for informal processed food markets in Northern Ghana",
         "plan": "AEARCTR-0016249",
         "plan_title": "Co-production of knowledge and strategies to enhance the cyanide-safe cassava value chain in Nigeria"
-      },
-      {
-        "latent_neighbour": "AEARCTR-0013548",
-        "latent_similarity": 0.6037,
-        "lexical_similarity": 0.0626,
-        "neighbour_title": "AI and Online Interactions",
-        "plan": "AEARCTR-0014503",
-        "plan_title": "Understanding the Effect of AI Interaction on the Need to Socialize"
       }
     ],
     "k": 6,
@@ -127,14 +127,14 @@
     "lexical_floor": 0.2,
     "mean_latent_max_sim": 0.6878,
     "mean_lexical_max_sim": 0.2243,
-    "mean_topk_overlap": 0.4806,
+    "mean_topk_overlap": 0.4802,
     "n_components": 300,
     "n_docs": 13228,
     "n_features": 200000,
-    "n_latent_only_pairs": 758,
-    "pct_rows_with_latent_only_hit": 42.0,
+    "n_latent_only_pairs": 766,
+    "pct_rows_with_latent_only_hit": 42.38,
     "sample": 800,
-    "seconds": 27.7,
+    "seconds": 24.2,
     "status": "measured"
   }
 }
