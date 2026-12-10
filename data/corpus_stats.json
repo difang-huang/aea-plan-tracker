@@ -2,139 +2,139 @@
   "similarity_probe": {
     "examples": [
       {
-        "latent_neighbour": "AEARCTR-0000116",
-        "latent_similarity": 0.651,
-        "lexical_similarity": 0.1033,
-        "neighbour_title": "The Impact of Improved Access to Formal Financial Institutions in Rural Tamil Nadu: Evidence from a Randomized Control Trial",
-        "plan": "AEARCTR-0008594",
-        "plan_title": "Savings groups in rural Peru"
+        "latent_neighbour": "AEARCTR-0003981",
+        "latent_similarity": 0.7187,
+        "lexical_similarity": 0.1135,
+        "neighbour_title": "Parental Beliefs, Investments, and Child Development : Evidence from a Large-Scale Experiment of Chile's \u201cNadie es Perfecto\u201d",
+        "plan": "AEARCTR-0008025",
+        "plan_title": "Cost-effectiveness of two parenting interventions in C\u00f4te d\u2019Ivoire"
       },
       {
-        "latent_neighbour": "AEARCTR-0008612",
-        "latent_similarity": 0.61,
-        "lexical_similarity": 0.0734,
-        "neighbour_title": "Minimum Contribution Mechanism",
-        "plan": "AEARCTR-0014336",
-        "plan_title": "Carrot and Stick"
+        "latent_neighbour": "AEARCTR-0001384",
+        "latent_similarity": 0.714,
+        "lexical_similarity": 0.105,
+        "neighbour_title": "Evaluation of the \"OneSky\" Early Childhood Intervention Programme",
+        "plan": "AEARCTR-0008025",
+        "plan_title": "Cost-effectiveness of two parenting interventions in C\u00f4te d\u2019Ivoire"
       },
       {
-        "latent_neighbour": "AEARCTR-0006128",
-        "latent_similarity": 0.606,
-        "lexical_similarity": 0.0709,
-        "neighbour_title": "Moral Wiggle Room in Public Good Contributions",
-        "plan": "AEARCTR-0014336",
-        "plan_title": "Carrot and Stick"
+        "latent_neighbour": "AEARCTR-0000657",
+        "latent_similarity": 0.7091,
+        "lexical_similarity": 0.1096,
+        "neighbour_title": "Impact Evaluation of Nadie es Perfecto, a Program to Improve Parenting Skills in Chile",
+        "plan": "AEARCTR-0008025",
+        "plan_title": "Cost-effectiveness of two parenting interventions in C\u00f4te d\u2019Ivoire"
       },
       {
-        "latent_neighbour": "AEARCTR-0012713",
-        "latent_similarity": 0.605,
-        "lexical_similarity": 0.0782,
-        "neighbour_title": "Can Generosity Save Cooperation? Evidence from a Cross-Cultural Public Goods Game",
-        "plan": "AEARCTR-0014336",
-        "plan_title": "Carrot and Stick"
+        "latent_neighbour": "AEARCTR-0002913",
+        "latent_similarity": 0.6987,
+        "lexical_similarity": 0.1237,
+        "neighbour_title": "Testing Means to Scale Early Childhood Development Interventions in Rural Kenya",
+        "plan": "AEARCTR-0008025",
+        "plan_title": "Cost-effectiveness of two parenting interventions in C\u00f4te d\u2019Ivoire"
       },
       {
-        "latent_neighbour": "AEARCTR-0015528",
-        "latent_similarity": 0.6218,
-        "lexical_similarity": 0.1011,
-        "neighbour_title": "Long(er)-term Effects of the Targeting the Ultra Poor Program",
-        "plan": "AEARCTR-0019472",
-        "plan_title": "Cash, Income Generating Activities, and Parental Training for Vulnerable Families in Malawi"
+        "latent_neighbour": "AEARCTR-0009789",
+        "latent_similarity": 0.6911,
+        "lexical_similarity": 0.1041,
+        "neighbour_title": "Perfecting Parenting: An evaluation of an integrated parenting program in rural China",
+        "plan": "AEARCTR-0008025",
+        "plan_title": "Cost-effectiveness of two parenting interventions in C\u00f4te d\u2019Ivoire"
       },
       {
-        "latent_neighbour": "AEARCTR-0015207",
-        "latent_similarity": 0.6144,
-        "lexical_similarity": 0.1049,
-        "neighbour_title": "Evaluation of the Takunda Resilience Food Security Activity in Zimbabwe",
-        "plan": "AEARCTR-0019472",
-        "plan_title": "Cash, Income Generating Activities, and Parental Training for Vulnerable Families in Malawi"
+        "latent_neighbour": "AEARCTR-0015448",
+        "latent_similarity": 0.7651,
+        "lexical_similarity": 0.1267,
+        "neighbour_title": "Are Elites Meritocratic and Efficiency-Seeking? Evidence from MBA Students",
+        "plan": "AEARCTR-0018070",
+        "plan_title": "Equality of Opportunity and Preferences for Redistribution"
+      },
+      {
+        "latent_neighbour": "AEARCTR-0003980",
+        "latent_similarity": 0.7419,
+        "lexical_similarity": 0.1165,
+        "neighbour_title": "Fairness Across the World",
+        "plan": "AEARCTR-0018070",
+        "plan_title": "Equality of Opportunity and Preferences for Redistribution"
+      },
+      {
+        "latent_neighbour": "AEARCTR-0012346",
+        "latent_similarity": 0.7304,
+        "lexical_similarity": 0.1063,
+        "neighbour_title": "Born That Way: Fairness Considerations about Genetics",
+        "plan": "AEARCTR-0018070",
+        "plan_title": "Equality of Opportunity and Preferences for Redistribution"
+      },
+      {
+        "latent_neighbour": "AEARCTR-0013215",
+        "latent_similarity": 0.7328,
+        "lexical_similarity": 0.1565,
+        "neighbour_title": "Outside Options and Gender Gap in Tournament Entry",
+        "plan": "AEARCTR-0001898",
+        "plan_title": "A field experiment on the malleability of willingness to compete"
+      },
+      {
+        "latent_neighbour": "AEARCTR-0005112",
+        "latent_similarity": 0.705,
+        "lexical_similarity": 0.1194,
+        "neighbour_title": "A Design-Based Approach Towards Understanding Gender Differences in Tournament Entry",
+        "plan": "AEARCTR-0001898",
+        "plan_title": "A field experiment on the malleability of willingness to compete"
       },
       {
         "latent_neighbour": "AEARCTR-0002947",
-        "latent_similarity": 0.7107,
-        "lexical_similarity": 0.0897,
+        "latent_similarity": 0.7088,
+        "lexical_similarity": 0.0891,
         "neighbour_title": "Tikichuela Early Mathematics",
         "plan": "AEARCTR-0002241",
         "plan_title": "Leveling the playing field: An intervention to promote school readiness and human potential"
       },
       {
         "latent_neighbour": "AEARCTR-0008061",
-        "latent_similarity": 0.6859,
-        "lexical_similarity": 0.1054,
+        "latent_similarity": 0.6762,
+        "lexical_similarity": 0.1046,
         "neighbour_title": "Impact of Preschool on School Preparedness: Evidence from a Nationwide RCT in Finland",
         "plan": "AEARCTR-0002241",
         "plan_title": "Leveling the playing field: An intervention to promote school readiness and human potential"
       },
       {
         "latent_neighbour": "AEARCTR-0008234",
-        "latent_similarity": 0.6525,
-        "lexical_similarity": 0.0939,
+        "latent_similarity": 0.6554,
+        "lexical_similarity": 0.0936,
         "neighbour_title": "School Readiness and Summer Slide: Supporting Parents in the Summer Before Kindergarten",
         "plan": "AEARCTR-0002241",
         "plan_title": "Leveling the playing field: An intervention to promote school readiness and human potential"
       },
       {
-        "latent_neighbour": "AEARCTR-0018994",
-        "latent_similarity": 0.6301,
-        "lexical_similarity": 0.11,
-        "neighbour_title": "Windows of Opportunity",
-        "plan": "AEARCTR-0015641",
-        "plan_title": "Group Therapy and Mental Health: Evidence from India"
+        "latent_neighbour": "AEARCTR-0009765",
+        "latent_similarity": 0.7228,
+        "lexical_similarity": 0.1031,
+        "neighbour_title": "Uganda Coffee Agronomy Training Impact Evaluation",
+        "plan": "AEARCTR-0017452",
+        "plan_title": "Effectiveness of Sustainable Land Management Training for Maize Farmers in Benin"
       },
       {
-        "latent_neighbour": "AEARCTR-0015221",
-        "latent_similarity": 0.6213,
-        "lexical_similarity": 0.0776,
-        "neighbour_title": "The Impact of Digital Mental Health Technology on Mental Health, Education, and Economic Outlook of Young Adults",
-        "plan": "AEARCTR-0015641",
-        "plan_title": "Group Therapy and Mental Health: Evidence from India"
-      },
-      {
-        "latent_neighbour": "AEARCTR-0019911",
-        "latent_similarity": 0.615,
-        "lexical_similarity": 0.09,
-        "neighbour_title": "Knowledge Barriers to Mental Health Care",
-        "plan": "AEARCTR-0015641",
-        "plan_title": "Group Therapy and Mental Health: Evidence from India"
-      },
-      {
-        "latent_neighbour": "AEARCTR-0013260",
-        "latent_similarity": 0.6423,
-        "lexical_similarity": 0.0765,
-        "neighbour_title": "Impact of Large Loans on Microenterprises in Chile",
-        "plan": "AEARCTR-0014536",
-        "plan_title": "Visual Nudges in Lending"
-      },
-      {
-        "latent_neighbour": "AEARCTR-0005187",
-        "latent_similarity": 0.6253,
-        "lexical_similarity": 0.0735,
-        "neighbour_title": "Algorithms & Credit Outcomes",
-        "plan": "AEARCTR-0014536",
-        "plan_title": "Visual Nudges in Lending"
-      },
-      {
-        "latent_neighbour": "AEARCTR-0011651",
-        "latent_similarity": 0.6601,
-        "lexical_similarity": 0.1084,
-        "neighbour_title": "Recruitment Screening with Human and Artificial Intelligence",
-        "plan": "AEARCTR-0013527",
-        "plan_title": "The Impact of AI-assistance on Recruitment Judgment"
+        "latent_neighbour": "AEARCTR-0011018",
+        "latent_similarity": 0.6823,
+        "lexical_similarity": 0.1292,
+        "neighbour_title": "The longer-term adoption patterns of organic farming practices",
+        "plan": "AEARCTR-0017452",
+        "plan_title": "Effectiveness of Sustainable Land Management Training for Maize Farmers in Benin"
       }
     ],
     "k": 6,
     "latent_hit": 0.6,
     "lexical_floor": 0.2,
-    "mean_latent_max_sim": 0.6876,
-    "mean_lexical_max_sim": 0.2264,
-    "mean_topk_overlap": 0.4681,
+    "mean_latent_max_sim": 0.6871,
+    "mean_lexical_max_sim": 0.2311,
+    "mean_topk_overlap": 0.476,
     "n_components": 300,
-    "n_docs": 13261,
+    "n_docs": 13267,
     "n_features": 200000,
-    "n_latent_only_pairs": 830,
-    "pct_rows_with_latent_only_hit": 44.75,
+    "n_latent_only_pairs": 846,
+    "pct_rows_with_latent_only_hit": 44.12,
     "sample": 800,
-    "seconds": 26.7,
+    "seconds": 23.3,
     "status": "measured"
   }
 }
