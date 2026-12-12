@@ -2,139 +2,139 @@
   "similarity_probe": {
     "examples": [
       {
+        "latent_neighbour": "AEARCTR-0017917",
+        "latent_similarity": 0.7184,
+        "lexical_similarity": 0.0945,
+        "neighbour_title": "The Personalization Trap: Does AI Tutoring Build Learners or Dependence?",
+        "plan": "AEARCTR-0018079",
+        "plan_title": "Testing the efficacy of AI tutoring in secondary mathematics: A scaled RCT in UK classrooms"
+      },
+      {
+        "latent_neighbour": "AEARCTR-0018643",
+        "latent_similarity": 0.6759,
+        "lexical_similarity": 0.1032,
+        "neighbour_title": "NUMI: A Within-Class Randomized Evaluation of AI-Tutoring in Mastery-Based Computer-Assisted Math Learning",
+        "plan": "AEARCTR-0018079",
+        "plan_title": "Testing the efficacy of AI tutoring in secondary mathematics: A scaled RCT in UK classrooms"
+      },
+      {
         "latent_neighbour": "AEARCTR-0013215",
-        "latent_similarity": 0.7338,
-        "lexical_similarity": 0.1563,
+        "latent_similarity": 0.735,
+        "lexical_similarity": 0.1573,
         "neighbour_title": "Outside Options and Gender Gap in Tournament Entry",
         "plan": "AEARCTR-0001898",
         "plan_title": "A field experiment on the malleability of willingness to compete"
       },
       {
         "latent_neighbour": "AEARCTR-0005112",
-        "latent_similarity": 0.7046,
-        "lexical_similarity": 0.1186,
+        "latent_similarity": 0.7051,
+        "lexical_similarity": 0.1194,
         "neighbour_title": "A Design-Based Approach Towards Understanding Gender Differences in Tournament Entry",
         "plan": "AEARCTR-0001898",
         "plan_title": "A field experiment on the malleability of willingness to compete"
       },
       {
-        "latent_neighbour": "AEARCTR-0007910",
-        "latent_similarity": 0.632,
-        "lexical_similarity": 0.0759,
-        "neighbour_title": "Evaluation of Demand-led Vocational Training Programs in Pakistan",
-        "plan": "AEARCTR-0018098",
-        "plan_title": "Intensifying vs Targeting Support"
-      },
-      {
-        "latent_neighbour": "AEARCTR-0017242",
-        "latent_similarity": 0.664,
-        "lexical_similarity": 0.0847,
-        "neighbour_title": "The Effects of Village-level and Household-level Nutrition Programs on Child Nutrition: Evidence from a Field Experiment in Niger",
-        "plan": "AEARCTR-0014350",
-        "plan_title": "Maternal and Child Nutritional Health: Evaluating the Impacts of Gender-Differentiated Interventions in Central Uganda"
-      },
-      {
-        "latent_neighbour": "AEARCTR-0003848",
-        "latent_similarity": 0.6521,
-        "lexical_similarity": 0.0764,
-        "neighbour_title": "Orange flesh sweet potato as a solution to vitamin A deficiency in the Indian context",
-        "plan": "AEARCTR-0014350",
-        "plan_title": "Maternal and Child Nutritional Health: Evaluating the Impacts of Gender-Differentiated Interventions in Central Uganda"
-      },
-      {
-        "latent_neighbour": "AEARCTR-0009970",
-        "latent_similarity": 0.6317,
-        "lexical_similarity": 0.0957,
-        "neighbour_title": "The Effects of a Community-driven Nutrition Approach and Block Grants on Child Nutrition in Madagascar",
-        "plan": "AEARCTR-0014350",
-        "plan_title": "Maternal and Child Nutritional Health: Evaluating the Impacts of Gender-Differentiated Interventions in Central Uganda"
-      },
-      {
-        "latent_neighbour": "AEARCTR-0013524",
-        "latent_similarity": 0.6264,
-        "lexical_similarity": 0.0904,
-        "neighbour_title": "Impact of an Integrated Community-Based Nutrition Intervention on the Growth of Under five children in Abia State",
-        "plan": "AEARCTR-0014350",
-        "plan_title": "Maternal and Child Nutritional Health: Evaluating the Impacts of Gender-Differentiated Interventions in Central Uganda"
-      },
-      {
-        "latent_neighbour": "AEARCTR-0014625",
-        "latent_similarity": 0.6146,
-        "lexical_similarity": 0.087,
-        "neighbour_title": "The effect of informational sessions on student\u2019s college application: evidence from a policy experiment in France",
-        "plan": "AEARCTR-0010763",
-        "plan_title": "Encouraging Government Higher Education Scholarship Application through Motivation and Information Intervention: Randomized Controlled Trial in Indonesia"
-      },
-      {
-        "latent_neighbour": "AEARCTR-0001059",
-        "latent_similarity": 0.6106,
+        "latent_neighbour": "AEARCTR-0004336",
+        "latent_similarity": 0.6294,
         "lexical_similarity": 0.0804,
-        "neighbour_title": "Investing in Schooling In Chile: The Role of Information about Financial Aid for Higher Education",
-        "plan": "AEARCTR-0010763",
-        "plan_title": "Encouraging Government Higher Education Scholarship Application through Motivation and Information Intervention: Randomized Controlled Trial in Indonesia"
+        "neighbour_title": "The Power of Agency and Agricultural Transformation: Evidence from India",
+        "plan": "AEARCTR-0010765",
+        "plan_title": "The Impact of Experiential Learning Interventions on Sustainable Water Management: Evidence from a Randomized Control Trial in India"
       },
       {
         "latent_neighbour": "AEARCTR-0002419",
-        "latent_similarity": 0.6975,
-        "lexical_similarity": 0.1028,
+        "latent_similarity": 0.6947,
+        "lexical_similarity": 0.1019,
         "neighbour_title": "Impact and Mechanisms: Why Consulting Matters in Human Capital Intensive Organizations. Evidence from a Field Experiment on Teacher Coaching.",
         "plan": "AEARCTR-0002242",
         "plan_title": "Two Teachers: A randomized controlled trial investigating complementarities between teacher student ratio and evidence-based practice"
       },
       {
-        "latent_neighbour": "AEARCTR-0000405",
-        "latent_similarity": 0.6864,
-        "lexical_similarity": 0.086,
-        "neighbour_title": "READING CATCH-UP PROJECT: THE IMPACT OF AN 11-WEEK TEACHER SUPPORT PROGRAMME ON PUPIL READING PROFICIENCY",
-        "plan": "AEARCTR-0002242",
-        "plan_title": "Two Teachers: A randomized controlled trial investigating complementarities between teacher student ratio and evidence-based practice"
-      },
-      {
         "latent_neighbour": "AEARCTR-0002800",
-        "latent_similarity": 0.6839,
-        "lexical_similarity": 0.0912,
+        "latent_similarity": 0.6912,
+        "lexical_similarity": 0.0916,
         "neighbour_title": "Mimate Preschool Mathematics in Peru 2012",
         "plan": "AEARCTR-0002242",
         "plan_title": "Two Teachers: A randomized controlled trial investigating complementarities between teacher student ratio and evidence-based practice"
       },
       {
-        "latent_neighbour": "AEARCTR-0012145",
-        "latent_similarity": 0.6923,
-        "lexical_similarity": 0.1132,
-        "neighbour_title": "Inflation Literacy, Inflation Expectations, and Trust in the Central Bank: A Survey Experiment",
-        "plan": "AEARCTR-0015653",
-        "plan_title": "How Does the Green Transition Impact Inflation Expectations? The Role for Speed of Transition and Monetary and Fiscal Policies"
+        "latent_neighbour": "AEARCTR-0000405",
+        "latent_similarity": 0.6881,
+        "lexical_similarity": 0.0856,
+        "neighbour_title": "READING CATCH-UP PROJECT: THE IMPACT OF AN 11-WEEK TEACHER SUPPORT PROGRAMME ON PUPIL READING PROFICIENCY",
+        "plan": "AEARCTR-0002242",
+        "plan_title": "Two Teachers: A randomized controlled trial investigating complementarities between teacher student ratio and evidence-based practice"
       },
       {
-        "latent_neighbour": "AEARCTR-0010710",
-        "latent_similarity": 0.6852,
-        "lexical_similarity": 0.1182,
-        "neighbour_title": "Credibility Gains from Communicating with the Public: Evidence from the ECB\u2019s new Monetary Policy Strategy",
-        "plan": "AEARCTR-0015653",
-        "plan_title": "How Does the Green Transition Impact Inflation Expectations? The Role for Speed of Transition and Monetary and Fiscal Policies"
+        "latent_neighbour": "AEARCTR-0005311",
+        "latent_similarity": 0.6155,
+        "lexical_similarity": 0.0789,
+        "neighbour_title": "Salience Effects in Portfolio Selection",
+        "plan": "AEARCTR-0013337",
+        "plan_title": "Characterization Failure, Confidence, and Choice: A Behavioral Welfare Analysis of Decisions Under Risk and Certainty"
       },
       {
-        "latent_neighbour": "AEARCTR-0005378",
-        "latent_similarity": 0.663,
-        "lexical_similarity": 0.1045,
-        "neighbour_title": "FORWARD GUIDANCE AND HOUSEHOLD EXPECTATIONS",
-        "plan": "AEARCTR-0015653",
-        "plan_title": "How Does the Green Transition Impact Inflation Expectations? The Role for Speed of Transition and Monetary and Fiscal Policies"
+        "latent_neighbour": "AEARCTR-0018528",
+        "latent_similarity": 0.6687,
+        "lexical_similarity": 0.0742,
+        "neighbour_title": "Investigating the Retrieval Effect with and without AI Support: A Randomized Controlled Trial among College Students",
+        "plan": "AEARCTR-0019893",
+        "plan_title": "Agentic AI in the Classroom: Frontier or European AI tutors? A pre-analysis plan"
+      },
+      {
+        "latent_neighbour": "AEARCTR-0018293",
+        "latent_similarity": 0.6355,
+        "lexical_similarity": 0.0857,
+        "neighbour_title": "Endogenous AI Use and the Labor Productivity Distribution",
+        "plan": "AEARCTR-0019893",
+        "plan_title": "Agentic AI in the Classroom: Frontier or European AI tutors? A pre-analysis plan"
+      },
+      {
+        "latent_neighbour": "AEARCTR-0019329",
+        "latent_similarity": 0.6317,
+        "lexical_similarity": 0.0824,
+        "neighbour_title": "AI Tutoring After Mistakes: A Yearlong Randomized Evaluation of NUMI in Middle-School Response to Intervention",
+        "plan": "AEARCTR-0019893",
+        "plan_title": "Agentic AI in the Classroom: Frontier or European AI tutors? A pre-analysis plan"
+      },
+      {
+        "latent_neighbour": "AEARCTR-0018643",
+        "latent_similarity": 0.6289,
+        "lexical_similarity": 0.085,
+        "neighbour_title": "NUMI: A Within-Class Randomized Evaluation of AI-Tutoring in Mastery-Based Computer-Assisted Math Learning",
+        "plan": "AEARCTR-0019893",
+        "plan_title": "Agentic AI in the Classroom: Frontier or European AI tutors? A pre-analysis plan"
+      },
+      {
+        "latent_neighbour": "AEARCTR-0018079",
+        "latent_similarity": 0.6285,
+        "lexical_similarity": 0.0881,
+        "neighbour_title": "Testing the efficacy of AI tutoring in secondary mathematics: A scaled RCT in UK classrooms",
+        "plan": "AEARCTR-0019893",
+        "plan_title": "Agentic AI in the Classroom: Frontier or European AI tutors? A pre-analysis plan"
+      },
+      {
+        "latent_neighbour": "AEARCTR-0000888",
+        "latent_similarity": 0.6622,
+        "lexical_similarity": 0.0804,
+        "neighbour_title": "Innovative approaches to addressing gender gaps in productivity and earnings",
+        "plan": "AEARCTR-0014563",
+        "plan_title": "Training and Entrepreneurship: Evidence from Ghana"
       }
     ],
     "k": 6,
     "latent_hit": 0.6,
     "lexical_floor": 0.2,
-    "mean_latent_max_sim": 0.6867,
-    "mean_lexical_max_sim": 0.2322,
-    "mean_topk_overlap": 0.4742,
+    "mean_latent_max_sim": 0.6921,
+    "mean_lexical_max_sim": 0.2389,
+    "mean_topk_overlap": 0.4769,
     "n_components": 300,
-    "n_docs": 13274,
+    "n_docs": 13275,
     "n_features": 200000,
-    "n_latent_only_pairs": 744,
-    "pct_rows_with_latent_only_hit": 40.5,
+    "n_latent_only_pairs": 773,
+    "pct_rows_with_latent_only_hit": 41.75,
     "sample": 800,
-    "seconds": 22.3,
+    "seconds": 16.4,
     "status": "measured"
   }
 }
