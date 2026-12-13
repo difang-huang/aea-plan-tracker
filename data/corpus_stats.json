@@ -2,139 +2,139 @@
   "similarity_probe": {
     "examples": [
       {
-        "latent_neighbour": "AEARCTR-0017917",
-        "latent_similarity": 0.7184,
-        "lexical_similarity": 0.0945,
-        "neighbour_title": "The Personalization Trap: Does AI Tutoring Build Learners or Dependence?",
-        "plan": "AEARCTR-0018079",
-        "plan_title": "Testing the efficacy of AI tutoring in secondary mathematics: A scaled RCT in UK classrooms"
+        "latent_neighbour": "AEARCTR-0006228",
+        "latent_similarity": 0.6462,
+        "lexical_similarity": 0.0726,
+        "neighbour_title": "Making Information Actionable: Experimental Evidence from Kenyan Courts",
+        "plan": "AEARCTR-0008607",
+        "plan_title": "Improving the Quality of Legal Aid: Impact Evaluation of Tech-Enabled Mediation in Peru"
       },
       {
-        "latent_neighbour": "AEARCTR-0018643",
-        "latent_similarity": 0.6759,
-        "lexical_similarity": 0.1032,
-        "neighbour_title": "NUMI: A Within-Class Randomized Evaluation of AI-Tutoring in Mastery-Based Computer-Assisted Math Learning",
-        "plan": "AEARCTR-0018079",
-        "plan_title": "Testing the efficacy of AI tutoring in secondary mathematics: A scaled RCT in UK classrooms"
+        "latent_neighbour": "AEARCTR-0011591",
+        "latent_similarity": 0.6053,
+        "lexical_similarity": 0.0806,
+        "neighbour_title": "Malaysia Correspondence Study",
+        "plan": "AEARCTR-0016396",
+        "plan_title": "Hiring in Lead and Supplier Organizations"
+      },
+      {
+        "latent_neighbour": "AEARCTR-0019244",
+        "latent_similarity": 0.6013,
+        "lexical_similarity": 0.1104,
+        "neighbour_title": "Social Identity and Hiring Outcomes in the Turkish Labor Market: A Correspondence Experiment",
+        "plan": "AEARCTR-0016396",
+        "plan_title": "Hiring in Lead and Supplier Organizations"
       },
       {
         "latent_neighbour": "AEARCTR-0013215",
-        "latent_similarity": 0.735,
-        "lexical_similarity": 0.1573,
+        "latent_similarity": 0.7339,
+        "lexical_similarity": 0.1566,
         "neighbour_title": "Outside Options and Gender Gap in Tournament Entry",
         "plan": "AEARCTR-0001898",
         "plan_title": "A field experiment on the malleability of willingness to compete"
       },
       {
         "latent_neighbour": "AEARCTR-0005112",
-        "latent_similarity": 0.7051,
-        "lexical_similarity": 0.1194,
+        "latent_similarity": 0.7032,
+        "lexical_similarity": 0.1184,
         "neighbour_title": "A Design-Based Approach Towards Understanding Gender Differences in Tournament Entry",
         "plan": "AEARCTR-0001898",
         "plan_title": "A field experiment on the malleability of willingness to compete"
       },
       {
+        "latent_neighbour": "AEARCTR-0003820",
+        "latent_similarity": 0.607,
+        "lexical_similarity": 0.0791,
+        "neighbour_title": "Learning: Retractions versus Novel Information",
+        "plan": "AEARCTR-0014353",
+        "plan_title": "Information Complexity and Bias"
+      },
+      {
         "latent_neighbour": "AEARCTR-0004336",
-        "latent_similarity": 0.6294,
-        "lexical_similarity": 0.0804,
+        "latent_similarity": 0.6313,
+        "lexical_similarity": 0.0812,
         "neighbour_title": "The Power of Agency and Agricultural Transformation: Evidence from India",
         "plan": "AEARCTR-0010765",
         "plan_title": "The Impact of Experiential Learning Interventions on Sustainable Water Management: Evidence from a Randomized Control Trial in India"
       },
       {
+        "latent_neighbour": "AEARCTR-0010180",
+        "latent_similarity": 0.707,
+        "lexical_similarity": 0.1175,
+        "neighbour_title": "History-dependent fairness preferences - study 2",
+        "plan": "AEARCTR-0019498",
+        "plan_title": "Human Oversight of AI Redistributive Decisions - Study 2"
+      },
+      {
+        "latent_neighbour": "AEARCTR-0016247",
+        "latent_similarity": 0.7045,
+        "lexical_similarity": 0.1116,
+        "neighbour_title": "Fairness in Winner-Take-All Markets: A follow-up study",
+        "plan": "AEARCTR-0019498",
+        "plan_title": "Human Oversight of AI Redistributive Decisions - Study 2"
+      },
+      {
         "latent_neighbour": "AEARCTR-0002419",
-        "latent_similarity": 0.6947,
-        "lexical_similarity": 0.1019,
+        "latent_similarity": 0.6978,
+        "lexical_similarity": 0.1024,
         "neighbour_title": "Impact and Mechanisms: Why Consulting Matters in Human Capital Intensive Organizations. Evidence from a Field Experiment on Teacher Coaching.",
         "plan": "AEARCTR-0002242",
         "plan_title": "Two Teachers: A randomized controlled trial investigating complementarities between teacher student ratio and evidence-based practice"
       },
       {
         "latent_neighbour": "AEARCTR-0002800",
-        "latent_similarity": 0.6912,
-        "lexical_similarity": 0.0916,
+        "latent_similarity": 0.6903,
+        "lexical_similarity": 0.0911,
         "neighbour_title": "Mimate Preschool Mathematics in Peru 2012",
         "plan": "AEARCTR-0002242",
         "plan_title": "Two Teachers: A randomized controlled trial investigating complementarities between teacher student ratio and evidence-based practice"
       },
       {
         "latent_neighbour": "AEARCTR-0000405",
-        "latent_similarity": 0.6881,
-        "lexical_similarity": 0.0856,
+        "latent_similarity": 0.6812,
+        "lexical_similarity": 0.0862,
         "neighbour_title": "READING CATCH-UP PROJECT: THE IMPACT OF AN 11-WEEK TEACHER SUPPORT PROGRAMME ON PUPIL READING PROFICIENCY",
         "plan": "AEARCTR-0002242",
         "plan_title": "Two Teachers: A randomized controlled trial investigating complementarities between teacher student ratio and evidence-based practice"
       },
       {
-        "latent_neighbour": "AEARCTR-0005311",
-        "latent_similarity": 0.6155,
-        "lexical_similarity": 0.0789,
-        "neighbour_title": "Salience Effects in Portfolio Selection",
-        "plan": "AEARCTR-0013337",
-        "plan_title": "Characterization Failure, Confidence, and Choice: A Behavioral Welfare Analysis of Decisions Under Risk and Certainty"
+        "latent_neighbour": "AEARCTR-0020246",
+        "latent_similarity": 0.6691,
+        "lexical_similarity": 0.1135,
+        "neighbour_title": "Confidence-Induced Frictions in Health Insurance Selection",
+        "plan": "AEARCTR-0020316",
+        "plan_title": "From Information to Action: Beliefs, Frictions, and Retirement Decisions"
       },
       {
-        "latent_neighbour": "AEARCTR-0018528",
-        "latent_similarity": 0.6687,
-        "lexical_similarity": 0.0742,
-        "neighbour_title": "Investigating the Retrieval Effect with and without AI Support: A Randomized Controlled Trial among College Students",
-        "plan": "AEARCTR-0019893",
-        "plan_title": "Agentic AI in the Classroom: Frontier or European AI tutors? A pre-analysis plan"
+        "latent_neighbour": "AEARCTR-0019332",
+        "latent_similarity": 0.6229,
+        "lexical_similarity": 0.1056,
+        "neighbour_title": "Gender Coordination and the Sustainability of Housing Investments: Experimental Evidence from Rural Peru",
+        "plan": "AEARCTR-0020316",
+        "plan_title": "From Information to Action: Beliefs, Frictions, and Retirement Decisions"
       },
       {
-        "latent_neighbour": "AEARCTR-0018293",
-        "latent_similarity": 0.6355,
-        "lexical_similarity": 0.0857,
-        "neighbour_title": "Endogenous AI Use and the Labor Productivity Distribution",
-        "plan": "AEARCTR-0019893",
-        "plan_title": "Agentic AI in the Classroom: Frontier or European AI tutors? A pre-analysis plan"
-      },
-      {
-        "latent_neighbour": "AEARCTR-0019329",
-        "latent_similarity": 0.6317,
-        "lexical_similarity": 0.0824,
-        "neighbour_title": "AI Tutoring After Mistakes: A Yearlong Randomized Evaluation of NUMI in Middle-School Response to Intervention",
-        "plan": "AEARCTR-0019893",
-        "plan_title": "Agentic AI in the Classroom: Frontier or European AI tutors? A pre-analysis plan"
-      },
-      {
-        "latent_neighbour": "AEARCTR-0018643",
-        "latent_similarity": 0.6289,
-        "lexical_similarity": 0.085,
-        "neighbour_title": "NUMI: A Within-Class Randomized Evaluation of AI-Tutoring in Mastery-Based Computer-Assisted Math Learning",
-        "plan": "AEARCTR-0019893",
-        "plan_title": "Agentic AI in the Classroom: Frontier or European AI tutors? A pre-analysis plan"
-      },
-      {
-        "latent_neighbour": "AEARCTR-0018079",
-        "latent_similarity": 0.6285,
-        "lexical_similarity": 0.0881,
-        "neighbour_title": "Testing the efficacy of AI tutoring in secondary mathematics: A scaled RCT in UK classrooms",
-        "plan": "AEARCTR-0019893",
-        "plan_title": "Agentic AI in the Classroom: Frontier or European AI tutors? A pre-analysis plan"
-      },
-      {
-        "latent_neighbour": "AEARCTR-0000888",
-        "latent_similarity": 0.6622,
-        "lexical_similarity": 0.0804,
-        "neighbour_title": "Innovative approaches to addressing gender gaps in productivity and earnings",
-        "plan": "AEARCTR-0014563",
-        "plan_title": "Training and Entrepreneurship: Evidence from Ghana"
+        "latent_neighbour": "AEARCTR-0019997",
+        "latent_similarity": 0.6004,
+        "lexical_similarity": 0.0886,
+        "neighbour_title": "Does making the comparison salient change how respondents judge disputed inputs? A survey experiment on two estimates of California's Proposition 40",
+        "plan": "AEARCTR-0020316",
+        "plan_title": "From Information to Action: Beliefs, Frictions, and Retirement Decisions"
       }
     ],
     "k": 6,
     "latent_hit": 0.6,
     "lexical_floor": 0.2,
-    "mean_latent_max_sim": 0.6921,
-    "mean_lexical_max_sim": 0.2389,
-    "mean_topk_overlap": 0.4769,
+    "mean_latent_max_sim": 0.6841,
+    "mean_lexical_max_sim": 0.2219,
+    "mean_topk_overlap": 0.4642,
     "n_components": 300,
-    "n_docs": 13275,
+    "n_docs": 13276,
     "n_features": 200000,
-    "n_latent_only_pairs": 773,
-    "pct_rows_with_latent_only_hit": 41.75,
+    "n_latent_only_pairs": 825,
+    "pct_rows_with_latent_only_hit": 43.62,
     "sample": 800,
-    "seconds": 16.4,
+    "seconds": 25.3,
     "status": "measured"
   }
 }
