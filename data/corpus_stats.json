@@ -2,139 +2,139 @@
   "similarity_probe": {
     "examples": [
       {
-        "latent_neighbour": "AEARCTR-0011414",
-        "latent_similarity": 0.6478,
-        "lexical_similarity": 0.085,
-        "neighbour_title": "Differentiated Learning Experimentation: Evidence from Ghana",
-        "plan": "AEARCTR-0020209",
-        "plan_title": "Evaluation of a School Management Intervention in Primary Schools in Tanzania"
+        "latent_neighbour": "AEARCTR-0020433",
+        "latent_similarity": 0.6115,
+        "lexical_similarity": 0.109,
+        "neighbour_title": "Bureaucratic Requirements and Firm Investment - Evidence from Conjoint and Subsidy Experiments in Germany",
+        "plan": "AEARCTR-0020222",
+        "plan_title": "Workplace policies to support fertility"
       },
       {
-        "latent_neighbour": "AEARCTR-0017236",
-        "latent_similarity": 0.6475,
-        "lexical_similarity": 0.0872,
-        "neighbour_title": "Improving School Management in Low-Resource Settings: Experimental Evidence from India",
-        "plan": "AEARCTR-0020209",
-        "plan_title": "Evaluation of a School Management Intervention in Primary Schools in Tanzania"
+        "latent_neighbour": "AEARCTR-0002261",
+        "latent_similarity": 0.7539,
+        "lexical_similarity": 0.1147,
+        "neighbour_title": "The Effect of Improving Child Care Centers on Early Childhood Development in Bolivia",
+        "plan": "AEARCTR-0001903",
+        "plan_title": "The aeioTu Longitudinal Randomized Trial"
       },
       {
-        "latent_neighbour": "AEARCTR-0015053",
-        "latent_similarity": 0.6419,
-        "lexical_similarity": 0.0998,
-        "neighbour_title": "Educational Innovation Project (EIP) Impact Evaluation",
-        "plan": "AEARCTR-0020209",
-        "plan_title": "Evaluation of a School Management Intervention in Primary Schools in Tanzania"
+        "latent_neighbour": "AEARCTR-0000657",
+        "latent_similarity": 0.7461,
+        "lexical_similarity": 0.1234,
+        "neighbour_title": "Impact Evaluation of Nadie es Perfecto, a Program to Improve Parenting Skills in Chile",
+        "plan": "AEARCTR-0001903",
+        "plan_title": "The aeioTu Longitudinal Randomized Trial"
       },
       {
-        "latent_neighbour": "AEARCTR-0009600",
-        "latent_similarity": 0.6817,
-        "lexical_similarity": 0.0894,
-        "neighbour_title": "Encouraging active transport: an RCT on mobile devices",
-        "plan": "AEARCTR-0008617",
-        "plan_title": "Do mobile phone applications foster sustainable mobility?"
+        "latent_neighbour": "AEARCTR-0016172",
+        "latent_similarity": 0.7381,
+        "lexical_similarity": 0.1067,
+        "neighbour_title": "Creciendo Juntos: A Preparing for Life program",
+        "plan": "AEARCTR-0001903",
+        "plan_title": "The aeioTu Longitudinal Randomized Trial"
       },
       {
-        "latent_neighbour": "AEARCTR-0001997",
-        "latent_similarity": 0.6626,
-        "lexical_similarity": 0.103,
-        "neighbour_title": "Validating Psychological Scales and Behavioral Tasks for Urban Poor Populations in Kenya",
-        "plan": "AEARCTR-0001902",
-        "plan_title": "Effects of Hydrocortisone Administration on Psychological State and Beliefs"
+        "latent_neighbour": "AEARCTR-0015722",
+        "latent_similarity": 0.751,
+        "lexical_similarity": 0.1369,
+        "neighbour_title": "A Nonparametric Test for Cumulative Prospect Theory",
+        "plan": "AEARCTR-0018163",
+        "plan_title": "Expanding Common-Ratio and Common-Consequence Comparisons"
       },
       {
-        "latent_neighbour": "AEARCTR-0002026",
-        "latent_similarity": 0.6433,
-        "lexical_similarity": 0.0977,
-        "neighbour_title": "Behavioral Effects of Priming Aid Dependence",
-        "plan": "AEARCTR-0001902",
-        "plan_title": "Effects of Hydrocortisone Administration on Psychological State and Beliefs"
+        "latent_neighbour": "AEARCTR-0005849",
+        "latent_similarity": 0.7599,
+        "lexical_similarity": 0.1023,
+        "neighbour_title": "College Summer School: Educational Bene fits and Enrollment Preferences",
+        "plan": "AEARCTR-0010784",
+        "plan_title": "Pathways to Success for Adult Learners at Two Tennessee Community Colleges: Evidence from a Field Experiment"
       },
       {
-        "latent_neighbour": "AEARCTR-0020062",
-        "latent_similarity": 0.6045,
-        "lexical_similarity": 0.0813,
-        "neighbour_title": "The Green Divide? Urban-Rural Group Identity in an Environmentally Framed Voluntary Contribution Mechanism",
-        "plan": "AEARCTR-0018155",
-        "plan_title": "Misperceptions and intergroup cooperation"
+        "latent_neighbour": "AEARCTR-0001637",
+        "latent_similarity": 0.7559,
+        "lexical_similarity": 0.1141,
+        "neighbour_title": "Accelerated Study in Associate Programs (ASAP) for Developmental Education Students",
+        "plan": "AEARCTR-0010784",
+        "plan_title": "Pathways to Success for Adult Learners at Two Tennessee Community Colleges: Evidence from a Field Experiment"
       },
       {
-        "latent_neighbour": "AEARCTR-0008360",
-        "latent_similarity": 0.6443,
-        "lexical_similarity": 0.1363,
-        "neighbour_title": "Heterogeneity in Effort Provision: Evidence from a Lab-in-the-field Experiment",
-        "plan": "AEARCTR-0002245",
-        "plan_title": "Self-affirmation and stigmatization of prisoners"
+        "latent_neighbour": "AEARCTR-0000329",
+        "latent_similarity": 0.6297,
+        "lexical_similarity": 0.0705,
+        "neighbour_title": "Health Care Hotspotting: A Randomized Controlled Trial",
+        "plan": "AEARCTR-0002246",
+        "plan_title": "Understanding neonatal jaundice management in Rwanda"
       },
       {
-        "latent_neighbour": "AEARCTR-0000382",
-        "latent_similarity": 0.726,
-        "lexical_similarity": 0.1279,
-        "neighbour_title": "Helping the Ultra-Poor Use Microcredit in Murshidabad, India",
-        "plan": "AEARCTR-0013689",
-        "plan_title": "Women Economic Empowerment Intervention: Economic, Health and Women Empowerment Outcomes"
+        "latent_neighbour": "AEARCTR-0007950",
+        "latent_similarity": 0.7478,
+        "lexical_similarity": 0.1015,
+        "neighbour_title": "Cash versus share auctions: An experimental study",
+        "plan": "AEARCTR-0008011",
+        "plan_title": "Going... going... wrong: a test of the level-k (and cognitive hierarchy) models of bidding behaviour"
       },
       {
-        "latent_neighbour": "AEARCTR-0013247",
-        "latent_similarity": 0.6015,
-        "lexical_similarity": 0.0683,
-        "neighbour_title": "Evaluation of Interventions in Online Grocery Shopping for Sustainability and Health: An Adaptive Design Randomized Controlled Trial",
-        "plan": "AEARCTR-0015980",
-        "plan_title": "Information Acquisition and Sustainable Consumption"
+        "latent_neighbour": "AEARCTR-0012363",
+        "latent_similarity": 0.732,
+        "lexical_similarity": 0.0868,
+        "neighbour_title": "Bidder Power in a Multi-Unit Auction",
+        "plan": "AEARCTR-0008011",
+        "plan_title": "Going... going... wrong: a test of the level-k (and cognitive hierarchy) models of bidding behaviour"
       },
       {
-        "latent_neighbour": "AEARCTR-0004278",
-        "latent_similarity": 0.6545,
-        "lexical_similarity": 0.0979,
-        "neighbour_title": "Effect of Information and Pricing on Residential Electricity Consumption in Austin, Texas",
-        "plan": "AEARCTR-0013184",
-        "plan_title": "Study on the Adoption of Electric Pressure Cookers in Uganda"
+        "latent_neighbour": "AEARCTR-0003115",
+        "latent_similarity": 0.7131,
+        "lexical_similarity": 0.0811,
+        "neighbour_title": "Color me Honest! Time Pressure and (Dis-)Honest Behavior",
+        "plan": "AEARCTR-0013366",
+        "plan_title": "Cheating with Externalities and a Regular Audience"
       },
       {
-        "latent_neighbour": "AEARCTR-0001849",
-        "latent_similarity": 0.6425,
-        "lexical_similarity": 0.0778,
-        "neighbour_title": "The Effect of Effectiveness: Donor Response to Aid Effectiveness in a Direct Mail Fundraising Experiment",
-        "plan": "AEARCTR-0003264",
-        "plan_title": "Does Giving Tuesday Lift or Shift Year-end Charitable Giving?"
+        "latent_neighbour": "AEARCTR-0004402",
+        "latent_similarity": 0.6885,
+        "lexical_similarity": 0.1128,
+        "neighbour_title": "Strategic Curiosity",
+        "plan": "AEARCTR-0013366",
+        "plan_title": "Cheating with Externalities and a Regular Audience"
       },
       {
-        "latent_neighbour": "AEARCTR-0006238",
-        "latent_similarity": 0.6409,
-        "lexical_similarity": 0.0845,
-        "neighbour_title": "Barriers to Giving",
-        "plan": "AEARCTR-0003264",
-        "plan_title": "Does Giving Tuesday Lift or Shift Year-end Charitable Giving?"
+        "latent_neighbour": "AEARCTR-0010928",
+        "latent_similarity": 0.6294,
+        "lexical_similarity": 0.0939,
+        "neighbour_title": "Leveraging digital finance in Ethiopia",
+        "plan": "AEARCTR-0013193",
+        "plan_title": "Two-Sided Financial Technology Underadoption: A Field Experiment"
       },
       {
-        "latent_neighbour": "AEARCTR-0002566",
-        "latent_similarity": 0.6374,
-        "lexical_similarity": 0.0744,
-        "neighbour_title": "The Charitable-Giving Value of Man's Best Friend: A Field Experiment",
-        "plan": "AEARCTR-0003264",
-        "plan_title": "Does Giving Tuesday Lift or Shift Year-end Charitable Giving?"
+        "latent_neighbour": "AEARCTR-0012535",
+        "latent_similarity": 0.6094,
+        "lexical_similarity": 0.0798,
+        "neighbour_title": "Humans, Artificial Intelligence and Text-based Misinformation",
+        "plan": "AEARCTR-0020124",
+        "plan_title": "AI Assistance, Learning, and Learning Beliefs"
       },
       {
-        "latent_neighbour": "AEARCTR-0004874",
-        "latent_similarity": 0.6335,
-        "lexical_similarity": 0.0857,
-        "neighbour_title": "Inter-Charity Competition",
-        "plan": "AEARCTR-0003264",
-        "plan_title": "Does Giving Tuesday Lift or Shift Year-end Charitable Giving?"
+        "latent_neighbour": "AEARCTR-0019375",
+        "latent_similarity": 0.608,
+        "lexical_similarity": 0.1024,
+        "neighbour_title": "AI-Induced Confirmation Bias",
+        "plan": "AEARCTR-0020124",
+        "plan_title": "AI Assistance, Learning, and Learning Beliefs"
       }
     ],
     "k": 6,
     "latent_hit": 0.6,
     "lexical_floor": 0.2,
-    "mean_latent_max_sim": 0.6805,
-    "mean_lexical_max_sim": 0.2213,
-    "mean_topk_overlap": 0.4729,
+    "mean_latent_max_sim": 0.685,
+    "mean_lexical_max_sim": 0.2291,
+    "mean_topk_overlap": 0.471,
     "n_components": 300,
-    "n_docs": 13295,
+    "n_docs": 13304,
     "n_features": 200000,
-    "n_latent_only_pairs": 761,
-    "pct_rows_with_latent_only_hit": 42.88,
+    "n_latent_only_pairs": 780,
+    "pct_rows_with_latent_only_hit": 43.75,
     "sample": 800,
-    "seconds": 22.3,
+    "seconds": 24.3,
     "status": "measured"
   }
 }
