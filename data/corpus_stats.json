@@ -2,139 +2,139 @@
   "similarity_probe": {
     "examples": [
       {
-        "latent_neighbour": "AEARCTR-0020433",
-        "latent_similarity": 0.6115,
-        "lexical_similarity": 0.109,
-        "neighbour_title": "Bureaucratic Requirements and Firm Investment - Evidence from Conjoint and Subsidy Experiments in Germany",
-        "plan": "AEARCTR-0020222",
-        "plan_title": "Workplace policies to support fertility"
+        "latent_neighbour": "AEARCTR-0008652",
+        "latent_similarity": 0.6237,
+        "lexical_similarity": 0.0688,
+        "neighbour_title": "Evaluating Learning Interactions (ELI)",
+        "plan": "AEARCTR-0008046",
+        "plan_title": "The impact of feedback and incentives on parental engagement, children's reading skills and motivation: a field experiment"
+      },
+      {
+        "latent_neighbour": "AEARCTR-0002464",
+        "latent_similarity": 0.6016,
+        "lexical_similarity": 0.0597,
+        "neighbour_title": "Fostering language skills: a parental book reading intervention",
+        "plan": "AEARCTR-0008046",
+        "plan_title": "The impact of feedback and incentives on parental engagement, children's reading skills and motivation: a field experiment"
+      },
+      {
+        "latent_neighbour": "AEARCTR-0017049",
+        "latent_similarity": 0.7019,
+        "lexical_similarity": 0.133,
+        "neighbour_title": "Split Standing Charge Tariff Trials: Encouraging demand flexibility to meet clean power goals",
+        "plan": "AEARCTR-0020224",
+        "plan_title": "Willingness to accept, and impacts of, managed heating"
+      },
+      {
+        "latent_neighbour": "AEARCTR-0019952",
+        "latent_similarity": 0.6939,
+        "lexical_similarity": 0.134,
+        "neighbour_title": "Information Frictions in Electricity Demand Flexibility",
+        "plan": "AEARCTR-0020224",
+        "plan_title": "Willingness to accept, and impacts of, managed heating"
+      },
+      {
+        "latent_neighbour": "AEARCTR-0008680",
+        "latent_similarity": 0.6855,
+        "lexical_similarity": 0.0977,
+        "neighbour_title": "A residential electricity demand response field experiment",
+        "plan": "AEARCTR-0020224",
+        "plan_title": "Willingness to accept, and impacts of, managed heating"
       },
       {
         "latent_neighbour": "AEARCTR-0002261",
-        "latent_similarity": 0.7539,
-        "lexical_similarity": 0.1147,
+        "latent_similarity": 0.7475,
+        "lexical_similarity": 0.1139,
         "neighbour_title": "The Effect of Improving Child Care Centers on Early Childhood Development in Bolivia",
         "plan": "AEARCTR-0001903",
         "plan_title": "The aeioTu Longitudinal Randomized Trial"
       },
       {
         "latent_neighbour": "AEARCTR-0000657",
-        "latent_similarity": 0.7461,
-        "lexical_similarity": 0.1234,
+        "latent_similarity": 0.7422,
+        "lexical_similarity": 0.1237,
         "neighbour_title": "Impact Evaluation of Nadie es Perfecto, a Program to Improve Parenting Skills in Chile",
         "plan": "AEARCTR-0001903",
         "plan_title": "The aeioTu Longitudinal Randomized Trial"
       },
       {
         "latent_neighbour": "AEARCTR-0016172",
-        "latent_similarity": 0.7381,
-        "lexical_similarity": 0.1067,
+        "latent_similarity": 0.7377,
+        "lexical_similarity": 0.1064,
         "neighbour_title": "Creciendo Juntos: A Preparing for Life program",
         "plan": "AEARCTR-0001903",
         "plan_title": "The aeioTu Longitudinal Randomized Trial"
       },
       {
-        "latent_neighbour": "AEARCTR-0015722",
-        "latent_similarity": 0.751,
-        "lexical_similarity": 0.1369,
-        "neighbour_title": "A Nonparametric Test for Cumulative Prospect Theory",
-        "plan": "AEARCTR-0018163",
-        "plan_title": "Expanding Common-Ratio and Common-Consequence Comparisons"
+        "latent_neighbour": "AEARCTR-0010901",
+        "latent_similarity": 0.6537,
+        "lexical_similarity": 0.1089,
+        "neighbour_title": "Aprender+ Program: Impact Evaluation in Mozambique",
+        "plan": "AEARCTR-0014383",
+        "plan_title": "Improving Teachers\u2019 Equitable Mathematics Instruction Through Integrating Automated Feedback and Coaching: A Randomized Controlled Trial"
       },
       {
-        "latent_neighbour": "AEARCTR-0005849",
-        "latent_similarity": 0.7599,
-        "lexical_similarity": 0.1023,
-        "neighbour_title": "College Summer School: Educational Bene fits and Enrollment Preferences",
-        "plan": "AEARCTR-0010784",
-        "plan_title": "Pathways to Success for Adult Learners at Two Tennessee Community Colleges: Evidence from a Field Experiment"
+        "latent_neighbour": "AEARCTR-0017234",
+        "latent_similarity": 0.6394,
+        "lexical_similarity": 0.0703,
+        "neighbour_title": "Teacher-Designed AI for Personalized Learning: Evidence from Roma Students in Spain",
+        "plan": "AEARCTR-0014383",
+        "plan_title": "Improving Teachers\u2019 Equitable Mathematics Instruction Through Integrating Automated Feedback and Coaching: A Randomized Controlled Trial"
       },
       {
-        "latent_neighbour": "AEARCTR-0001637",
-        "latent_similarity": 0.7559,
-        "lexical_similarity": 0.1141,
-        "neighbour_title": "Accelerated Study in Associate Programs (ASAP) for Developmental Education Students",
-        "plan": "AEARCTR-0010784",
-        "plan_title": "Pathways to Success for Adult Learners at Two Tennessee Community Colleges: Evidence from a Field Experiment"
+        "latent_neighbour": "AEARCTR-0017147",
+        "latent_similarity": 0.6301,
+        "lexical_similarity": 0.0926,
+        "neighbour_title": "Complementing Teachers: Can Artificial Intelligence Improve Student Learning by Addressing Learning Variability?",
+        "plan": "AEARCTR-0014383",
+        "plan_title": "Improving Teachers\u2019 Equitable Mathematics Instruction Through Integrating Automated Feedback and Coaching: A Randomized Controlled Trial"
       },
       {
-        "latent_neighbour": "AEARCTR-0000329",
-        "latent_similarity": 0.6297,
-        "lexical_similarity": 0.0705,
-        "neighbour_title": "Health Care Hotspotting: A Randomized Controlled Trial",
-        "plan": "AEARCTR-0002246",
-        "plan_title": "Understanding neonatal jaundice management in Rwanda"
+        "latent_neighbour": "AEARCTR-0011789",
+        "latent_similarity": 0.6546,
+        "lexical_similarity": 0.1181,
+        "neighbour_title": "Micro-enterprise saturation and poverty graduation at high frequency",
+        "plan": "AEARCTR-0010786",
+        "plan_title": "Can graduation programs be greener? Evidence from the BOMA program"
       },
       {
-        "latent_neighbour": "AEARCTR-0007950",
-        "latent_similarity": 0.7478,
-        "lexical_similarity": 0.1015,
-        "neighbour_title": "Cash versus share auctions: An experimental study",
-        "plan": "AEARCTR-0008011",
-        "plan_title": "Going... going... wrong: a test of the level-k (and cognitive hierarchy) models of bidding behaviour"
+        "latent_neighbour": "AEARCTR-0019120",
+        "latent_similarity": 0.652,
+        "lexical_similarity": 0.1126,
+        "neighbour_title": "Telangana Graduation with Inclusion and Livelihoods Program (TGILP) Evaluation",
+        "plan": "AEARCTR-0010786",
+        "plan_title": "Can graduation programs be greener? Evidence from the BOMA program"
       },
       {
-        "latent_neighbour": "AEARCTR-0012363",
-        "latent_similarity": 0.732,
-        "lexical_similarity": 0.0868,
-        "neighbour_title": "Bidder Power in a Multi-Unit Auction",
-        "plan": "AEARCTR-0008011",
-        "plan_title": "Going... going... wrong: a test of the level-k (and cognitive hierarchy) models of bidding behaviour"
+        "latent_neighbour": "AEARCTR-0012412",
+        "latent_similarity": 0.641,
+        "lexical_similarity": 0.1171,
+        "neighbour_title": "Sustainable Market Inclusive Livelihood Pathways to Self-Reliance (SMILES)",
+        "plan": "AEARCTR-0010786",
+        "plan_title": "Can graduation programs be greener? Evidence from the BOMA program"
       },
       {
-        "latent_neighbour": "AEARCTR-0003115",
-        "latent_similarity": 0.7131,
-        "lexical_similarity": 0.0811,
-        "neighbour_title": "Color me Honest! Time Pressure and (Dis-)Honest Behavior",
-        "plan": "AEARCTR-0013366",
-        "plan_title": "Cheating with Externalities and a Regular Audience"
-      },
-      {
-        "latent_neighbour": "AEARCTR-0004402",
-        "latent_similarity": 0.6885,
-        "lexical_similarity": 0.1128,
-        "neighbour_title": "Strategic Curiosity",
-        "plan": "AEARCTR-0013366",
-        "plan_title": "Cheating with Externalities and a Regular Audience"
-      },
-      {
-        "latent_neighbour": "AEARCTR-0010928",
-        "latent_similarity": 0.6294,
-        "lexical_similarity": 0.0939,
-        "neighbour_title": "Leveraging digital finance in Ethiopia",
-        "plan": "AEARCTR-0013193",
-        "plan_title": "Two-Sided Financial Technology Underadoption: A Field Experiment"
-      },
-      {
-        "latent_neighbour": "AEARCTR-0012535",
-        "latent_similarity": 0.6094,
-        "lexical_similarity": 0.0798,
-        "neighbour_title": "Humans, Artificial Intelligence and Text-based Misinformation",
-        "plan": "AEARCTR-0020124",
-        "plan_title": "AI Assistance, Learning, and Learning Beliefs"
-      },
-      {
-        "latent_neighbour": "AEARCTR-0019375",
-        "latent_similarity": 0.608,
-        "lexical_similarity": 0.1024,
-        "neighbour_title": "AI-Induced Confirmation Bias",
-        "plan": "AEARCTR-0020124",
-        "plan_title": "AI Assistance, Learning, and Learning Beliefs"
+        "latent_neighbour": "AEARCTR-0003498",
+        "latent_similarity": 0.6213,
+        "lexical_similarity": 0.0967,
+        "neighbour_title": "Supporting Women's Livelihoods (SWL) in Zambia",
+        "plan": "AEARCTR-0010786",
+        "plan_title": "Can graduation programs be greener? Evidence from the BOMA program"
       }
     ],
     "k": 6,
     "latent_hit": 0.6,
     "lexical_floor": 0.2,
-    "mean_latent_max_sim": 0.685,
-    "mean_lexical_max_sim": 0.2291,
-    "mean_topk_overlap": 0.471,
+    "mean_latent_max_sim": 0.6875,
+    "mean_lexical_max_sim": 0.2325,
+    "mean_topk_overlap": 0.4635,
     "n_components": 300,
-    "n_docs": 13304,
+    "n_docs": 13308,
     "n_features": 200000,
-    "n_latent_only_pairs": 780,
-    "pct_rows_with_latent_only_hit": 43.75,
+    "n_latent_only_pairs": 805,
+    "pct_rows_with_latent_only_hit": 41.88,
     "sample": 800,
-    "seconds": 24.3,
+    "seconds": 21.6,
     "status": "measured"
   }
 }
