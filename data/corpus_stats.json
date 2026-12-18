@@ -3,95 +3,95 @@
     "examples": [
       {
         "latent_neighbour": "AEARCTR-0008652",
-        "latent_similarity": 0.6237,
-        "lexical_similarity": 0.0688,
+        "latent_similarity": 0.6232,
+        "lexical_similarity": 0.0682,
         "neighbour_title": "Evaluating Learning Interactions (ELI)",
         "plan": "AEARCTR-0008046",
         "plan_title": "The impact of feedback and incentives on parental engagement, children's reading skills and motivation: a field experiment"
       },
       {
         "latent_neighbour": "AEARCTR-0002464",
-        "latent_similarity": 0.6016,
-        "lexical_similarity": 0.0597,
+        "latent_similarity": 0.6012,
+        "lexical_similarity": 0.0587,
         "neighbour_title": "Fostering language skills: a parental book reading intervention",
         "plan": "AEARCTR-0008046",
         "plan_title": "The impact of feedback and incentives on parental engagement, children's reading skills and motivation: a field experiment"
       },
       {
         "latent_neighbour": "AEARCTR-0017049",
-        "latent_similarity": 0.7019,
-        "lexical_similarity": 0.133,
+        "latent_similarity": 0.7026,
+        "lexical_similarity": 0.1311,
         "neighbour_title": "Split Standing Charge Tariff Trials: Encouraging demand flexibility to meet clean power goals",
         "plan": "AEARCTR-0020224",
         "plan_title": "Willingness to accept, and impacts of, managed heating"
       },
       {
         "latent_neighbour": "AEARCTR-0019952",
-        "latent_similarity": 0.6939,
-        "lexical_similarity": 0.134,
+        "latent_similarity": 0.6935,
+        "lexical_similarity": 0.1337,
         "neighbour_title": "Information Frictions in Electricity Demand Flexibility",
         "plan": "AEARCTR-0020224",
         "plan_title": "Willingness to accept, and impacts of, managed heating"
       },
       {
         "latent_neighbour": "AEARCTR-0008680",
-        "latent_similarity": 0.6855,
-        "lexical_similarity": 0.0977,
+        "latent_similarity": 0.6853,
+        "lexical_similarity": 0.0971,
         "neighbour_title": "A residential electricity demand response field experiment",
         "plan": "AEARCTR-0020224",
         "plan_title": "Willingness to accept, and impacts of, managed heating"
       },
       {
         "latent_neighbour": "AEARCTR-0002261",
-        "latent_similarity": 0.7475,
-        "lexical_similarity": 0.1139,
+        "latent_similarity": 0.7467,
+        "lexical_similarity": 0.1142,
         "neighbour_title": "The Effect of Improving Child Care Centers on Early Childhood Development in Bolivia",
         "plan": "AEARCTR-0001903",
         "plan_title": "The aeioTu Longitudinal Randomized Trial"
       },
       {
-        "latent_neighbour": "AEARCTR-0000657",
-        "latent_similarity": 0.7422,
-        "lexical_similarity": 0.1237,
-        "neighbour_title": "Impact Evaluation of Nadie es Perfecto, a Program to Improve Parenting Skills in Chile",
-        "plan": "AEARCTR-0001903",
-        "plan_title": "The aeioTu Longitudinal Randomized Trial"
-      },
-      {
         "latent_neighbour": "AEARCTR-0016172",
-        "latent_similarity": 0.7377,
-        "lexical_similarity": 0.1064,
+        "latent_similarity": 0.7375,
+        "lexical_similarity": 0.1063,
         "neighbour_title": "Creciendo Juntos: A Preparing for Life program",
         "plan": "AEARCTR-0001903",
         "plan_title": "The aeioTu Longitudinal Randomized Trial"
       },
       {
+        "latent_neighbour": "AEARCTR-0018950",
+        "latent_similarity": 0.725,
+        "lexical_similarity": 0.1151,
+        "neighbour_title": "AI-Powered Professional Learning Communities",
+        "plan": "AEARCTR-0014383",
+        "plan_title": "Improving Teachers\u2019 Equitable Mathematics Instruction Through Integrating Automated Feedback and Coaching: A Randomized Controlled Trial"
+      },
+      {
         "latent_neighbour": "AEARCTR-0010901",
-        "latent_similarity": 0.6537,
-        "lexical_similarity": 0.1089,
+        "latent_similarity": 0.6534,
+        "lexical_similarity": 0.1081,
         "neighbour_title": "Aprender+ Program: Impact Evaluation in Mozambique",
         "plan": "AEARCTR-0014383",
         "plan_title": "Improving Teachers\u2019 Equitable Mathematics Instruction Through Integrating Automated Feedback and Coaching: A Randomized Controlled Trial"
       },
       {
         "latent_neighbour": "AEARCTR-0017234",
-        "latent_similarity": 0.6394,
-        "lexical_similarity": 0.0703,
+        "latent_similarity": 0.639,
+        "lexical_similarity": 0.0698,
         "neighbour_title": "Teacher-Designed AI for Personalized Learning: Evidence from Roma Students in Spain",
         "plan": "AEARCTR-0014383",
         "plan_title": "Improving Teachers\u2019 Equitable Mathematics Instruction Through Integrating Automated Feedback and Coaching: A Randomized Controlled Trial"
       },
       {
         "latent_neighbour": "AEARCTR-0017147",
-        "latent_similarity": 0.6301,
-        "lexical_similarity": 0.0926,
+        "latent_similarity": 0.63,
+        "lexical_similarity": 0.0927,
         "neighbour_title": "Complementing Teachers: Can Artificial Intelligence Improve Student Learning by Addressing Learning Variability?",
         "plan": "AEARCTR-0014383",
         "plan_title": "Improving Teachers\u2019 Equitable Mathematics Instruction Through Integrating Automated Feedback and Coaching: A Randomized Controlled Trial"
       },
       {
         "latent_neighbour": "AEARCTR-0011789",
-        "latent_similarity": 0.6546,
+        "latent_similarity": 0.6538,
         "lexical_similarity": 0.1181,
         "neighbour_title": "Micro-enterprise saturation and poverty graduation at high frequency",
         "plan": "AEARCTR-0010786",
@@ -99,24 +99,24 @@
       },
       {
         "latent_neighbour": "AEARCTR-0019120",
-        "latent_similarity": 0.652,
-        "lexical_similarity": 0.1126,
+        "latent_similarity": 0.6518,
+        "lexical_similarity": 0.1132,
         "neighbour_title": "Telangana Graduation with Inclusion and Livelihoods Program (TGILP) Evaluation",
         "plan": "AEARCTR-0010786",
         "plan_title": "Can graduation programs be greener? Evidence from the BOMA program"
       },
       {
         "latent_neighbour": "AEARCTR-0012412",
-        "latent_similarity": 0.641,
-        "lexical_similarity": 0.1171,
+        "latent_similarity": 0.6406,
+        "lexical_similarity": 0.1179,
         "neighbour_title": "Sustainable Market Inclusive Livelihood Pathways to Self-Reliance (SMILES)",
         "plan": "AEARCTR-0010786",
         "plan_title": "Can graduation programs be greener? Evidence from the BOMA program"
       },
       {
         "latent_neighbour": "AEARCTR-0003498",
-        "latent_similarity": 0.6213,
-        "lexical_similarity": 0.0967,
+        "latent_similarity": 0.6202,
+        "lexical_similarity": 0.097,
         "neighbour_title": "Supporting Women's Livelihoods (SWL) in Zambia",
         "plan": "AEARCTR-0010786",
         "plan_title": "Can graduation programs be greener? Evidence from the BOMA program"
@@ -125,16 +125,16 @@
     "k": 6,
     "latent_hit": 0.6,
     "lexical_floor": 0.2,
-    "mean_latent_max_sim": 0.6875,
+    "mean_latent_max_sim": 0.6876,
     "mean_lexical_max_sim": 0.2325,
-    "mean_topk_overlap": 0.4635,
+    "mean_topk_overlap": 0.4629,
     "n_components": 300,
     "n_docs": 13308,
     "n_features": 200000,
-    "n_latent_only_pairs": 805,
-    "pct_rows_with_latent_only_hit": 41.88,
+    "n_latent_only_pairs": 801,
+    "pct_rows_with_latent_only_hit": 41.38,
     "sample": 800,
-    "seconds": 21.6,
+    "seconds": 27.3,
     "status": "measured"
   }
 }
