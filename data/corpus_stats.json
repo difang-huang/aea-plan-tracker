@@ -2,139 +2,139 @@
   "similarity_probe": {
     "examples": [
       {
-        "latent_neighbour": "AEARCTR-0008652",
-        "latent_similarity": 0.6232,
-        "lexical_similarity": 0.0682,
-        "neighbour_title": "Evaluating Learning Interactions (ELI)",
-        "plan": "AEARCTR-0008046",
-        "plan_title": "The impact of feedback and incentives on parental engagement, children's reading skills and motivation: a field experiment"
+        "latent_neighbour": "AEARCTR-0016189",
+        "latent_similarity": 0.6244,
+        "lexical_similarity": 0.1143,
+        "neighbour_title": "Preferences over the Timing of Redistribution Policies",
+        "plan": "AEARCTR-0020225",
+        "plan_title": "The AI Penalty: How Artificial Intelligence Shapes Rewards for Human Work"
       },
       {
-        "latent_neighbour": "AEARCTR-0002464",
-        "latent_similarity": 0.6012,
-        "lexical_similarity": 0.0587,
-        "neighbour_title": "Fostering language skills: a parental book reading intervention",
-        "plan": "AEARCTR-0008046",
-        "plan_title": "The impact of feedback and incentives on parental engagement, children's reading skills and motivation: a field experiment"
+        "latent_neighbour": "AEARCTR-0016492",
+        "latent_similarity": 0.6125,
+        "lexical_similarity": 0.098,
+        "neighbour_title": "Fairness and Information Exclusion in Allocation Decisions",
+        "plan": "AEARCTR-0020225",
+        "plan_title": "The AI Penalty: How Artificial Intelligence Shapes Rewards for Human Work"
       },
       {
-        "latent_neighbour": "AEARCTR-0017049",
-        "latent_similarity": 0.7026,
-        "lexical_similarity": 0.1311,
-        "neighbour_title": "Split Standing Charge Tariff Trials: Encouraging demand flexibility to meet clean power goals",
-        "plan": "AEARCTR-0020224",
-        "plan_title": "Willingness to accept, and impacts of, managed heating"
+        "latent_neighbour": "AEARCTR-0008474",
+        "latent_similarity": 0.6041,
+        "lexical_similarity": 0.1041,
+        "neighbour_title": "Inequality with unequal opportunity",
+        "plan": "AEARCTR-0020225",
+        "plan_title": "The AI Penalty: How Artificial Intelligence Shapes Rewards for Human Work"
       },
       {
-        "latent_neighbour": "AEARCTR-0019952",
-        "latent_similarity": 0.6935,
-        "lexical_similarity": 0.1337,
-        "neighbour_title": "Information Frictions in Electricity Demand Flexibility",
-        "plan": "AEARCTR-0020224",
-        "plan_title": "Willingness to accept, and impacts of, managed heating"
-      },
-      {
-        "latent_neighbour": "AEARCTR-0008680",
-        "latent_similarity": 0.6853,
-        "lexical_similarity": 0.0971,
-        "neighbour_title": "A residential electricity demand response field experiment",
-        "plan": "AEARCTR-0020224",
-        "plan_title": "Willingness to accept, and impacts of, managed heating"
+        "latent_neighbour": "AEARCTR-0019576",
+        "latent_similarity": 0.6099,
+        "lexical_similarity": 0.0997,
+        "neighbour_title": "Determinants of employment at older ages from the perspective of employers",
+        "plan": "AEARCTR-0016440",
+        "plan_title": "Gender Differences in Employer Provided Training: The Role of Training Initiation, Course Content, Work Arrangements, and Care Obligations"
       },
       {
         "latent_neighbour": "AEARCTR-0002261",
-        "latent_similarity": 0.7467,
-        "lexical_similarity": 0.1142,
+        "latent_similarity": 0.7483,
+        "lexical_similarity": 0.1137,
         "neighbour_title": "The Effect of Improving Child Care Centers on Early Childhood Development in Bolivia",
         "plan": "AEARCTR-0001903",
         "plan_title": "The aeioTu Longitudinal Randomized Trial"
       },
       {
         "latent_neighbour": "AEARCTR-0016172",
-        "latent_similarity": 0.7375,
-        "lexical_similarity": 0.1063,
+        "latent_similarity": 0.7373,
+        "lexical_similarity": 0.1057,
         "neighbour_title": "Creciendo Juntos: A Preparing for Life program",
         "plan": "AEARCTR-0001903",
         "plan_title": "The aeioTu Longitudinal Randomized Trial"
       },
       {
-        "latent_neighbour": "AEARCTR-0018950",
-        "latent_similarity": 0.725,
-        "lexical_similarity": 0.1151,
-        "neighbour_title": "AI-Powered Professional Learning Communities",
-        "plan": "AEARCTR-0014383",
-        "plan_title": "Improving Teachers\u2019 Equitable Mathematics Instruction Through Integrating Automated Feedback and Coaching: A Randomized Controlled Trial"
+        "latent_neighbour": "AEARCTR-0014952",
+        "latent_similarity": 0.6359,
+        "lexical_similarity": 0.0914,
+        "neighbour_title": "Can AI help teachers? Experimental Evidence on the effects of Generative AI-use and AI training for teachers' work",
+        "plan": "AEARCTR-0018171",
+        "plan_title": "Evaluating an AI Evidence Intermediary to Improve Research Use in Sri Lanka\u2019s Economic Policymaking"
       },
       {
-        "latent_neighbour": "AEARCTR-0010901",
-        "latent_similarity": 0.6534,
-        "lexical_similarity": 0.1081,
-        "neighbour_title": "Aprender+ Program: Impact Evaluation in Mozambique",
-        "plan": "AEARCTR-0014383",
-        "plan_title": "Improving Teachers\u2019 Equitable Mathematics Instruction Through Integrating Automated Feedback and Coaching: A Randomized Controlled Trial"
+        "latent_neighbour": "AEARCTR-0014957",
+        "latent_similarity": 0.6096,
+        "lexical_similarity": 0.0828,
+        "neighbour_title": "The Impact of Specialized AI tools for Lawyering Tasks",
+        "plan": "AEARCTR-0018171",
+        "plan_title": "Evaluating an AI Evidence Intermediary to Improve Research Use in Sri Lanka\u2019s Economic Policymaking"
       },
       {
-        "latent_neighbour": "AEARCTR-0017234",
-        "latent_similarity": 0.639,
-        "lexical_similarity": 0.0698,
-        "neighbour_title": "Teacher-Designed AI for Personalized Learning: Evidence from Roma Students in Spain",
-        "plan": "AEARCTR-0014383",
-        "plan_title": "Improving Teachers\u2019 Equitable Mathematics Instruction Through Integrating Automated Feedback and Coaching: A Randomized Controlled Trial"
+        "latent_neighbour": "AEARCTR-0013296",
+        "latent_similarity": 0.6443,
+        "lexical_similarity": 0.0629,
+        "neighbour_title": "When U.S. Liberals Demand More Censorship",
+        "plan": "AEARCTR-0014385",
+        "plan_title": "The Effect of NetzDG on Social Media in Germany"
       },
       {
-        "latent_neighbour": "AEARCTR-0017147",
-        "latent_similarity": 0.63,
-        "lexical_similarity": 0.0927,
-        "neighbour_title": "Complementing Teachers: Can Artificial Intelligence Improve Student Learning by Addressing Learning Variability?",
-        "plan": "AEARCTR-0014383",
-        "plan_title": "Improving Teachers\u2019 Equitable Mathematics Instruction Through Integrating Automated Feedback and Coaching: A Randomized Controlled Trial"
+        "latent_neighbour": "AEARCTR-0017388",
+        "latent_similarity": 0.6652,
+        "lexical_similarity": 0.1055,
+        "neighbour_title": "Distance, price and healthcare use in rural areas",
+        "plan": "AEARCTR-0010787",
+        "plan_title": "Remote Care for Remote Areas: The Impact of Telehealth in Rural India"
       },
       {
-        "latent_neighbour": "AEARCTR-0011789",
-        "latent_similarity": 0.6538,
-        "lexical_similarity": 0.1181,
-        "neighbour_title": "Micro-enterprise saturation and poverty graduation at high frequency",
-        "plan": "AEARCTR-0010786",
-        "plan_title": "Can graduation programs be greener? Evidence from the BOMA program"
+        "latent_neighbour": "AEARCTR-0000179",
+        "latent_similarity": 0.6014,
+        "lexical_similarity": 0.0634,
+        "neighbour_title": "Performance based contracts in healthcare: experimental evaluation of contracting based on inputs and outcomes",
+        "plan": "AEARCTR-0010787",
+        "plan_title": "Remote Care for Remote Areas: The Impact of Telehealth in Rural India"
       },
       {
-        "latent_neighbour": "AEARCTR-0019120",
-        "latent_similarity": 0.6518,
-        "lexical_similarity": 0.1132,
-        "neighbour_title": "Telangana Graduation with Inclusion and Livelihoods Program (TGILP) Evaluation",
-        "plan": "AEARCTR-0010786",
-        "plan_title": "Can graduation programs be greener? Evidence from the BOMA program"
+        "latent_neighbour": "AEARCTR-0014603",
+        "latent_similarity": 0.6015,
+        "lexical_similarity": 0.0942,
+        "neighbour_title": "Algorithm Aversion Revisited: Examining the Role of Task Creativity, Incentives, and Issue Salience in Educational Writing Tasks",
+        "plan": "AEARCTR-0015730",
+        "plan_title": "Fostering Trustworthy Human-AI Collaboration through Explainable AI and Uncertainty Quantification"
       },
       {
-        "latent_neighbour": "AEARCTR-0012412",
+        "latent_neighbour": "AEARCTR-0015829",
+        "latent_similarity": 0.6327,
+        "lexical_similarity": 0.0894,
+        "neighbour_title": "Extending the Behavioral Explanation of the Gender Grade Gap: Evidence from a Vignette Experiment",
+        "plan": "AEARCTR-0020398",
+        "plan_title": "Comparative Behavioral Standing, Student Gender, and Teacher Expectations: A Survey Experiment"
+      },
+      {
+        "latent_neighbour": "AEARCTR-0018206",
         "latent_similarity": 0.6406,
-        "lexical_similarity": 0.1179,
-        "neighbour_title": "Sustainable Market Inclusive Livelihood Pathways to Self-Reliance (SMILES)",
-        "plan": "AEARCTR-0010786",
-        "plan_title": "Can graduation programs be greener? Evidence from the BOMA program"
+        "lexical_similarity": 0.0852,
+        "neighbour_title": "Artificial Teaching at the Right Level: Evidence from AI-enhanced Learning Platform in Higher Education",
+        "plan": "AEARCTR-0019880",
+        "plan_title": "Unstructured AI Access and Exam Incentives in a Charter High School"
       },
       {
-        "latent_neighbour": "AEARCTR-0003498",
-        "latent_similarity": 0.6202,
-        "lexical_similarity": 0.097,
-        "neighbour_title": "Supporting Women's Livelihoods (SWL) in Zambia",
-        "plan": "AEARCTR-0010786",
-        "plan_title": "Can graduation programs be greener? Evidence from the BOMA program"
+        "latent_neighbour": "AEARCTR-0018528",
+        "latent_similarity": 0.6327,
+        "lexical_similarity": 0.0756,
+        "neighbour_title": "Investigating the Retrieval Effect with and without AI Support: A Randomized Controlled Trial among College Students",
+        "plan": "AEARCTR-0019880",
+        "plan_title": "Unstructured AI Access and Exam Incentives in a Charter High School"
       }
     ],
     "k": 6,
     "latent_hit": 0.6,
     "lexical_floor": 0.2,
-    "mean_latent_max_sim": 0.6876,
-    "mean_lexical_max_sim": 0.2325,
-    "mean_topk_overlap": 0.4629,
+    "mean_latent_max_sim": 0.6869,
+    "mean_lexical_max_sim": 0.2304,
+    "mean_topk_overlap": 0.4635,
     "n_components": 300,
-    "n_docs": 13308,
+    "n_docs": 13310,
     "n_features": 200000,
-    "n_latent_only_pairs": 801,
-    "pct_rows_with_latent_only_hit": 41.38,
+    "n_latent_only_pairs": 817,
+    "pct_rows_with_latent_only_hit": 43.62,
     "sample": 800,
-    "seconds": 27.3,
+    "seconds": 17.8,
     "status": "measured"
   }
 }
