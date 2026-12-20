@@ -27,7 +27,7 @@
       },
       {
         "latent_neighbour": "AEARCTR-0019576",
-        "latent_similarity": 0.6099,
+        "latent_similarity": 0.6098,
         "lexical_similarity": 0.0997,
         "neighbour_title": "Determinants of employment at older ages from the perspective of employers",
         "plan": "AEARCTR-0016440",
@@ -127,14 +127,14 @@
     "lexical_floor": 0.2,
     "mean_latent_max_sim": 0.6869,
     "mean_lexical_max_sim": 0.2304,
-    "mean_topk_overlap": 0.4635,
+    "mean_topk_overlap": 0.4633,
     "n_components": 300,
     "n_docs": 13310,
     "n_features": 200000,
     "n_latent_only_pairs": 817,
     "pct_rows_with_latent_only_hit": 43.62,
     "sample": 800,
-    "seconds": 17.8,
+    "seconds": 22.0,
     "status": "measured"
   }
 }
