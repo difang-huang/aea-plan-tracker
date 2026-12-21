@@ -3,138 +3,138 @@
     "examples": [
       {
         "latent_neighbour": "AEARCTR-0016189",
-        "latent_similarity": 0.6244,
-        "lexical_similarity": 0.1143,
+        "latent_similarity": 0.6271,
+        "lexical_similarity": 0.1139,
         "neighbour_title": "Preferences over the Timing of Redistribution Policies",
         "plan": "AEARCTR-0020225",
         "plan_title": "The AI Penalty: How Artificial Intelligence Shapes Rewards for Human Work"
       },
       {
         "latent_neighbour": "AEARCTR-0016492",
-        "latent_similarity": 0.6125,
-        "lexical_similarity": 0.098,
+        "latent_similarity": 0.6133,
+        "lexical_similarity": 0.0973,
         "neighbour_title": "Fairness and Information Exclusion in Allocation Decisions",
         "plan": "AEARCTR-0020225",
         "plan_title": "The AI Penalty: How Artificial Intelligence Shapes Rewards for Human Work"
       },
       {
         "latent_neighbour": "AEARCTR-0008474",
-        "latent_similarity": 0.6041,
-        "lexical_similarity": 0.1041,
+        "latent_similarity": 0.6118,
+        "lexical_similarity": 0.1029,
         "neighbour_title": "Inequality with unequal opportunity",
         "plan": "AEARCTR-0020225",
         "plan_title": "The AI Penalty: How Artificial Intelligence Shapes Rewards for Human Work"
       },
       {
-        "latent_neighbour": "AEARCTR-0019576",
-        "latent_similarity": 0.6098,
-        "lexical_similarity": 0.0997,
-        "neighbour_title": "Determinants of employment at older ages from the perspective of employers",
-        "plan": "AEARCTR-0016440",
-        "plan_title": "Gender Differences in Employer Provided Training: The Role of Training Initiation, Course Content, Work Arrangements, and Care Obligations"
+        "latent_neighbour": "AEARCTR-0006315",
+        "latent_similarity": 0.6446,
+        "lexical_similarity": 0.099,
+        "neighbour_title": "Contracting and quality upgrading: a pilot experiment in Senegal",
+        "plan": "AEARCTR-0016441",
+        "plan_title": "Uncertainty and Incentives for Quality Upgrading: Evidence from Uganda Cassava"
+      },
+      {
+        "latent_neighbour": "AEARCTR-0002812",
+        "latent_similarity": 0.6377,
+        "lexical_similarity": 0.0896,
+        "neighbour_title": "Linking farmers to markets: A clustered randomized trial on agricultural productivity and technology adoption",
+        "plan": "AEARCTR-0016441",
+        "plan_title": "Uncertainty and Incentives for Quality Upgrading: Evidence from Uganda Cassava"
+      },
+      {
+        "latent_neighbour": "AEARCTR-0003237",
+        "latent_similarity": 0.6052,
+        "lexical_similarity": 0.0952,
+        "neighbour_title": "Technology Upgrading in Agricultural Export Supply Chains: A Field Experiment in Vietnam",
+        "plan": "AEARCTR-0016441",
+        "plan_title": "Uncertainty and Incentives for Quality Upgrading: Evidence from Uganda Cassava"
+      },
+      {
+        "latent_neighbour": "AEARCTR-0000749",
+        "latent_similarity": 0.6016,
+        "lexical_similarity": 0.0969,
+        "neighbour_title": "Building Market Linkages for Smallholder Farmers in Uganda",
+        "plan": "AEARCTR-0016441",
+        "plan_title": "Uncertainty and Incentives for Quality Upgrading: Evidence from Uganda Cassava"
       },
       {
         "latent_neighbour": "AEARCTR-0002261",
-        "latent_similarity": 0.7483,
-        "lexical_similarity": 0.1137,
+        "latent_similarity": 0.7496,
+        "lexical_similarity": 0.1148,
         "neighbour_title": "The Effect of Improving Child Care Centers on Early Childhood Development in Bolivia",
         "plan": "AEARCTR-0001903",
         "plan_title": "The aeioTu Longitudinal Randomized Trial"
       },
       {
+        "latent_neighbour": "AEARCTR-0000657",
+        "latent_similarity": 0.7421,
+        "lexical_similarity": 0.1247,
+        "neighbour_title": "Impact Evaluation of Nadie es Perfecto, a Program to Improve Parenting Skills in Chile",
+        "plan": "AEARCTR-0001903",
+        "plan_title": "The aeioTu Longitudinal Randomized Trial"
+      },
+      {
         "latent_neighbour": "AEARCTR-0016172",
-        "latent_similarity": 0.7373,
-        "lexical_similarity": 0.1057,
+        "latent_similarity": 0.7389,
+        "lexical_similarity": 0.1068,
         "neighbour_title": "Creciendo Juntos: A Preparing for Life program",
         "plan": "AEARCTR-0001903",
         "plan_title": "The aeioTu Longitudinal Randomized Trial"
       },
       {
-        "latent_neighbour": "AEARCTR-0014952",
-        "latent_similarity": 0.6359,
-        "lexical_similarity": 0.0914,
-        "neighbour_title": "Can AI help teachers? Experimental Evidence on the effects of Generative AI-use and AI training for teachers' work",
-        "plan": "AEARCTR-0018171",
-        "plan_title": "Evaluating an AI Evidence Intermediary to Improve Research Use in Sri Lanka\u2019s Economic Policymaking"
+        "latent_neighbour": "AEARCTR-0013567",
+        "latent_similarity": 0.6482,
+        "lexical_similarity": 0.089,
+        "neighbour_title": "Personal Recommendations and Portfolio Quality",
+        "plan": "AEARCTR-0018173",
+        "plan_title": "Financial Advisors, Bequests And Ethics"
       },
       {
-        "latent_neighbour": "AEARCTR-0014957",
-        "latent_similarity": 0.6096,
-        "lexical_similarity": 0.0828,
-        "neighbour_title": "The Impact of Specialized AI tools for Lawyering Tasks",
-        "plan": "AEARCTR-0018171",
-        "plan_title": "Evaluating an AI Evidence Intermediary to Improve Research Use in Sri Lanka\u2019s Economic Policymaking"
+        "latent_neighbour": "AEARCTR-0011201",
+        "latent_similarity": 0.6551,
+        "lexical_similarity": 0.0912,
+        "neighbour_title": "Health conditions and discrimination in the labor market",
+        "plan": "AEARCTR-0014386",
+        "plan_title": "Expected Discrimination and Worker Sorting"
       },
       {
-        "latent_neighbour": "AEARCTR-0013296",
-        "latent_similarity": 0.6443,
-        "lexical_similarity": 0.0629,
-        "neighbour_title": "When U.S. Liberals Demand More Censorship",
-        "plan": "AEARCTR-0014385",
-        "plan_title": "The Effect of NetzDG on Social Media in Germany"
+        "latent_neighbour": "AEARCTR-0016070",
+        "latent_similarity": 0.6488,
+        "lexical_similarity": 0.0927,
+        "neighbour_title": "From Degrees to Skills: How Job Requirements Shape Applicant Composition and Fit",
+        "plan": "AEARCTR-0014386",
+        "plan_title": "Expected Discrimination and Worker Sorting"
       },
       {
-        "latent_neighbour": "AEARCTR-0017388",
-        "latent_similarity": 0.6652,
-        "lexical_similarity": 0.1055,
-        "neighbour_title": "Distance, price and healthcare use in rural areas",
-        "plan": "AEARCTR-0010787",
-        "plan_title": "Remote Care for Remote Areas: The Impact of Telehealth in Rural India"
+        "latent_neighbour": "AEARCTR-0011890",
+        "latent_similarity": 0.6201,
+        "lexical_similarity": 0.088,
+        "neighbour_title": "Race Discrimination in Job Search.",
+        "plan": "AEARCTR-0014386",
+        "plan_title": "Expected Discrimination and Worker Sorting"
       },
       {
-        "latent_neighbour": "AEARCTR-0000179",
-        "latent_similarity": 0.6014,
-        "lexical_similarity": 0.0634,
-        "neighbour_title": "Performance based contracts in healthcare: experimental evaluation of contracting based on inputs and outcomes",
-        "plan": "AEARCTR-0010787",
-        "plan_title": "Remote Care for Remote Areas: The Impact of Telehealth in Rural India"
-      },
-      {
-        "latent_neighbour": "AEARCTR-0014603",
-        "latent_similarity": 0.6015,
-        "lexical_similarity": 0.0942,
-        "neighbour_title": "Algorithm Aversion Revisited: Examining the Role of Task Creativity, Incentives, and Issue Salience in Educational Writing Tasks",
-        "plan": "AEARCTR-0015730",
-        "plan_title": "Fostering Trustworthy Human-AI Collaboration through Explainable AI and Uncertainty Quantification"
-      },
-      {
-        "latent_neighbour": "AEARCTR-0015829",
-        "latent_similarity": 0.6327,
-        "lexical_similarity": 0.0894,
-        "neighbour_title": "Extending the Behavioral Explanation of the Gender Grade Gap: Evidence from a Vignette Experiment",
-        "plan": "AEARCTR-0020398",
-        "plan_title": "Comparative Behavioral Standing, Student Gender, and Teacher Expectations: A Survey Experiment"
-      },
-      {
-        "latent_neighbour": "AEARCTR-0018206",
-        "latent_similarity": 0.6406,
-        "lexical_similarity": 0.0852,
-        "neighbour_title": "Artificial Teaching at the Right Level: Evidence from AI-enhanced Learning Platform in Higher Education",
-        "plan": "AEARCTR-0019880",
-        "plan_title": "Unstructured AI Access and Exam Incentives in a Charter High School"
-      },
-      {
-        "latent_neighbour": "AEARCTR-0018528",
-        "latent_similarity": 0.6327,
-        "lexical_similarity": 0.0756,
-        "neighbour_title": "Investigating the Retrieval Effect with and without AI Support: A Randomized Controlled Trial among College Students",
-        "plan": "AEARCTR-0019880",
-        "plan_title": "Unstructured AI Access and Exam Incentives in a Charter High School"
+        "latent_neighbour": "AEARCTR-0010796",
+        "latent_similarity": 0.6018,
+        "lexical_similarity": 0.0954,
+        "neighbour_title": "blind hiring",
+        "plan": "AEARCTR-0014386",
+        "plan_title": "Expected Discrimination and Worker Sorting"
       }
     ],
     "k": 6,
     "latent_hit": 0.6,
     "lexical_floor": 0.2,
-    "mean_latent_max_sim": 0.6869,
-    "mean_lexical_max_sim": 0.2304,
-    "mean_topk_overlap": 0.4633,
+    "mean_latent_max_sim": 0.6849,
+    "mean_lexical_max_sim": 0.2287,
+    "mean_topk_overlap": 0.465,
     "n_components": 300,
-    "n_docs": 13310,
+    "n_docs": 13311,
     "n_features": 200000,
-    "n_latent_only_pairs": 817,
-    "pct_rows_with_latent_only_hit": 43.62,
+    "n_latent_only_pairs": 811,
+    "pct_rows_with_latent_only_hit": 43.38,
     "sample": 800,
-    "seconds": 22.0,
+    "seconds": 22.2,
     "status": "measured"
   }
 }
