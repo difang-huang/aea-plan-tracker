@@ -2,139 +2,139 @@
   "similarity_probe": {
     "examples": [
       {
-        "latent_neighbour": "AEARCTR-0014952",
-        "latent_similarity": 0.6276,
-        "lexical_similarity": 0.0912,
-        "neighbour_title": "Can AI help teachers? Experimental Evidence on the effects of Generative AI-use and AI training for teachers' work",
-        "plan": "AEARCTR-0018171",
-        "plan_title": "Evaluating an AI Evidence Intermediary to Improve Research Use in Sri Lanka\u2019s Economic Policymaking"
-      },
-      {
-        "latent_neighbour": "AEARCTR-0014957",
-        "latent_similarity": 0.6145,
-        "lexical_similarity": 0.0827,
-        "neighbour_title": "The Impact of Specialized AI tools for Lawyering Tasks",
-        "plan": "AEARCTR-0018171",
-        "plan_title": "Evaluating an AI Evidence Intermediary to Improve Research Use in Sri Lanka\u2019s Economic Policymaking"
-      },
-      {
-        "latent_neighbour": "AEARCTR-0008474",
-        "latent_similarity": 0.6811,
-        "lexical_similarity": 0.1022,
-        "neighbour_title": "Inequality with unequal opportunity",
-        "plan": "AEARCTR-0008634",
-        "plan_title": "Backlash against women in competition"
-      },
-      {
-        "latent_neighbour": "AEARCTR-0010591",
-        "latent_similarity": 0.6257,
-        "lexical_similarity": 0.0934,
-        "neighbour_title": "Lucky to Work",
-        "plan": "AEARCTR-0008634",
-        "plan_title": "Backlash against women in competition"
-      },
-      {
-        "latent_neighbour": "AEARCTR-0005811",
-        "latent_similarity": 0.6246,
-        "lexical_similarity": 0.1043,
-        "neighbour_title": "Shallow Meritocracy",
-        "plan": "AEARCTR-0008634",
-        "plan_title": "Backlash against women in competition"
-      },
-      {
-        "latent_neighbour": "AEARCTR-0012346",
-        "latent_similarity": 0.6181,
-        "lexical_similarity": 0.0821,
-        "neighbour_title": "Born That Way: Fairness Considerations about Genetics",
-        "plan": "AEARCTR-0008634",
-        "plan_title": "Backlash against women in competition"
-      },
-      {
-        "latent_neighbour": "AEARCTR-0011478",
-        "latent_similarity": 0.6032,
-        "lexical_similarity": 0.0758,
-        "neighbour_title": "\"Can you hear me now?\": Experimental evidence on improving public service delivery through non-electoral citizen participation",
-        "plan": "AEARCTR-0016457",
-        "plan_title": "Elevating Women's Voices in Governance and Policy-making in India"
-      },
-      {
-        "latent_neighbour": "AEARCTR-0005058",
-        "latent_similarity": 0.6218,
-        "lexical_similarity": 0.0754,
-        "neighbour_title": "Solid Foundations and the Transition to Post-Primary School",
-        "plan": "AEARCTR-0001907",
-        "plan_title": "Examining the impact and cost-effectiveness of supplementary math courses with a focus on girls on Benin"
-      },
-      {
         "latent_neighbour": "AEARCTR-0002308",
-        "latent_similarity": 0.6147,
-        "lexical_similarity": 0.0781,
+        "latent_similarity": 0.611,
+        "lexical_similarity": 0.0779,
         "neighbour_title": "Targeted remedial mathematics teaching to improve upper secondary completion rates",
         "plan": "AEARCTR-0001907",
         "plan_title": "Examining the impact and cost-effectiveness of supplementary math courses with a focus on girls on Benin"
       },
       {
-        "latent_neighbour": "AEARCTR-0000021",
-        "latent_similarity": 0.6038,
-        "lexical_similarity": 0.0654,
-        "neighbour_title": "Evaluating the Effect of the Northern Uganda Literacy Project on Literacy and Academic Achievement",
+        "latent_neighbour": "AEARCTR-0009640",
+        "latent_similarity": 0.6081,
+        "lexical_similarity": 0.0816,
+        "neighbour_title": "Closing the Indonesian Students\u2019 Mathematics Gap: The High-Tech High-Touch Pilot (HTHT) \u2013 Program MENGEJAR",
         "plan": "AEARCTR-0001907",
         "plan_title": "Examining the impact and cost-effectiveness of supplementary math courses with a focus on girls on Benin"
       },
       {
-        "latent_neighbour": "AEARCTR-0013249",
-        "latent_similarity": 0.7032,
-        "lexical_similarity": 0.0947,
-        "neighbour_title": "Effectiveness of a Nurse-led Didactic Cognitive Behavioral Therapy for People with Depression: A Randomized Controlled Trial",
-        "plan": "AEARCTR-0014402",
-        "plan_title": "Application Of Cognitive Behavior Therapy-Based Intervention On Psychological Distress And Coping Skills Among Women With PCOS: A Randomized Controlled Trial"
+        "latent_neighbour": "AEARCTR-0019849",
+        "latent_similarity": 0.7027,
+        "lexical_similarity": 0.11,
+        "neighbour_title": "Wage Bargaining in Firms",
+        "plan": "AEARCTR-0019576",
+        "plan_title": "Determinants of employment at older ages from the perspective of employers"
       },
       {
-        "latent_neighbour": "AEARCTR-0009520",
-        "latent_similarity": 0.6896,
-        "lexical_similarity": 0.1016,
-        "neighbour_title": "Cultural Adaptation and Feasibility Evaluation of Metacognitive Training for Patients with Depression in Pakistan: A Randomized Controlled Trial",
-        "plan": "AEARCTR-0014402",
-        "plan_title": "Application Of Cognitive Behavior Therapy-Based Intervention On Psychological Distress And Coping Skills Among Women With PCOS: A Randomized Controlled Trial"
+        "latent_neighbour": "AEARCTR-0018770",
+        "latent_similarity": 0.639,
+        "lexical_similarity": 0.1246,
+        "neighbour_title": "Gender Differences in Employer Provided Training: The Role of Training Initiation, Course Content, Work Arrangements, and Care Obligations \u2013 Part 2: The Employee Side",
+        "plan": "AEARCTR-0019576",
+        "plan_title": "Determinants of employment at older ages from the perspective of employers"
       },
       {
-        "latent_neighbour": "AEARCTR-0010282",
-        "latent_similarity": 0.6536,
-        "lexical_similarity": 0.0942,
-        "neighbour_title": "Incentives vs nudges to shift EV charging behaviour",
-        "plan": "AEARCTR-0002248",
-        "plan_title": "The Effect of Messaging on Electric Vehicle Purchases"
+        "latent_neighbour": "AEARCTR-0019715",
+        "latent_similarity": 0.6367,
+        "lexical_similarity": 0.1049,
+        "neighbour_title": "Over 45 Italian Employees, Retirement and Personal-Time Flexibility",
+        "plan": "AEARCTR-0019576",
+        "plan_title": "Determinants of employment at older ages from the perspective of employers"
       },
       {
-        "latent_neighbour": "AEARCTR-0011822",
-        "latent_similarity": 0.6335,
-        "lexical_similarity": 0.1,
-        "neighbour_title": "Financial Incentives to Shift Electric Vehicle Charging: Time-of-Use versus Managed",
-        "plan": "AEARCTR-0002248",
-        "plan_title": "The Effect of Messaging on Electric Vehicle Purchases"
+        "latent_neighbour": "AEARCTR-0011438",
+        "latent_similarity": 0.6244,
+        "lexical_similarity": 0.0886,
+        "neighbour_title": "Workplace Hostility",
+        "plan": "AEARCTR-0019576",
+        "plan_title": "Determinants of employment at older ages from the perspective of employers"
       },
       {
-        "latent_neighbour": "AEARCTR-0013770",
-        "latent_similarity": 0.6322,
-        "lexical_similarity": 0.0968,
-        "neighbour_title": "Electric Vehicle Charging at the Workplace: Experimental Evidence on Incentives and Environmental Nudges",
-        "plan": "AEARCTR-0002248",
-        "plan_title": "The Effect of Messaging on Electric Vehicle Purchases"
+        "latent_neighbour": "AEARCTR-0011998",
+        "latent_similarity": 0.745,
+        "lexical_similarity": 0.1428,
+        "neighbour_title": "Can Smartphone Applications Help Caregivers Improve Early Childhood Development in Peru?",
+        "plan": "AEARCTR-0002250",
+        "plan_title": "The Effect of a Home-Based Community Visits on Early Childhood Development in Bolivia"
+      },
+      {
+        "latent_neighbour": "AEARCTR-0001903",
+        "latent_similarity": 0.7445,
+        "lexical_similarity": 0.1358,
+        "neighbour_title": "The aeioTu Longitudinal Randomized Trial",
+        "plan": "AEARCTR-0002250",
+        "plan_title": "The Effect of a Home-Based Community Visits on Early Childhood Development in Bolivia"
+      },
+      {
+        "latent_neighbour": "AEARCTR-0015658",
+        "latent_similarity": 0.6043,
+        "lexical_similarity": 0.1063,
+        "neighbour_title": "Behavioral and Economic Impacts of Tariff Innovations in the Brazilian Electricity Market: Evidence from a Randomized Controlled Trial",
+        "plan": "AEARCTR-0015084",
+        "plan_title": "Technology and Audit Interventions to Combat Theft in Pakistan's Power Sector"
+      },
+      {
+        "latent_neighbour": "AEARCTR-0000561",
+        "latent_similarity": 0.6405,
+        "lexical_similarity": 0.0837,
+        "neighbour_title": "Harvesting Rainfall: Randomized Cistern Deployment in Northeast Brazil",
+        "plan": "AEARCTR-0019748",
+        "plan_title": "Mental Load and Family Well-Being: Evidence from Rural Egypt"
+      },
+      {
+        "latent_neighbour": "AEARCTR-0010763",
+        "latent_similarity": 0.6256,
+        "lexical_similarity": 0.0877,
+        "neighbour_title": "Encouraging Government Higher Education Scholarship Application through Motivation and Information Intervention: Randomized Controlled Trial in Indonesia",
+        "plan": "AEARCTR-0014625",
+        "plan_title": "The effect of informational sessions on student\u2019s college application: evidence from a policy experiment in France"
+      },
+      {
+        "latent_neighbour": "AEARCTR-0002738",
+        "latent_similarity": 0.6117,
+        "lexical_similarity": 0.0762,
+        "neighbour_title": "The impact of an extensive high school counseling program on students' post-school pathways",
+        "plan": "AEARCTR-0014625",
+        "plan_title": "The effect of informational sessions on student\u2019s college application: evidence from a policy experiment in France"
+      },
+      {
+        "latent_neighbour": "AEARCTR-0004511",
+        "latent_similarity": 0.6037,
+        "lexical_similarity": 0.0763,
+        "neighbour_title": "Understanding low completion rates of high school in a developing country",
+        "plan": "AEARCTR-0014625",
+        "plan_title": "The effect of informational sessions on student\u2019s college application: evidence from a policy experiment in France"
+      },
+      {
+        "latent_neighbour": "AEARCTR-0020265",
+        "latent_similarity": 0.6646,
+        "lexical_similarity": 0.0851,
+        "neighbour_title": "Political persuasion by social media accounts of different stripes",
+        "plan": "AEARCTR-0013724",
+        "plan_title": "Social Media, Influencers and Political Engagement of the Youth"
+      },
+      {
+        "latent_neighbour": "AEARCTR-0008489",
+        "latent_similarity": 0.6557,
+        "lexical_similarity": 0.0678,
+        "neighbour_title": "How Does Exposure to Discordant Media Sources Affect Political Attitudes and Behavior? Experimental Evidence from Turkey",
+        "plan": "AEARCTR-0013724",
+        "plan_title": "Social Media, Influencers and Political Engagement of the Youth"
       }
     ],
     "k": 6,
     "latent_hit": 0.6,
     "lexical_floor": 0.2,
-    "mean_latent_max_sim": 0.6858,
-    "mean_lexical_max_sim": 0.2329,
-    "mean_topk_overlap": 0.464,
+    "mean_latent_max_sim": 0.6883,
+    "mean_lexical_max_sim": 0.2389,
+    "mean_topk_overlap": 0.4706,
     "n_components": 300,
-    "n_docs": 13324,
+    "n_docs": 13333,
     "n_features": 200000,
-    "n_latent_only_pairs": 775,
-    "pct_rows_with_latent_only_hit": 41.12,
+    "n_latent_only_pairs": 792,
+    "pct_rows_with_latent_only_hit": 42.62,
     "sample": 800,
-    "seconds": 23.6,
+    "seconds": 21.6,
     "status": "measured"
   }
 }
