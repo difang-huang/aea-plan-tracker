@@ -3,47 +3,47 @@
     "examples": [
       {
         "latent_neighbour": "AEARCTR-0003852",
-        "latent_similarity": 0.6272,
-        "lexical_similarity": 0.0804,
+        "latent_similarity": 0.6266,
+        "lexical_similarity": 0.0803,
         "neighbour_title": "Playful Learning: Towards a More Intentional Practice in Norwegian Preschool Groups",
         "plan": "AEARCTR-0008061",
         "plan_title": "Impact of Preschool on School Preparedness: Evidence from a Nationwide RCT in Finland"
       },
       {
         "latent_neighbour": "AEARCTR-0000970",
-        "latent_similarity": 0.6789,
-        "lexical_similarity": 0.1084,
+        "latent_similarity": 0.6779,
+        "lexical_similarity": 0.1079,
         "neighbour_title": "Delayed Effects of a Low-Cost and Large-Scale Summer Reading Intervention on Elementary School Children\u2019s Reading Comprehension",
         "plan": "AEARCTR-0001908",
         "plan_title": "Reading Partners Evaluation"
       },
       {
         "latent_neighbour": "AEARCTR-0001480",
-        "latent_similarity": 0.6717,
-        "lexical_similarity": 0.0964,
+        "latent_similarity": 0.672,
+        "lexical_similarity": 0.0966,
         "neighbour_title": "Impact of Short-Term Tutoring on Cognitive and Non-Cognitive Skills in Chile",
         "plan": "AEARCTR-0001908",
         "plan_title": "Reading Partners Evaluation"
       },
       {
         "latent_neighbour": "AEARCTR-0018010",
-        "latent_similarity": 0.6825,
-        "lexical_similarity": 0.1177,
+        "latent_similarity": 0.6831,
+        "lexical_similarity": 0.118,
         "neighbour_title": "Cost Perceptions and Household Responses to Carbon Pricing",
         "plan": "AEARCTR-0014418",
         "plan_title": "Acceptance of Different Revenue Recycling Schemes for Carbon Pricing"
       },
       {
         "latent_neighbour": "AEARCTR-0019458",
-        "latent_similarity": 0.6099,
-        "lexical_similarity": 0.0984,
+        "latent_similarity": 0.6103,
+        "lexical_similarity": 0.0989,
         "neighbour_title": "Climate target acceptability under increasing fuel prices and compensation",
         "plan": "AEARCTR-0014418",
         "plan_title": "Acceptance of Different Revenue Recycling Schemes for Carbon Pricing"
       },
       {
         "latent_neighbour": "AEARCTR-0008447",
-        "latent_similarity": 0.6012,
+        "latent_similarity": 0.6018,
         "lexical_similarity": 0.0511,
         "neighbour_title": "What drives sports betting?",
         "plan": "AEARCTR-0014628",
@@ -51,15 +51,15 @@
       },
       {
         "latent_neighbour": "AEARCTR-0017924",
-        "latent_similarity": 0.6346,
-        "lexical_similarity": 0.0828,
+        "latent_similarity": 0.6344,
+        "lexical_similarity": 0.0822,
         "neighbour_title": "The Cost of Commuting: Non-Linearity in the Willingness to Avoid Commute",
         "plan": "AEARCTR-0016033",
         "plan_title": "Valuing Fertility Benefits in Job Choice"
       },
       {
         "latent_neighbour": "AEARCTR-0017161",
-        "latent_similarity": 0.6732,
+        "latent_similarity": 0.6734,
         "lexical_similarity": 0.0806,
         "neighbour_title": "Sugar Policy and Sustainability \u2013 Numeric Calorie Labels, Symbolic Calorie Labels, and No-Sugar Subsidy",
         "plan": "AEARCTR-0013228",
@@ -67,48 +67,48 @@
       },
       {
         "latent_neighbour": "AEARCTR-0009331",
-        "latent_similarity": 0.6599,
-        "lexical_similarity": 0.1077,
+        "latent_similarity": 0.66,
+        "lexical_similarity": 0.1076,
         "neighbour_title": "How climate- and sustainability-related food labels change individuals' attitudes, knowledge, norms, and behaviors: A field and survey experiment",
         "plan": "AEARCTR-0013228",
         "plan_title": "Combining nudging and price incentives to promote climate friendly food consumption"
       },
       {
         "latent_neighbour": "AEARCTR-0008507",
-        "latent_similarity": 0.6317,
-        "lexical_similarity": 0.099,
+        "latent_similarity": 0.6319,
+        "lexical_similarity": 0.0989,
         "neighbour_title": "Voters\u2019 preferences for a meat tax: Evidence from a referendum choice experiment",
         "plan": "AEARCTR-0013228",
         "plan_title": "Combining nudging and price incentives to promote climate friendly food consumption"
       },
       {
         "latent_neighbour": "AEARCTR-0003157",
-        "latent_similarity": 0.6076,
-        "lexical_similarity": 0.0638,
+        "latent_similarity": 0.6061,
+        "lexical_similarity": 0.0639,
         "neighbour_title": "Improving education in remote and isolated areas in Indonesia",
         "plan": "AEARCTR-0013589",
         "plan_title": "Performance-Based Financing for Education in Cameroon"
       },
       {
         "latent_neighbour": "AEARCTR-0017299",
-        "latent_similarity": 0.6585,
-        "lexical_similarity": 0.0722,
+        "latent_similarity": 0.6581,
+        "lexical_similarity": 0.0727,
         "neighbour_title": "Norms, Preferences and Women's Work Choices: Field Experiment in India",
         "plan": "AEARCTR-0009403",
         "plan_title": "Social Norms and Women\u2019s Job Preferences in Saudi Arabia"
       },
       {
         "latent_neighbour": "AEARCTR-0010017",
-        "latent_similarity": 0.644,
-        "lexical_similarity": 0.088,
+        "latent_similarity": 0.6436,
+        "lexical_similarity": 0.0891,
         "neighbour_title": "What Works for Her?: How Work-from-Home Digital Jobs Affect Female Labor Force Participation",
         "plan": "AEARCTR-0009403",
         "plan_title": "Social Norms and Women\u2019s Job Preferences in Saudi Arabia"
       },
       {
         "latent_neighbour": "AEARCTR-0009190",
-        "latent_similarity": 0.6253,
-        "lexical_similarity": 0.0887,
+        "latent_similarity": 0.6248,
+        "lexical_similarity": 0.0901,
         "neighbour_title": "Bringing Work Home: Internet-Mediated Gig Work and Women's Employment",
         "plan": "AEARCTR-0009403",
         "plan_title": "Social Norms and Women\u2019s Job Preferences in Saudi Arabia"
@@ -116,7 +116,7 @@
       {
         "latent_neighbour": "AEARCTR-0000899",
         "latent_similarity": 0.6377,
-        "lexical_similarity": 0.076,
+        "lexical_similarity": 0.0758,
         "neighbour_title": "An Impact Evaluation of the Introduction of a New Woman\u2019s Condom on Overall Condom Use in Urban Lusaka, Zambia",
         "plan": "AEARCTR-0000137",
         "plan_title": "Mixed Method Evaluation of a Passive mHealth Sexual Information Texting Service in Uganda"
@@ -126,15 +126,15 @@
     "latent_hit": 0.6,
     "lexical_floor": 0.2,
     "mean_latent_max_sim": 0.6894,
-    "mean_lexical_max_sim": 0.2349,
-    "mean_topk_overlap": 0.4619,
+    "mean_lexical_max_sim": 0.235,
+    "mean_topk_overlap": 0.4615,
     "n_components": 300,
     "n_docs": 13336,
     "n_features": 200000,
-    "n_latent_only_pairs": 801,
-    "pct_rows_with_latent_only_hit": 42.25,
+    "n_latent_only_pairs": 807,
+    "pct_rows_with_latent_only_hit": 42.75,
     "sample": 800,
-    "seconds": 21.2,
+    "seconds": 24.6,
     "status": "measured"
   }
 }
