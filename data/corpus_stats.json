@@ -3,138 +3,138 @@
     "examples": [
       {
         "latent_neighbour": "AEARCTR-0003852",
-        "latent_similarity": 0.6266,
-        "lexical_similarity": 0.0803,
+        "latent_similarity": 0.6254,
+        "lexical_similarity": 0.0805,
         "neighbour_title": "Playful Learning: Towards a More Intentional Practice in Norwegian Preschool Groups",
         "plan": "AEARCTR-0008061",
         "plan_title": "Impact of Preschool on School Preparedness: Evidence from a Nationwide RCT in Finland"
       },
       {
+        "latent_neighbour": "AEARCTR-0017418",
+        "latent_similarity": 0.6687,
+        "lexical_similarity": 0.094,
+        "neighbour_title": "RCT of an Investment Readiness Program for Women Entrepreneurs in Armenia, Georgia and Kazakhstan",
+        "plan": "AEARCTR-0008641",
+        "plan_title": "Managerial or entrepreneurial capital? Untangling constraints of innovative entrepreneurs"
+      },
+      {
+        "latent_neighbour": "AEARCTR-0015569",
+        "latent_similarity": 0.6511,
+        "lexical_similarity": 0.1022,
+        "neighbour_title": "Innovating and Scaling Entrepreneurial Ventures in Peru",
+        "plan": "AEARCTR-0008641",
+        "plan_title": "Managerial or entrepreneurial capital? Untangling constraints of innovative entrepreneurs"
+      },
+      {
+        "latent_neighbour": "AEARCTR-0002229",
+        "latent_similarity": 0.6181,
+        "lexical_similarity": 0.1044,
+        "neighbour_title": "The Origins of Tax Compliance and State Capacity",
+        "plan": "AEARCTR-0016474",
+        "plan_title": "The Political Economy of Progressive Tax Reform. Part 2: Politicians & Bureaucrats"
+      },
+      {
         "latent_neighbour": "AEARCTR-0000970",
-        "latent_similarity": 0.6779,
-        "lexical_similarity": 0.1079,
+        "latent_similarity": 0.6843,
+        "lexical_similarity": 0.1087,
         "neighbour_title": "Delayed Effects of a Low-Cost and Large-Scale Summer Reading Intervention on Elementary School Children\u2019s Reading Comprehension",
         "plan": "AEARCTR-0001908",
         "plan_title": "Reading Partners Evaluation"
       },
       {
         "latent_neighbour": "AEARCTR-0001480",
-        "latent_similarity": 0.672,
-        "lexical_similarity": 0.0966,
+        "latent_similarity": 0.6755,
+        "lexical_similarity": 0.0963,
         "neighbour_title": "Impact of Short-Term Tutoring on Cognitive and Non-Cognitive Skills in Chile",
         "plan": "AEARCTR-0001908",
         "plan_title": "Reading Partners Evaluation"
       },
       {
-        "latent_neighbour": "AEARCTR-0018010",
-        "latent_similarity": 0.6831,
-        "lexical_similarity": 0.118,
-        "neighbour_title": "Cost Perceptions and Household Responses to Carbon Pricing",
-        "plan": "AEARCTR-0014418",
-        "plan_title": "Acceptance of Different Revenue Recycling Schemes for Carbon Pricing"
+        "latent_neighbour": "AEARCTR-0000551",
+        "latent_similarity": 0.6693,
+        "lexical_similarity": 0.098,
+        "neighbour_title": "Does Reading During the Summer Build Reading Skills?",
+        "plan": "AEARCTR-0001908",
+        "plan_title": "Reading Partners Evaluation"
       },
       {
-        "latent_neighbour": "AEARCTR-0019458",
-        "latent_similarity": 0.6103,
-        "lexical_similarity": 0.0989,
-        "neighbour_title": "Climate target acceptability under increasing fuel prices and compensation",
-        "plan": "AEARCTR-0014418",
-        "plan_title": "Acceptance of Different Revenue Recycling Schemes for Carbon Pricing"
+        "latent_neighbour": "AEARCTR-0013550",
+        "latent_similarity": 0.6252,
+        "lexical_similarity": 0.1286,
+        "neighbour_title": "The Impact of Cash Transfers for Rapid Rehousing Clients",
+        "plan": "AEARCTR-0018214",
+        "plan_title": "Unconditional Cash Transfers and Housing Instability: Evidence from a Randomized Controlled Trial in Illinois"
       },
       {
-        "latent_neighbour": "AEARCTR-0008447",
-        "latent_similarity": 0.6018,
-        "lexical_similarity": 0.0511,
-        "neighbour_title": "What drives sports betting?",
-        "plan": "AEARCTR-0014628",
-        "plan_title": "Personal Risk Preference Survey"
+        "latent_neighbour": "AEARCTR-0010372",
+        "latent_similarity": 0.6249,
+        "lexical_similarity": 0.1109,
+        "neighbour_title": "Generating Evidence on the Impact of Cash Transfers for Rapid Rehousing Clients",
+        "plan": "AEARCTR-0018214",
+        "plan_title": "Unconditional Cash Transfers and Housing Instability: Evidence from a Randomized Controlled Trial in Illinois"
       },
       {
-        "latent_neighbour": "AEARCTR-0017924",
-        "latent_similarity": 0.6344,
-        "lexical_similarity": 0.0822,
-        "neighbour_title": "The Cost of Commuting: Non-Linearity in the Willingness to Avoid Commute",
-        "plan": "AEARCTR-0016033",
-        "plan_title": "Valuing Fertility Benefits in Job Choice"
+        "latent_neighbour": "AEARCTR-0008233",
+        "latent_similarity": 0.6728,
+        "lexical_similarity": 0.0889,
+        "neighbour_title": "The effects of high-dosage tutoring at-scale on student outcomes.",
+        "plan": "AEARCTR-0010810",
+        "plan_title": "A scalable approach to high-impact tutoring for young readers: Results of a randomized controlled trial"
       },
       {
-        "latent_neighbour": "AEARCTR-0017161",
-        "latent_similarity": 0.6734,
-        "lexical_similarity": 0.0806,
-        "neighbour_title": "Sugar Policy and Sustainability \u2013 Numeric Calorie Labels, Symbolic Calorie Labels, and No-Sugar Subsidy",
-        "plan": "AEARCTR-0013228",
-        "plan_title": "Combining nudging and price incentives to promote climate friendly food consumption"
+        "latent_neighbour": "AEARCTR-0014335",
+        "latent_similarity": 0.6582,
+        "lexical_similarity": 0.0853,
+        "neighbour_title": "Multiplying Success: Assessing the Impact of a Math Tutoring Program on Young Learners",
+        "plan": "AEARCTR-0010810",
+        "plan_title": "A scalable approach to high-impact tutoring for young readers: Results of a randomized controlled trial"
       },
       {
-        "latent_neighbour": "AEARCTR-0009331",
-        "latent_similarity": 0.66,
-        "lexical_similarity": 0.1076,
-        "neighbour_title": "How climate- and sustainability-related food labels change individuals' attitudes, knowledge, norms, and behaviors: A field and survey experiment",
-        "plan": "AEARCTR-0013228",
-        "plan_title": "Combining nudging and price incentives to promote climate friendly food consumption"
+        "latent_neighbour": "AEARCTR-0008156",
+        "latent_similarity": 0.6519,
+        "lexical_similarity": 0.0687,
+        "neighbour_title": "The effects of high-dosage online tutoring on student outcomes.",
+        "plan": "AEARCTR-0010810",
+        "plan_title": "A scalable approach to high-impact tutoring for young readers: Results of a randomized controlled trial"
       },
       {
-        "latent_neighbour": "AEARCTR-0008507",
-        "latent_similarity": 0.6319,
-        "lexical_similarity": 0.0989,
-        "neighbour_title": "Voters\u2019 preferences for a meat tax: Evidence from a referendum choice experiment",
-        "plan": "AEARCTR-0013228",
-        "plan_title": "Combining nudging and price incentives to promote climate friendly food consumption"
+        "latent_neighbour": "AEARCTR-0018149",
+        "latent_similarity": 0.6389,
+        "lexical_similarity": 0.0934,
+        "neighbour_title": "Promote Equity in Selection for a Talent Recognition Program",
+        "plan": "AEARCTR-0015756",
+        "plan_title": "Referrals for opportunities and persistence in education (ROPE)"
       },
       {
-        "latent_neighbour": "AEARCTR-0003157",
-        "latent_similarity": 0.6061,
-        "lexical_similarity": 0.0639,
-        "neighbour_title": "Improving education in remote and isolated areas in Indonesia",
-        "plan": "AEARCTR-0013589",
-        "plan_title": "Performance-Based Financing for Education in Cameroon"
+        "latent_neighbour": "AEARCTR-0017452",
+        "latent_similarity": 0.6849,
+        "lexical_similarity": 0.1296,
+        "neighbour_title": "Effectiveness of Sustainable Land Management Training for Maize Farmers in Benin",
+        "plan": "AEARCTR-0011018",
+        "plan_title": "The longer-term adoption patterns of organic farming practices"
       },
       {
-        "latent_neighbour": "AEARCTR-0017299",
-        "latent_similarity": 0.6581,
-        "lexical_similarity": 0.0727,
-        "neighbour_title": "Norms, Preferences and Women's Work Choices: Field Experiment in India",
-        "plan": "AEARCTR-0009403",
-        "plan_title": "Social Norms and Women\u2019s Job Preferences in Saudi Arabia"
-      },
-      {
-        "latent_neighbour": "AEARCTR-0010017",
-        "latent_similarity": 0.6436,
-        "lexical_similarity": 0.0891,
-        "neighbour_title": "What Works for Her?: How Work-from-Home Digital Jobs Affect Female Labor Force Participation",
-        "plan": "AEARCTR-0009403",
-        "plan_title": "Social Norms and Women\u2019s Job Preferences in Saudi Arabia"
-      },
-      {
-        "latent_neighbour": "AEARCTR-0009190",
-        "latent_similarity": 0.6248,
-        "lexical_similarity": 0.0901,
-        "neighbour_title": "Bringing Work Home: Internet-Mediated Gig Work and Women's Employment",
-        "plan": "AEARCTR-0009403",
-        "plan_title": "Social Norms and Women\u2019s Job Preferences in Saudi Arabia"
-      },
-      {
-        "latent_neighbour": "AEARCTR-0000899",
-        "latent_similarity": 0.6377,
-        "lexical_similarity": 0.0758,
-        "neighbour_title": "An Impact Evaluation of the Introduction of a New Woman\u2019s Condom on Overall Condom Use in Urban Lusaka, Zambia",
-        "plan": "AEARCTR-0000137",
-        "plan_title": "Mixed Method Evaluation of a Passive mHealth Sexual Information Texting Service in Uganda"
+        "latent_neighbour": "AEARCTR-0017464",
+        "latent_similarity": 0.6776,
+        "lexical_similarity": 0.1075,
+        "neighbour_title": "Motivating Participation and Adoption in Sustainable Land Management Training: Experimental Evidence from Benin",
+        "plan": "AEARCTR-0011018",
+        "plan_title": "The longer-term adoption patterns of organic farming practices"
       }
     ],
     "k": 6,
     "latent_hit": 0.6,
     "lexical_floor": 0.2,
-    "mean_latent_max_sim": 0.6894,
-    "mean_lexical_max_sim": 0.235,
-    "mean_topk_overlap": 0.4615,
+    "mean_latent_max_sim": 0.6944,
+    "mean_lexical_max_sim": 0.2333,
+    "mean_topk_overlap": 0.4748,
     "n_components": 300,
-    "n_docs": 13336,
+    "n_docs": 13337,
     "n_features": 200000,
-    "n_latent_only_pairs": 807,
-    "pct_rows_with_latent_only_hit": 42.75,
+    "n_latent_only_pairs": 832,
+    "pct_rows_with_latent_only_hit": 44.5,
     "sample": 800,
-    "seconds": 24.6,
+    "seconds": 23.8,
     "status": "measured"
   }
 }
