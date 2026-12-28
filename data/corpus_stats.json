@@ -3,120 +3,120 @@
     "examples": [
       {
         "latent_neighbour": "AEARCTR-0003852",
-        "latent_similarity": 0.6253,
-        "lexical_similarity": 0.0808,
+        "latent_similarity": 0.6243,
+        "lexical_similarity": 0.0807,
         "neighbour_title": "Playful Learning: Towards a More Intentional Practice in Norwegian Preschool Groups",
         "plan": "AEARCTR-0008061",
         "plan_title": "Impact of Preschool on School Preparedness: Evidence from a Nationwide RCT in Finland"
       },
       {
         "latent_neighbour": "AEARCTR-0017418",
-        "latent_similarity": 0.6697,
-        "lexical_similarity": 0.0942,
+        "latent_similarity": 0.6693,
+        "lexical_similarity": 0.0964,
         "neighbour_title": "RCT of an Investment Readiness Program for Women Entrepreneurs in Armenia, Georgia and Kazakhstan",
         "plan": "AEARCTR-0008641",
         "plan_title": "Managerial or entrepreneurial capital? Untangling constraints of innovative entrepreneurs"
       },
       {
         "latent_neighbour": "AEARCTR-0015569",
-        "latent_similarity": 0.6517,
-        "lexical_similarity": 0.1011,
+        "latent_similarity": 0.6515,
+        "lexical_similarity": 0.1017,
         "neighbour_title": "Innovating and Scaling Entrepreneurial Ventures in Peru",
         "plan": "AEARCTR-0008641",
         "plan_title": "Managerial or entrepreneurial capital? Untangling constraints of innovative entrepreneurs"
       },
       {
         "latent_neighbour": "AEARCTR-0002229",
-        "latent_similarity": 0.6191,
-        "lexical_similarity": 0.1042,
+        "latent_similarity": 0.6186,
+        "lexical_similarity": 0.105,
         "neighbour_title": "The Origins of Tax Compliance and State Capacity",
         "plan": "AEARCTR-0016474",
         "plan_title": "The Political Economy of Progressive Tax Reform. Part 2: Politicians & Bureaucrats"
       },
       {
         "latent_neighbour": "AEARCTR-0000970",
-        "latent_similarity": 0.6841,
-        "lexical_similarity": 0.1077,
+        "latent_similarity": 0.6846,
+        "lexical_similarity": 0.109,
         "neighbour_title": "Delayed Effects of a Low-Cost and Large-Scale Summer Reading Intervention on Elementary School Children\u2019s Reading Comprehension",
         "plan": "AEARCTR-0001908",
         "plan_title": "Reading Partners Evaluation"
       },
       {
         "latent_neighbour": "AEARCTR-0001480",
-        "latent_similarity": 0.6759,
-        "lexical_similarity": 0.0962,
+        "latent_similarity": 0.676,
+        "lexical_similarity": 0.0971,
         "neighbour_title": "Impact of Short-Term Tutoring on Cognitive and Non-Cognitive Skills in Chile",
         "plan": "AEARCTR-0001908",
         "plan_title": "Reading Partners Evaluation"
       },
       {
         "latent_neighbour": "AEARCTR-0000551",
-        "latent_similarity": 0.6694,
-        "lexical_similarity": 0.0975,
+        "latent_similarity": 0.6695,
+        "lexical_similarity": 0.0979,
         "neighbour_title": "Does Reading During the Summer Build Reading Skills?",
         "plan": "AEARCTR-0001908",
         "plan_title": "Reading Partners Evaluation"
       },
       {
         "latent_neighbour": "AEARCTR-0013550",
-        "latent_similarity": 0.624,
-        "lexical_similarity": 0.1294,
+        "latent_similarity": 0.6251,
+        "lexical_similarity": 0.1287,
         "neighbour_title": "The Impact of Cash Transfers for Rapid Rehousing Clients",
         "plan": "AEARCTR-0018214",
         "plan_title": "Unconditional Cash Transfers and Housing Instability: Evidence from a Randomized Controlled Trial in Illinois"
       },
       {
         "latent_neighbour": "AEARCTR-0010372",
-        "latent_similarity": 0.6237,
-        "lexical_similarity": 0.1116,
+        "latent_similarity": 0.6247,
+        "lexical_similarity": 0.1108,
         "neighbour_title": "Generating Evidence on the Impact of Cash Transfers for Rapid Rehousing Clients",
         "plan": "AEARCTR-0018214",
         "plan_title": "Unconditional Cash Transfers and Housing Instability: Evidence from a Randomized Controlled Trial in Illinois"
       },
       {
         "latent_neighbour": "AEARCTR-0008233",
-        "latent_similarity": 0.6718,
-        "lexical_similarity": 0.0891,
+        "latent_similarity": 0.6722,
+        "lexical_similarity": 0.0895,
         "neighbour_title": "The effects of high-dosage tutoring at-scale on student outcomes.",
         "plan": "AEARCTR-0010810",
         "plan_title": "A scalable approach to high-impact tutoring for young readers: Results of a randomized controlled trial"
       },
       {
         "latent_neighbour": "AEARCTR-0014335",
-        "latent_similarity": 0.6586,
-        "lexical_similarity": 0.0856,
+        "latent_similarity": 0.6588,
+        "lexical_similarity": 0.0854,
         "neighbour_title": "Multiplying Success: Assessing the Impact of a Math Tutoring Program on Young Learners",
         "plan": "AEARCTR-0010810",
         "plan_title": "A scalable approach to high-impact tutoring for young readers: Results of a randomized controlled trial"
       },
       {
         "latent_neighbour": "AEARCTR-0008156",
-        "latent_similarity": 0.6504,
-        "lexical_similarity": 0.0693,
+        "latent_similarity": 0.6516,
+        "lexical_similarity": 0.069,
         "neighbour_title": "The effects of high-dosage online tutoring on student outcomes.",
         "plan": "AEARCTR-0010810",
         "plan_title": "A scalable approach to high-impact tutoring for young readers: Results of a randomized controlled trial"
       },
       {
         "latent_neighbour": "AEARCTR-0018149",
-        "latent_similarity": 0.6405,
-        "lexical_similarity": 0.0943,
+        "latent_similarity": 0.6401,
+        "lexical_similarity": 0.0942,
         "neighbour_title": "Promote Equity in Selection for a Talent Recognition Program",
         "plan": "AEARCTR-0015756",
         "plan_title": "Referrals for opportunities and persistence in education (ROPE)"
       },
       {
         "latent_neighbour": "AEARCTR-0017452",
-        "latent_similarity": 0.6849,
-        "lexical_similarity": 0.13,
+        "latent_similarity": 0.6847,
+        "lexical_similarity": 0.1302,
         "neighbour_title": "Effectiveness of Sustainable Land Management Training for Maize Farmers in Benin",
         "plan": "AEARCTR-0011018",
         "plan_title": "The longer-term adoption patterns of organic farming practices"
       },
       {
         "latent_neighbour": "AEARCTR-0017464",
-        "latent_similarity": 0.678,
-        "lexical_similarity": 0.108,
+        "latent_similarity": 0.6775,
+        "lexical_similarity": 0.1077,
         "neighbour_title": "Motivating Participation and Adoption in Sustainable Land Management Training: Experimental Evidence from Benin",
         "plan": "AEARCTR-0011018",
         "plan_title": "The longer-term adoption patterns of organic farming practices"
@@ -126,15 +126,15 @@
     "latent_hit": 0.6,
     "lexical_floor": 0.2,
     "mean_latent_max_sim": 0.6943,
-    "mean_lexical_max_sim": 0.2331,
-    "mean_topk_overlap": 0.4717,
+    "mean_lexical_max_sim": 0.2332,
+    "mean_topk_overlap": 0.4721,
     "n_components": 300,
     "n_docs": 13337,
     "n_features": 200000,
-    "n_latent_only_pairs": 840,
-    "pct_rows_with_latent_only_hit": 44.12,
+    "n_latent_only_pairs": 836,
+    "pct_rows_with_latent_only_hit": 44.25,
     "sample": 800,
-    "seconds": 20.8,
+    "seconds": 25.2,
     "status": "measured"
   }
 }
