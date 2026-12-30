@@ -2,139 +2,139 @@
   "similarity_probe": {
     "examples": [
       {
-        "latent_neighbour": "AEARCTR-0002665",
-        "latent_similarity": 0.7398,
-        "lexical_similarity": 0.1263,
-        "neighbour_title": "Afghanistan Targeting the Ultra-Poor Impact Evaluation",
-        "plan": "AEARCTR-0008643",
-        "plan_title": "BRAC's Ultra- Poor Graduation Program: An Experimental Evaluation"
+        "latent_neighbour": "AEARCTR-0013550",
+        "latent_similarity": 0.6243,
+        "lexical_similarity": 0.1284,
+        "neighbour_title": "The Impact of Cash Transfers for Rapid Rehousing Clients",
+        "plan": "AEARCTR-0018214",
+        "plan_title": "Unconditional Cash Transfers and Housing Instability: Evidence from a Randomized Controlled Trial in Illinois"
+      },
+      {
+        "latent_neighbour": "AEARCTR-0010372",
+        "latent_similarity": 0.6226,
+        "lexical_similarity": 0.1105,
+        "neighbour_title": "Generating Evidence on the Impact of Cash Transfers for Rapid Rehousing Clients",
+        "plan": "AEARCTR-0018214",
+        "plan_title": "Unconditional Cash Transfers and Housing Instability: Evidence from a Randomized Controlled Trial in Illinois"
+      },
+      {
+        "latent_neighbour": "AEARCTR-0001761",
+        "latent_similarity": 0.7077,
+        "lexical_similarity": 0.097,
+        "neighbour_title": "Performance-Based Scholarship Demonstration",
+        "plan": "AEARCTR-0008649",
+        "plan_title": "Impacts of the Chancellor's Emergency Relief Fund on College Students' Performance and Wellbeing"
+      },
+      {
+        "latent_neighbour": "AEARCTR-0003306",
+        "latent_similarity": 0.696,
+        "lexical_similarity": 0.1064,
+        "neighbour_title": "The Effects of Financial Aid Offers on Economic Outcomes: New Experimental Evidence from the Fund for Wisconsin Scholars Grant",
+        "plan": "AEARCTR-0008649",
+        "plan_title": "Impacts of the Chancellor's Emergency Relief Fund on College Students' Performance and Wellbeing"
+      },
+      {
+        "latent_neighbour": "AEARCTR-0015067",
+        "latent_similarity": 0.6464,
+        "lexical_similarity": 0.0851,
+        "neighbour_title": "Wallin Scholars Randomized Controlled Trial",
+        "plan": "AEARCTR-0008649",
+        "plan_title": "Impacts of the Chancellor's Emergency Relief Fund on College Students' Performance and Wellbeing"
+      },
+      {
+        "latent_neighbour": "AEARCTR-0014833",
+        "latent_similarity": 0.7292,
+        "lexical_similarity": 0.123,
+        "neighbour_title": "Let\u2019s Chat: Leveraging Chatbot Outreach for Improved Course Performance",
+        "plan": "AEARCTR-0016493",
+        "plan_title": "AI Tutor and Student Outcomes"
+      },
+      {
+        "latent_neighbour": "AEARCTR-0016770",
+        "latent_similarity": 0.7149,
+        "lexical_similarity": 0.1032,
+        "neighbour_title": "Teaching Econometrics with AI: Evidence from a Randomized Trial",
+        "plan": "AEARCTR-0016493",
+        "plan_title": "AI Tutor and Student Outcomes"
+      },
+      {
+        "latent_neighbour": "AEARCTR-0019132",
+        "latent_similarity": 0.7129,
+        "lexical_similarity": 0.0991,
+        "neighbour_title": "Personalized Support and Student Success",
+        "plan": "AEARCTR-0016493",
+        "plan_title": "AI Tutor and Student Outcomes"
+      },
+      {
+        "latent_neighbour": "AEARCTR-0004522",
+        "latent_similarity": 0.6579,
+        "lexical_similarity": 0.0959,
+        "neighbour_title": "Dual-Credit Courses and the Road to College: Experimental Evidence from Tennessee",
+        "plan": "AEARCTR-0001909",
+        "plan_title": "New York City Small Schools of Choice Evaluation"
+      },
+      {
+        "latent_neighbour": "AEARCTR-0019734",
+        "latent_similarity": 0.6219,
+        "lexical_similarity": 0.1134,
+        "neighbour_title": "SADIFU (Shamba Darasi Imara na Ustadi): Farmer Field Business Schools for Strengthening Smallholder Farmers' Resilience",
+        "plan": "AEARCTR-0014464",
+        "plan_title": "Revitalizing rural Malawi: Experimental evaluation of the economic impacts of capital injections to village savings and loans associations"
       },
       {
         "latent_neighbour": "AEARCTR-0012412",
-        "latent_similarity": 0.7264,
-        "lexical_similarity": 0.1017,
+        "latent_similarity": 0.6067,
+        "lexical_similarity": 0.1038,
         "neighbour_title": "Sustainable Market Inclusive Livelihood Pathways to Self-Reliance (SMILES)",
-        "plan": "AEARCTR-0008643",
-        "plan_title": "BRAC's Ultra- Poor Graduation Program: An Experimental Evaluation"
+        "plan": "AEARCTR-0014464",
+        "plan_title": "Revitalizing rural Malawi: Experimental evaluation of the economic impacts of capital injections to village savings and loans associations"
       },
       {
-        "latent_neighbour": "AEARCTR-0000382",
-        "latent_similarity": 0.7223,
-        "lexical_similarity": 0.1109,
-        "neighbour_title": "Helping the Ultra-Poor Use Microcredit in Murshidabad, India",
-        "plan": "AEARCTR-0008643",
-        "plan_title": "BRAC's Ultra- Poor Graduation Program: An Experimental Evaluation"
+        "latent_neighbour": "AEARCTR-0002640",
+        "latent_similarity": 0.6049,
+        "lexical_similarity": 0.0705,
+        "neighbour_title": "Rural financial intermediation and agricultural investment: Evidence from the Rural Finance Expansion Program in Zambia and the Zambian Savings Group Panel (ZamSaP)",
+        "plan": "AEARCTR-0014464",
+        "plan_title": "Revitalizing rural Malawi: Experimental evaluation of the economic impacts of capital injections to village savings and loans associations"
       },
       {
-        "latent_neighbour": "AEARCTR-0002689",
-        "latent_similarity": 0.7183,
-        "lexical_similarity": 0.1039,
-        "neighbour_title": "Unpacking a Multi-Faceted Program to Build Sustainable Income for the Very Poor",
-        "plan": "AEARCTR-0008643",
-        "plan_title": "BRAC's Ultra- Poor Graduation Program: An Experimental Evaluation"
+        "latent_neighbour": "AEARCTR-0011789",
+        "latent_similarity": 0.6003,
+        "lexical_similarity": 0.0677,
+        "neighbour_title": "Micro-enterprise saturation and poverty graduation at high frequency",
+        "plan": "AEARCTR-0014464",
+        "plan_title": "Revitalizing rural Malawi: Experimental evaluation of the economic impacts of capital injections to village savings and loans associations"
       },
       {
-        "latent_neighbour": "AEARCTR-0003575",
-        "latent_similarity": 0.7059,
-        "lexical_similarity": 0.1181,
-        "neighbour_title": "Poverty Alleviation and Support for Insurgency",
-        "plan": "AEARCTR-0008643",
-        "plan_title": "BRAC's Ultra- Poor Graduation Program: An Experimental Evaluation"
+        "latent_neighbour": "AEARCTR-0000225",
+        "latent_similarity": 0.6235,
+        "lexical_similarity": 0.0921,
+        "neighbour_title": "Getting Parents Involved: A Field Experiment in Deprived Schools",
+        "plan": "AEARCTR-0010818",
+        "plan_title": "Does Parental Involvement Improve Student Learning? The Role of Monitoring"
       },
       {
-        "latent_neighbour": "AEARCTR-0000970",
-        "latent_similarity": 0.6841,
-        "lexical_similarity": 0.108,
-        "neighbour_title": "Delayed Effects of a Low-Cost and Large-Scale Summer Reading Intervention on Elementary School Children\u2019s Reading Comprehension",
-        "plan": "AEARCTR-0001908",
-        "plan_title": "Reading Partners Evaluation"
-      },
-      {
-        "latent_neighbour": "AEARCTR-0001480",
-        "latent_similarity": 0.6756,
-        "lexical_similarity": 0.0963,
-        "neighbour_title": "Impact of Short-Term Tutoring on Cognitive and Non-Cognitive Skills in Chile",
-        "plan": "AEARCTR-0001908",
-        "plan_title": "Reading Partners Evaluation"
-      },
-      {
-        "latent_neighbour": "AEARCTR-0000551",
-        "latent_similarity": 0.6689,
-        "lexical_similarity": 0.0973,
-        "neighbour_title": "Does Reading During the Summer Build Reading Skills?",
-        "plan": "AEARCTR-0001908",
-        "plan_title": "Reading Partners Evaluation"
-      },
-      {
-        "latent_neighbour": "AEARCTR-0016760",
-        "latent_similarity": 0.6907,
-        "lexical_similarity": 0.1035,
-        "neighbour_title": "NEXTlearn - New strategies for digital learning and assessment",
-        "plan": "AEARCTR-0018215",
-        "plan_title": "AI Tutor in the Business Economics Classroom"
-      },
-      {
-        "latent_neighbour": "AEARCTR-0014723",
-        "latent_similarity": 0.6325,
-        "lexical_similarity": 0.0957,
-        "neighbour_title": "Productivity Signals and Disability-Related Hiring Discrimination: Evidence from a Field Experiment",
-        "plan": "AEARCTR-0015759",
-        "plan_title": "Can AI Adoption Mitigate LGBTQ-Induced Discrimination in Hiring? Experimental Evidence from China"
-      },
-      {
-        "latent_neighbour": "AEARCTR-0012586",
-        "latent_similarity": 0.6252,
-        "lexical_similarity": 0.0936,
-        "neighbour_title": "Do Firms Like STARs? Measuring Demand for Job Candidates Skilled Through Alternative Routes",
-        "plan": "AEARCTR-0015759",
-        "plan_title": "Can AI Adoption Mitigate LGBTQ-Induced Discrimination in Hiring? Experimental Evidence from China"
-      },
-      {
-        "latent_neighbour": "AEARCTR-0000458",
-        "latent_similarity": 0.6552,
-        "lexical_similarity": 0.09,
-        "neighbour_title": "Parent-School Communication based on text messages (SMS)",
-        "plan": "AEARCTR-0016011",
-        "plan_title": "Reducing Chronic Absenteeism Among Young Learners"
-      },
-      {
-        "latent_neighbour": "AEARCTR-0006005",
-        "latent_similarity": 0.655,
-        "lexical_similarity": 0.0918,
-        "neighbour_title": "Developing systems to reduce student absenteeism: Experimental evidence from Argentina",
-        "plan": "AEARCTR-0016011",
-        "plan_title": "Reducing Chronic Absenteeism Among Young Learners"
-      },
-      {
-        "latent_neighbour": "AEARCTR-0006013",
-        "latent_similarity": 0.6295,
-        "lexical_similarity": 0.1101,
-        "neighbour_title": "Teacher-written postcards to reduce absences",
-        "plan": "AEARCTR-0016011",
-        "plan_title": "Reducing Chronic Absenteeism Among Young Learners"
-      },
-      {
-        "latent_neighbour": "AEARCTR-0007239",
-        "latent_similarity": 0.6861,
-        "lexical_similarity": 0.0905,
-        "neighbour_title": "Relative skewness preferences",
-        "plan": "AEARCTR-0013395",
-        "plan_title": "Disentangle the mechanisms underlying correlation sensitivity in decision making"
+        "latent_neighbour": "AEARCTR-0001385",
+        "latent_similarity": 0.6063,
+        "lexical_similarity": 0.0874,
+        "neighbour_title": "National Guard Youth ChalleNGe Evaluation",
+        "plan": "AEARCTR-0002752",
+        "plan_title": "NExTWORK"
       }
     ],
     "k": 6,
     "latent_hit": 0.6,
     "lexical_floor": 0.2,
-    "mean_latent_max_sim": 0.6901,
-    "mean_lexical_max_sim": 0.2346,
-    "mean_topk_overlap": 0.4748,
+    "mean_latent_max_sim": 0.683,
+    "mean_lexical_max_sim": 0.2251,
+    "mean_topk_overlap": 0.4713,
     "n_components": 300,
-    "n_docs": 13339,
+    "n_docs": 13351,
     "n_features": 200000,
-    "n_latent_only_pairs": 784,
-    "pct_rows_with_latent_only_hit": 43.12,
+    "n_latent_only_pairs": 749,
+    "pct_rows_with_latent_only_hit": 41.88,
     "sample": 800,
-    "seconds": 24.2,
+    "seconds": 23.2,
     "status": "measured"
   }
 }
