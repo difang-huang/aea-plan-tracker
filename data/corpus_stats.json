@@ -2,139 +2,139 @@
   "similarity_probe": {
     "examples": [
       {
-        "latent_neighbour": "AEARCTR-0013550",
-        "latent_similarity": 0.6243,
-        "lexical_similarity": 0.1284,
-        "neighbour_title": "The Impact of Cash Transfers for Rapid Rehousing Clients",
-        "plan": "AEARCTR-0018214",
-        "plan_title": "Unconditional Cash Transfers and Housing Instability: Evidence from a Randomized Controlled Trial in Illinois"
+        "latent_neighbour": "AEARCTR-0001903",
+        "latent_similarity": 0.6601,
+        "lexical_similarity": 0.0944,
+        "neighbour_title": "The aeioTu Longitudinal Randomized Trial",
+        "plan": "AEARCTR-0016498",
+        "plan_title": "Real-Time AI Feedback to Enhance Teacher\u2013Child Interactions: A Randomized Trial in Early Childhood Classrooms"
       },
       {
-        "latent_neighbour": "AEARCTR-0010372",
-        "latent_similarity": 0.6226,
-        "lexical_similarity": 0.1105,
-        "neighbour_title": "Generating Evidence on the Impact of Cash Transfers for Rapid Rehousing Clients",
-        "plan": "AEARCTR-0018214",
-        "plan_title": "Unconditional Cash Transfers and Housing Instability: Evidence from a Randomized Controlled Trial in Illinois"
+        "latent_neighbour": "AEARCTR-0008271",
+        "latent_similarity": 0.6514,
+        "lexical_similarity": 0.1043,
+        "neighbour_title": "The Impact of Supporting Teacher Excellence in the Early Childhood Classroom",
+        "plan": "AEARCTR-0016498",
+        "plan_title": "Real-Time AI Feedback to Enhance Teacher\u2013Child Interactions: A Randomized Trial in Early Childhood Classrooms"
       },
       {
-        "latent_neighbour": "AEARCTR-0001761",
-        "latent_similarity": 0.7077,
-        "lexical_similarity": 0.097,
-        "neighbour_title": "Performance-Based Scholarship Demonstration",
-        "plan": "AEARCTR-0008649",
-        "plan_title": "Impacts of the Chancellor's Emergency Relief Fund on College Students' Performance and Wellbeing"
+        "latent_neighbour": "AEARCTR-0018267",
+        "latent_similarity": 0.6463,
+        "lexical_similarity": 0.0918,
+        "neighbour_title": "Teaching from Afar: The Impact of Remote Professional Development on Teacher Quality and Child Outcomes in Rural Chinese Preschools",
+        "plan": "AEARCTR-0016498",
+        "plan_title": "Real-Time AI Feedback to Enhance Teacher\u2013Child Interactions: A Randomized Trial in Early Childhood Classrooms"
       },
       {
-        "latent_neighbour": "AEARCTR-0003306",
-        "latent_similarity": 0.696,
-        "lexical_similarity": 0.1064,
-        "neighbour_title": "The Effects of Financial Aid Offers on Economic Outcomes: New Experimental Evidence from the Fund for Wisconsin Scholars Grant",
-        "plan": "AEARCTR-0008649",
-        "plan_title": "Impacts of the Chancellor's Emergency Relief Fund on College Students' Performance and Wellbeing"
-      },
-      {
-        "latent_neighbour": "AEARCTR-0015067",
-        "latent_similarity": 0.6464,
-        "lexical_similarity": 0.0851,
-        "neighbour_title": "Wallin Scholars Randomized Controlled Trial",
-        "plan": "AEARCTR-0008649",
-        "plan_title": "Impacts of the Chancellor's Emergency Relief Fund on College Students' Performance and Wellbeing"
-      },
-      {
-        "latent_neighbour": "AEARCTR-0014833",
-        "latent_similarity": 0.7292,
-        "lexical_similarity": 0.123,
-        "neighbour_title": "Let\u2019s Chat: Leveraging Chatbot Outreach for Improved Course Performance",
-        "plan": "AEARCTR-0016493",
-        "plan_title": "AI Tutor and Student Outcomes"
-      },
-      {
-        "latent_neighbour": "AEARCTR-0016770",
-        "latent_similarity": 0.7149,
-        "lexical_similarity": 0.1032,
-        "neighbour_title": "Teaching Econometrics with AI: Evidence from a Randomized Trial",
-        "plan": "AEARCTR-0016493",
-        "plan_title": "AI Tutor and Student Outcomes"
-      },
-      {
-        "latent_neighbour": "AEARCTR-0019132",
-        "latent_similarity": 0.7129,
-        "lexical_similarity": 0.0991,
-        "neighbour_title": "Personalized Support and Student Success",
-        "plan": "AEARCTR-0016493",
-        "plan_title": "AI Tutor and Student Outcomes"
+        "latent_neighbour": "AEARCTR-0019167",
+        "latent_similarity": 0.6381,
+        "lexical_similarity": 0.1015,
+        "neighbour_title": "Strengthening Preschoolers' Academic and Relational Skills",
+        "plan": "AEARCTR-0016498",
+        "plan_title": "Real-Time AI Feedback to Enhance Teacher\u2013Child Interactions: A Randomized Trial in Early Childhood Classrooms"
       },
       {
         "latent_neighbour": "AEARCTR-0004522",
-        "latent_similarity": 0.6579,
-        "lexical_similarity": 0.0959,
+        "latent_similarity": 0.6652,
+        "lexical_similarity": 0.0952,
         "neighbour_title": "Dual-Credit Courses and the Road to College: Experimental Evidence from Tennessee",
         "plan": "AEARCTR-0001909",
         "plan_title": "New York City Small Schools of Choice Evaluation"
       },
       {
-        "latent_neighbour": "AEARCTR-0019734",
-        "latent_similarity": 0.6219,
-        "lexical_similarity": 0.1134,
-        "neighbour_title": "SADIFU (Shamba Darasi Imara na Ustadi): Farmer Field Business Schools for Strengthening Smallholder Farmers' Resilience",
-        "plan": "AEARCTR-0014464",
-        "plan_title": "Revitalizing rural Malawi: Experimental evaluation of the economic impacts of capital injections to village savings and loans associations"
+        "latent_neighbour": "AEARCTR-0000639",
+        "latent_similarity": 0.6492,
+        "lexical_similarity": 0.1023,
+        "neighbour_title": "Charter-School Management Organizations: Diverse Strategies and Diverse Student Impacts",
+        "plan": "AEARCTR-0001909",
+        "plan_title": "New York City Small Schools of Choice Evaluation"
       },
       {
-        "latent_neighbour": "AEARCTR-0012412",
-        "latent_similarity": 0.6067,
-        "lexical_similarity": 0.1038,
-        "neighbour_title": "Sustainable Market Inclusive Livelihood Pathways to Self-Reliance (SMILES)",
-        "plan": "AEARCTR-0014464",
-        "plan_title": "Revitalizing rural Malawi: Experimental evaluation of the economic impacts of capital injections to village savings and loans associations"
+        "latent_neighbour": "AEARCTR-0011367",
+        "latent_similarity": 0.6776,
+        "lexical_similarity": 0.1046,
+        "neighbour_title": "Family Homelessness Prevention: A Randomized Control Trial",
+        "plan": "AEARCTR-0011031",
+        "plan_title": "Can Emergency Financial Assistance Prevent Financial Distress? Randomized Evidence from Funeral Assistance in Chicago"
       },
       {
-        "latent_neighbour": "AEARCTR-0002640",
-        "latent_similarity": 0.6049,
-        "lexical_similarity": 0.0705,
-        "neighbour_title": "Rural financial intermediation and agricultural investment: Evidence from the Rural Finance Expansion Program in Zambia and the Zambian Savings Group Panel (ZamSaP)",
-        "plan": "AEARCTR-0014464",
-        "plan_title": "Revitalizing rural Malawi: Experimental evaluation of the economic impacts of capital injections to village savings and loans associations"
+        "latent_neighbour": "AEARCTR-0015336",
+        "latent_similarity": 0.6655,
+        "lexical_similarity": 0.0904,
+        "neighbour_title": "Impact Evaluation of Online Program Delivery of Catholic Charities Fort Worth\u2019s LIFT Program",
+        "plan": "AEARCTR-0011031",
+        "plan_title": "Can Emergency Financial Assistance Prevent Financial Distress? Randomized Evidence from Funeral Assistance in Chicago"
       },
       {
-        "latent_neighbour": "AEARCTR-0011789",
-        "latent_similarity": 0.6003,
-        "lexical_similarity": 0.0677,
-        "neighbour_title": "Micro-enterprise saturation and poverty graduation at high frequency",
-        "plan": "AEARCTR-0014464",
-        "plan_title": "Revitalizing rural Malawi: Experimental evaluation of the economic impacts of capital injections to village savings and loans associations"
+        "latent_neighbour": "AEARCTR-0009720",
+        "latent_similarity": 0.6456,
+        "lexical_similarity": 0.0841,
+        "neighbour_title": "Evaluation of the STEP Fund Micro-loan Program",
+        "plan": "AEARCTR-0011031",
+        "plan_title": "Can Emergency Financial Assistance Prevent Financial Distress? Randomized Evidence from Funeral Assistance in Chicago"
       },
       {
-        "latent_neighbour": "AEARCTR-0000225",
-        "latent_similarity": 0.6235,
-        "lexical_similarity": 0.0921,
-        "neighbour_title": "Getting Parents Involved: A Field Experiment in Deprived Schools",
-        "plan": "AEARCTR-0010818",
-        "plan_title": "Does Parental Involvement Improve Student Learning? The Role of Monitoring"
+        "latent_neighbour": "AEARCTR-0011592",
+        "latent_similarity": 0.615,
+        "lexical_similarity": 0.0808,
+        "neighbour_title": "Young workers\u2019 beliefs and sorting in the labor market",
+        "plan": "AEARCTR-0014651",
+        "plan_title": "Understanding Occupational Mobility"
       },
       {
-        "latent_neighbour": "AEARCTR-0001385",
-        "latent_similarity": 0.6063,
-        "lexical_similarity": 0.0874,
-        "neighbour_title": "National Guard Youth ChalleNGe Evaluation",
-        "plan": "AEARCTR-0002752",
-        "plan_title": "NExTWORK"
+        "latent_neighbour": "AEARCTR-0000194",
+        "latent_similarity": 0.6708,
+        "lexical_similarity": 0.0994,
+        "neighbour_title": "Business Registration Impact Evaluation",
+        "plan": "AEARCTR-0011005",
+        "plan_title": "Impact Evaluation of the Secured Transaction Reform in Fiji"
+      },
+      {
+        "latent_neighbour": "AEARCTR-0008224",
+        "latent_similarity": 0.6248,
+        "lexical_similarity": 0.0949,
+        "neighbour_title": "Impact of a Partial Portfolio Credit Guarantee for Women-Owned Firms on Credit Supply and Access to Credit in Burkina Faso",
+        "plan": "AEARCTR-0011005",
+        "plan_title": "Impact Evaluation of the Secured Transaction Reform in Fiji"
+      },
+      {
+        "latent_neighbour": "AEARCTR-0016877",
+        "latent_similarity": 0.6213,
+        "lexical_similarity": 0.0765,
+        "neighbour_title": "International Finance Corporation (IFC) - World Bank Group: Mexico Supplier Development Program Evaluation (2025/2026)",
+        "plan": "AEARCTR-0011005",
+        "plan_title": "Impact Evaluation of the Secured Transaction Reform in Fiji"
+      },
+      {
+        "latent_neighbour": "AEARCTR-0010984",
+        "latent_similarity": 0.6487,
+        "lexical_similarity": 0.0999,
+        "neighbour_title": "Strategic Communication and the Underuse of Incentive-Based Credibility: Experimental Evidence",
+        "plan": "AEARCTR-0013606",
+        "plan_title": "Voluntary Information Disclosure with Bounded Rational Agents: Experimental Evidence from the Housing Rental Market"
+      },
+      {
+        "latent_neighbour": "AEARCTR-0016899",
+        "latent_similarity": 0.6442,
+        "lexical_similarity": 0.0975,
+        "neighbour_title": "Habitual communication",
+        "plan": "AEARCTR-0013606",
+        "plan_title": "Voluntary Information Disclosure with Bounded Rational Agents: Experimental Evidence from the Housing Rental Market"
       }
     ],
     "k": 6,
     "latent_hit": 0.6,
     "lexical_floor": 0.2,
-    "mean_latent_max_sim": 0.683,
-    "mean_lexical_max_sim": 0.2251,
-    "mean_topk_overlap": 0.4713,
+    "mean_latent_max_sim": 0.6779,
+    "mean_lexical_max_sim": 0.2202,
+    "mean_topk_overlap": 0.4598,
     "n_components": 300,
-    "n_docs": 13351,
+    "n_docs": 13356,
     "n_features": 200000,
-    "n_latent_only_pairs": 749,
-    "pct_rows_with_latent_only_hit": 41.88,
+    "n_latent_only_pairs": 771,
+    "pct_rows_with_latent_only_hit": 41.0,
     "sample": 800,
-    "seconds": 23.2,
+    "seconds": 24.1,
     "status": "measured"
   }
 }
