@@ -3,15 +3,15 @@
     "examples": [
       {
         "latent_neighbour": "AEARCTR-0002512",
-        "latent_similarity": 0.7159,
-        "lexical_similarity": 0.1142,
+        "latent_similarity": 0.7161,
+        "lexical_similarity": 0.1138,
         "neighbour_title": "The Math for Parents and Children Together Project",
         "plan": "AEARCTR-0008652",
         "plan_title": "Evaluating Learning Interactions (ELI)"
       },
       {
         "latent_neighbour": "AEARCTR-0000804",
-        "latent_similarity": 0.7047,
+        "latent_similarity": 0.7033,
         "lexical_similarity": 0.0926,
         "neighbour_title": "Using Behavioral Insights for Parental Engagement: The Parents and Children Together Intervention",
         "plan": "AEARCTR-0008652",
@@ -19,31 +19,31 @@
       },
       {
         "latent_neighbour": "AEARCTR-0004522",
-        "latent_similarity": 0.6673,
-        "lexical_similarity": 0.0959,
+        "latent_similarity": 0.6676,
+        "lexical_similarity": 0.096,
         "neighbour_title": "Dual-Credit Courses and the Road to College: Experimental Evidence from Tennessee",
         "plan": "AEARCTR-0001909",
         "plan_title": "New York City Small Schools of Choice Evaluation"
       },
       {
         "latent_neighbour": "AEARCTR-0012534",
-        "latent_similarity": 0.6046,
-        "lexical_similarity": 0.0916,
+        "latent_similarity": 0.6039,
+        "lexical_similarity": 0.0915,
         "neighbour_title": "Working Under Distractions",
         "plan": "AEARCTR-0014472",
         "plan_title": "Attention allocation"
       },
       {
         "latent_neighbour": "AEARCTR-0012363",
-        "latent_similarity": 0.6616,
-        "lexical_similarity": 0.0672,
+        "latent_similarity": 0.6609,
+        "lexical_similarity": 0.0673,
         "neighbour_title": "Bidder Power in a Multi-Unit Auction",
         "plan": "AEARCTR-0010823",
         "plan_title": "Consumer preferences for organic and local apples"
       },
       {
         "latent_neighbour": "AEARCTR-0017750",
-        "latent_similarity": 0.6575,
+        "latent_similarity": 0.6572,
         "lexical_similarity": 0.0733,
         "neighbour_title": "Bidding against the machine: Preference elicitation in the presence of bots",
         "plan": "AEARCTR-0010823",
@@ -51,7 +51,7 @@
       },
       {
         "latent_neighbour": "AEARCTR-0016839",
-        "latent_similarity": 0.6498,
+        "latent_similarity": 0.6503,
         "lexical_similarity": 0.0788,
         "neighbour_title": "Fixed-Equity Auctions with Common Values",
         "plan": "AEARCTR-0010823",
@@ -59,65 +59,65 @@
       },
       {
         "latent_neighbour": "AEARCTR-0018880",
-        "latent_similarity": 0.6482,
-        "lexical_similarity": 0.0754,
+        "latent_similarity": 0.6477,
+        "lexical_similarity": 0.0756,
         "neighbour_title": "Valuing AI Art: An Experimental Study (2)",
         "plan": "AEARCTR-0010823",
         "plan_title": "Consumer preferences for organic and local apples"
       },
       {
         "latent_neighbour": "AEARCTR-0003657",
-        "latent_similarity": 0.6402,
-        "lexical_similarity": 0.0733,
+        "latent_similarity": 0.6408,
+        "lexical_similarity": 0.0729,
         "neighbour_title": "Measuring Success in Education: The Role of Effort on the Test Itself",
         "plan": "AEARCTR-0002781",
         "plan_title": "Incentives: Evidence from Uganda"
       },
       {
         "latent_neighbour": "AEARCTR-0011760",
-        "latent_similarity": 0.6691,
-        "lexical_similarity": 0.0802,
+        "latent_similarity": 0.6689,
+        "lexical_similarity": 0.0796,
         "neighbour_title": "Information and Charitable Giving",
         "plan": "AEARCTR-0011033",
         "plan_title": "Social Desirability and Charitable Donation Decisions"
       },
       {
         "latent_neighbour": "AEARCTR-0004874",
-        "latent_similarity": 0.6669,
-        "lexical_similarity": 0.0875,
+        "latent_similarity": 0.6655,
+        "lexical_similarity": 0.086,
         "neighbour_title": "Inter-Charity Competition",
         "plan": "AEARCTR-0011033",
         "plan_title": "Social Desirability and Charitable Donation Decisions"
       },
       {
-        "latent_neighbour": "AEARCTR-0005918",
-        "latent_similarity": 0.6615,
-        "lexical_similarity": 0.0937,
-        "neighbour_title": "Optimal incentives to give",
-        "plan": "AEARCTR-0011033",
-        "plan_title": "Social Desirability and Charitable Donation Decisions"
-      },
-      {
         "latent_neighbour": "AEARCTR-0002566",
-        "latent_similarity": 0.6612,
-        "lexical_similarity": 0.0837,
+        "latent_similarity": 0.6617,
+        "lexical_similarity": 0.0823,
         "neighbour_title": "The Charitable-Giving Value of Man's Best Friend: A Field Experiment",
         "plan": "AEARCTR-0011033",
         "plan_title": "Social Desirability and Charitable Donation Decisions"
       },
       {
-        "latent_neighbour": "AEARCTR-0018028",
-        "latent_similarity": 0.6382,
-        "lexical_similarity": 0.0976,
-        "neighbour_title": "Choice set structure and donation decisions: a field experiment",
+        "latent_neighbour": "AEARCTR-0005918",
+        "latent_similarity": 0.661,
+        "lexical_similarity": 0.0919,
+        "neighbour_title": "Optimal incentives to give",
         "plan": "AEARCTR-0011033",
         "plan_title": "Social Desirability and Charitable Donation Decisions"
       },
       {
         "latent_neighbour": "AEARCTR-0015473",
-        "latent_similarity": 0.6251,
-        "lexical_similarity": 0.0878,
+        "latent_similarity": 0.6245,
+        "lexical_similarity": 0.0885,
         "neighbour_title": "Interventions to Promote Equity in Selection (IPES)",
+        "plan": "AEARCTR-0016414",
+        "plan_title": "Role of Quality Signals in Student Evaluations of Teaching"
+      },
+      {
+        "latent_neighbour": "AEARCTR-0012994",
+        "latent_similarity": 0.6073,
+        "lexical_similarity": 0.0861,
+        "neighbour_title": "Determinant of Professor Selection and Mitigating Gender Bias",
         "plan": "AEARCTR-0016414",
         "plan_title": "Role of Quality Signals in Student Evaluations of Teaching"
       }
@@ -126,15 +126,15 @@
     "latent_hit": 0.6,
     "lexical_floor": 0.2,
     "mean_latent_max_sim": 0.6862,
-    "mean_lexical_max_sim": 0.2248,
-    "mean_topk_overlap": 0.4644,
+    "mean_lexical_max_sim": 0.2247,
+    "mean_topk_overlap": 0.4665,
     "n_components": 300,
     "n_docs": 13358,
     "n_features": 200000,
-    "n_latent_only_pairs": 802,
-    "pct_rows_with_latent_only_hit": 43.38,
+    "n_latent_only_pairs": 807,
+    "pct_rows_with_latent_only_hit": 43.25,
     "sample": 800,
-    "seconds": 21.8,
+    "seconds": 19.9,
     "status": "measured"
   }
 }
